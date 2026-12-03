@@ -1,0 +1,128 @@
+{
+  "slug": "cottage-cheese-scrambled-eggs",
+  "title": "Green Onion Cottage Cheese Scrambled Eggs",
+  "description": "Soft scrambled eggs whisked with low-fat cottage cheese and green onions, cooked in a little butter.",
+  "datePublished": "2026-12-02",
+  "yield": "1 plate (1 serving)",
+  "yieldLabel": "1 plate (1 serving)",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT8M",
+  "totalLabel": "about 8 minutes",
+  "timeSummary": "About 8 minutes total.",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "green",
+    "onion",
+    "cottage",
+    "cheese",
+    "scrambled",
+    "eggs"
+  ],
+  "ingredients": [
+    {
+      "amount": "3 large (150 g)",
+      "item": "eggs"
+    },
+    {
+      "amount": "1/3 cup (75 g)",
+      "item": "low-fat (2%) cottage cheese"
+    },
+    {
+      "amount": "2 tbsp (12 g)",
+      "item": "sliced green onions"
+    },
+    {
+      "amount": "1 tsp (4.7 g)",
+      "item": "butter"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "salt"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Whisk the eggs, cottage cheese, green onions, salt, and pepper.",
+    "Melt the butter in a nonstick pan over medium-low heat.",
+    "Pour in the eggs, wait a few seconds, then slowly push them around for 2 to 3 minutes.",
+    "Take the pan off the heat as soon as the eggs are just set."
+  ],
+  "notes": [
+    "Want them smoother? Mash the cottage cheese with a fork before you whisk in the eggs."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 27 g protein",
+    "proteinContent": "27 g",
+    "caloriesLabel": "about 310 calories",
+    "calorieContent": "310 calories",
+    "scope": "per plate",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "3 large (150 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "172182",
+        "name": "Cheese, cottage, lowfat, 2% milkfat",
+        "amount": "1/3 cup (75 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172182/nutrients"
+      },
+      {
+        "fdcId": "170005",
+        "name": "Onions, spring or scallions (includes tops and bulb), raw",
+        "amount": "2 tbsp sliced (12 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170005/nutrients"
+      },
+      {
+        "fdcId": "173410",
+        "name": "Butter, salted",
+        "amount": "1 tsp (4.7 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173410/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1 pinch (0.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1 pinch (0.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "O3eCqgMBWso",
+    "title": "27g Protein Cottage Cheese Scrambled Eggs",
+    "url": "https://www.youtube.com/watch?v=O3eCqgMBWso",
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Soft scrambled eggs whisked with low-fat cottage cheese and green onions, cooked in a little butter."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/cottage-cheese-scrambled-eggs.jpg",
+  "imageAlt": "YouTube thumbnail for Green Onion Cottage Cheese Scrambled Eggs.",
+  "photoCredit": "Photos: Anya Dunes, https://www.pexels.com/photo/delicious-breakfast-with-scrambled-eggs-and-toast-35064875/; Annushka Ahuja, https://www.pexels.com/photo/a-person-cooking-scrambled-eggs-8055161/"
+}

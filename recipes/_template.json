@@ -1,0 +1,41 @@
+{
+  "slug": "replace-with-slug",
+  "title": "Recipe title",
+  "description": "One or two sentences used as the intro, the meta description, and the schema description.",
+  "datePublished": "2026-12-03",
+  "yield": "1 serving",
+  "yieldLabel": "1 serving",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "About 10 minutes.",
+  "temperatures": [],
+  "tags": ["Dinner", "High-protein"],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": ["high-protein"],
+  "ingredients": [
+    { "amount": "1 cup", "item": "example ingredient" }
+  ],
+  "steps": [
+    "Write the step without a leading step number."
+  ],
+  "notes": [],
+  "nutrition": null,
+  "video": {
+    "id": null,
+    "title": "YouTube title",
+    "url": null,
+    "uploadDate": "2026-12-03",
+    "type": "short",
+    "description": "Same short description as the recipe, or the full video description when several recipes share one video."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/replace-with-slug.jpg",
+  "imageAlt": "YouTube thumbnail for the dish.",
+  "photoCredit": null
+}

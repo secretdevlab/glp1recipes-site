@@ -1,0 +1,81 @@
+{
+  "slug": "5-high-protein-breakfasts-small-appetites",
+  "title": "5 High-Protein Breakfasts for Small Appetites",
+  "description": "Five single-serving breakfasts, each with more than 20 grams of protein: a spinach mushroom omelet, a peanut butter banana Greek yogurt bowl, a savory herb cottage cheese bowl, fluffy berry egg-white oatmeal, and an egg and cheese breakfast wrap.",
+  "datePublished": "2026-12-02",
+  "timeSummary": "Each breakfast takes about 5 to 10 minutes.",
+  "sortOrder": 1,
+  "image": "/images/5-high-protein-breakfasts-small-appetites.jpg",
+  "imageAlt": "YouTube thumbnail for 5 High-Protein Breakfasts for Small Appetites.",
+  "photoCredit": "Photos: Yisenia Soto, https://www.pexels.com/photo/healthy-yogurt-bowl-with-fresh-fruits-and-peanut-butter-37164708/; Aleyna Yetkin, https://www.pexels.com/photo/delicious-mushroom-spinach-omelette-close-up-37547474/",
+  "video": {
+    "id": "U1w6LHnCmDY",
+    "title": "5 High-Protein Breakfasts for Small Appetites (20g+ Protein Each) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=U1w6LHnCmDY",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Five single-serving breakfasts, each with more than 20 grams of protein: a spinach mushroom omelet, a peanut butter banana Greek yogurt bowl, a savory herb cottage cheese bowl, fluffy berry egg-white oatmeal, and an egg and cheese breakfast wrap.",
+    "pendingReplacement": true
+  },
+  "recipes": [
+    "spinach-mushroom-omelet",
+    "peanut-butter-banana-greek-yogurt-bowl",
+    "savory-herb-cottage-cheese-bowl",
+    "fluffy-berry-egg-white-oatmeal",
+    "egg-and-cheese-breakfast-wrap"
+  ],
+  "proteinNote": "Each recipe has its own estimate from USDA FoodData Central: Spinach Mushroom Omelet, about 25 g protein, about 260 calories; Peanut Butter Banana Greek Yogurt Bowl, about 22 g protein, about 250 calories; Savory Herb Cottage Cheese Bowl, about 25 g protein, about 210 calories; Fluffy Berry Egg-White Oatmeal, about 22 g protein, about 250 calories; Egg and Cheese Breakfast Wrap, about 21 g protein, about 330 calories.",
+  "generalNote": "The NIH notes that some weight-management medicines may help you feel less hungry, or full sooner.",
+  "generalNoteUrl": "https://www.niddk.nih.gov/health-information/weight-management/prescription-medications-treat-overweight-obesity",
+  "generalNoteLinkLabel": "NIDDK (NIH), Prescription Medications to Treat Overweight & Obesity",
+  "photoCredits": [
+    {
+      "dish": "Spinach Mushroom Omelet",
+      "photographer": "Aleyna Yetkin",
+      "url": "https://www.pexels.com/photo/delicious-mushroom-spinach-omelette-close-up-37547474/",
+      "source": "Pexels"
+    },
+    {
+      "dish": "Peanut Butter Banana Greek Yogurt Bowl",
+      "photographer": "Yisenia Soto",
+      "url": "https://www.pexels.com/photo/healthy-yogurt-bowl-with-fresh-fruits-and-peanut-butter-37164708/",
+      "source": "Pexels"
+    },
+    {
+      "dish": "Savory Herb Cottage Cheese Bowl",
+      "photographer": "Kaboompics",
+      "url": "https://www.pexels.com/photo/bowl-with-cottage-cheese-and-fresh-herbs-4198142/",
+      "source": "Pexels"
+    },
+    {
+      "dish": "Savory Herb Cottage Cheese Bowl",
+      "photographer": "Kaboompics",
+      "url": "https://www.pexels.com/photo/bowl-with-healthy-food-in-kitchen-4198171/",
+      "source": "Pexels"
+    },
+    {
+      "dish": "Fluffy Berry Egg-White Oatmeal",
+      "photographer": "thea a",
+      "url": "https://www.pexels.com/photo/oatmeal-with-fresh-berry-fruits-in-a-bowl-5604832/",
+      "source": "Pexels"
+    },
+    {
+      "dish": "Egg and Cheese Breakfast Wrap",
+      "photographer": "Polina Tankilevitch",
+      "url": "https://www.pexels.com/photo/a-person-holding-burrito-5848079/",
+      "source": "Pexels"
+    },
+    {
+      "dish": "Egg and Cheese Breakfast Wrap",
+      "photographer": "Polina Tankilevitch",
+      "url": "https://www.pexels.com/photo/person-holding-burrito-5848092/",
+      "source": "Pexels"
+    },
+    {
+      "dish": "Egg and Cheese Breakfast Wrap",
+      "photographer": "Polina Tankilevitch",
+      "url": "https://www.pexels.com/photo/close-up-shot-of-a-burrito-5848050/",
+      "source": "Pexels"
+    }
+  ]
+}

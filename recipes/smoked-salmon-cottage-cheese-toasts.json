@@ -1,0 +1,111 @@
+{
+  "slug": "smoked-salmon-cottage-cheese-toasts",
+  "title": "Smoked Salmon Cottage Cheese Toasts",
+  "description": "Smoked Salmon Cottage Cheese Toasts. Time: about 5 minutes. Serving: 4 small toasts. Yield: 1 snack.",
+  "datePublished": "2026-12-02",
+  "yield": "1 snack",
+  "yieldLabel": "1 snack",
+  "yieldCount": 1,
+  "serving": "4 small toasts",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "about 5 minutes",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "high-protein",
+    "smoked",
+    "salmon",
+    "cottage",
+    "cheese",
+    "toasts"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 oz (57 g)",
+      "item": "whole-wheat baguette, cut into 4 thin slices"
+    },
+    {
+      "amount": "1/3 cup (75 g)",
+      "item": "low-fat (1%) cottage cheese"
+    },
+    {
+      "amount": "2 oz (57 g)",
+      "item": "smoked salmon"
+    },
+    {
+      "amount": "5 sprigs (1 g)",
+      "item": "fresh dill, chopped"
+    },
+    {
+      "amount": "pinch",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Toast the baguette slices.",
+    "Stir the dill and pepper into the cottage cheese and spread it over the toasts.",
+    "Top each toast with a fold of smoked salmon."
+  ],
+  "notes": [
+    "Smoked salmon is salty, so skip extra salt."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 24 g protein",
+    "proteinContent": "24 g",
+    "caloriesLabel": "about 260 calories",
+    "calorieContent": "260 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "174091",
+        "name": "Bread, french or vienna, whole wheat",
+        "amount": "2 oz (57 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174091/nutrients"
+      },
+      {
+        "fdcId": "173417",
+        "name": "Cheese, cottage, lowfat, 1% milkfat",
+        "amount": "1/3 cup (75 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173417/nutrients"
+      },
+      {
+        "fdcId": "173687",
+        "name": "Fish, salmon, chinook, smoked",
+        "amount": "2 oz (57 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173687/nutrients"
+      },
+      {
+        "fdcId": "172233",
+        "name": "Dill weed, fresh",
+        "amount": "5 sprigs (1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172233/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "jFTCc5wQf2k",
+    "title": "7 High-Protein Snacks Under 300 Calories (Easy Mini Meals) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=jFTCc5wQf2k",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Seven high-protein snacks and mini meals, each under 300 calories: hard-boiled eggs, sea salt edamame, shrimp cocktail, smoked salmon cottage cheese toasts, a Greek yogurt herb dip with veggie sticks, a tuna cucumber tomato salad, and strawberry honey cottage cheese.",
+    "pendingReplacement": true
+  },
+  "collection": "7-high-protein-snacks-under-300-calories",
+  "seriesOrder": 4,
+  "image": "/images/7-high-protein-snacks-under-300-calories.jpg",
+  "imageAlt": "YouTube thumbnail for 7 High-Protein Snacks Under 300 Calories.",
+  "photoCredit": "Photos: Matthew Osier, https://www.pexels.com/photo/9524171/; Helen Brudna, https://www.pexels.com/photo/32065590/"
+}

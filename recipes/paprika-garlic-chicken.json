@@ -1,0 +1,150 @@
+{
+  "slug": "paprika-garlic-chicken",
+  "title": "Paprika Garlic Chicken Breast (skillet)",
+  "description": "Skillet chicken breasts seasoned with paprika and garlic, finished with smashed garlic cloves and fresh thyme.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings (4 oz raw chicken each)",
+  "yieldLabel": "4 servings (4 oz raw chicken each)",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT25M",
+  "totalLabel": "about 25 minutes",
+  "timeSummary": "About 25 minutes total.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "paprika",
+    "garlic",
+    "chicken",
+    "breast",
+    "skillet"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb (454 g)",
+      "item": "boneless skinless chicken breast"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "paprika"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "4",
+      "item": "garlic cloves, smashed"
+    },
+    {
+      "amount": "4 sprigs",
+      "item": "fresh thyme"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Pat the chicken dry and rub it with the paprika, garlic powder, salt, and pepper.",
+    "Heat the oil in a large skillet over medium-high heat.",
+    "Cook the chicken 6 to 7 minutes per side, adding the garlic and thyme after you flip.",
+    "It's done at 165°F (74°C) inside (check the thickest part with a thermometer if you have one).",
+    "Rest 5 minutes, then slice."
+  ],
+  "notes": [
+    "Thick breasts? Slice them in half the long way first, so they cook more evenly and a little faster."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 26 g protein",
+    "proteinContent": "26 g",
+    "caloriesLabel": "about 175 calories",
+    "calorieContent": "175 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "amount": "1 lb (454 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tbsp (13.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "171329",
+        "name": "Spices, paprika",
+        "amount": "1 tsp (2.3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171329/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1/2 tsp (1.55 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "4 cloves (12 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "173470",
+        "name": "Thyme, fresh",
+        "amount": "about 1 tsp leaves (0.8 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173470/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/2 tsp (3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/4 tsp (0.575 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "vfqOO5mTQGM",
+    "title": "26g Protein Paprika Garlic Chicken in 25 Minutes",
+    "url": "https://www.youtube.com/watch?v=vfqOO5mTQGM",
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Skillet chicken breasts seasoned with paprika and garlic, finished with smashed garlic cloves and fresh thyme."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/paprika-garlic-chicken.jpg",
+  "imageAlt": "YouTube thumbnail for Paprika Garlic Chicken Breast (skillet).",
+  "photoCredit": "Photos: IslandHopper X, https://www.pexels.com/video/a-pan-with-chicken-and-spinach-on-it-27612135/; alleksana, https://www.pexels.com/photo/brown-meat-on-black-round-frying-pan-6107764/"
+}

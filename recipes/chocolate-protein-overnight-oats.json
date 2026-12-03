@@ -1,0 +1,127 @@
+{
+  "slug": "chocolate-protein-overnight-oats",
+  "title": "Chocolate Protein Overnight Oats",
+  "description": "Rolled oats mixed with 1% milk, Greek yogurt, unsweetened cocoa, and maple syrup. No protein powder. Prep in 5 minutes, then refrigerate overnight.",
+  "datePublished": "2026-12-02",
+  "yield": "1 jar",
+  "yieldLabel": "1 jar",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT6H5M",
+  "totalLabel": "5 minutes + overnight",
+  "timeSummary": "5 minutes of prep, then refrigerate at least 6 hours or overnight.",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "chocolate",
+    "protein",
+    "overnight",
+    "oats"
+  ],
+  "ingredients": [
+    {
+      "amount": "1/2 cup",
+      "item": "rolled oats"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "1% milk"
+    },
+    {
+      "amount": "1 container (170 g)",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "unsweetened cocoa powder"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "maple syrup"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "salt"
+    }
+  ],
+  "steps": [
+    "Add everything to a jar or bowl.",
+    "Stir until no dry cocoa is left.",
+    "Cover and refrigerate at least 6 hours, or overnight.",
+    "In the morning, stir and eat it cold."
+  ],
+  "notes": [
+    "Too thick in the morning? Stir in a splash of milk (not counted in the nutrition)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 28 g protein",
+    "proteinContent": "28 g",
+    "caloriesLabel": "about 350 calories",
+    "calorieContent": "350 calories",
+    "scope": "per jar",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "173904",
+        "name": "Cereals, oats, regular and quick, not fortified, dry",
+        "amount": "1/2 cup (40.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173904/nutrients"
+      },
+      {
+        "fdcId": "173441",
+        "name": "Milk, fluid, 1% fat, without added vitamin A and vitamin D",
+        "amount": "1/2 cup (122 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173441/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "1 container (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "169593",
+        "name": "Cocoa, dry powder, unsweetened",
+        "amount": "1 tbsp (5.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169593/nutrients"
+      },
+      {
+        "fdcId": "169661",
+        "name": "Syrups, maple",
+        "amount": "2 tsp (13.3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169661/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1 pinch (0.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": null,
+    "title": "28g Protein Chocolate Overnight Oats (No Powder)",
+    "url": null,
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Rolled oats mixed with 1% milk, Greek yogurt, unsweetened cocoa, and maple syrup. No protein powder. Prep in 5 minutes, then refrigerate overnight."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/chocolate-protein-overnight-oats.jpg",
+  "imageAlt": "YouTube thumbnail for Chocolate Protein Overnight Oats.",
+  "photoCredit": "Photos: MART PRODUCTION, https://www.pexels.com/video/a-bowl-of-oatmeal-flavored-with-chocolate-8107792/; caffeine, https://www.pexels.com/photo/eggbeater-over-bowl-17021074/"
+}

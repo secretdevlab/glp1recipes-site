@@ -1,0 +1,168 @@
+{
+  "slug": "sheet-pan-chicken-peppers-green-beans",
+  "title": "Sheet-Pan Chicken with Peppers and Green Beans",
+  "description": "Sheet-Pan Chicken with Peppers and Green Beans. Time: about 35 minutes (10 minutes prep + 20 to 25 minutes roasting). Serving: 1/4 of the pan. Yield: 4 servings.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": "1/4 of the pan",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT35M",
+  "totalLabel": "about 35 minutes (10 minutes prep + 20 to 25 minutes roasting)",
+  "timeSummary": "about 35 minutes (10 minutes prep + 20 to 25 minutes roasting)",
+  "temperatures": [
+    "425°F (220°C)",
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "Meal prep",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "sheet-pan",
+    "chicken",
+    "peppers",
+    "green",
+    "beans"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 1/2 lb (680 g)",
+      "item": "boneless skinless chicken breast, cut into strips"
+    },
+    {
+      "amount": "1 medium (119 g)",
+      "item": "red bell pepper, sliced"
+    },
+    {
+      "amount": "1 large (186 g)",
+      "item": "yellow bell pepper, sliced"
+    },
+    {
+      "amount": "8 oz (227 g)",
+      "item": "green beans, trimmed"
+    },
+    {
+      "amount": "1 medium (196 g)",
+      "item": "zucchini, sliced into half-moons"
+    },
+    {
+      "amount": "1/2 medium (55 g)",
+      "item": "red onion, cut into wedges"
+    },
+    {
+      "amount": "1 tsp (3.1 g)",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1 tsp (2.3 g)",
+      "item": "paprika"
+    },
+    {
+      "amount": "2 Tbsp (27 g)",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tsp salt + 1/2 tsp black pepper",
+      "item": "salt and black pepper"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 425°F (220°C). Line a large rimmed sheet pan (use two if crowded).",
+    "Toss the chicken strips and all the vegetables with the oil, garlic powder, paprika, salt, and pepper.",
+    "Spread everything in one layer so it roasts instead of steams.",
+    "Roast 20 to 25 minutes, stirring once halfway, until the vegetables are tender and the chicken reaches 165°F (74°C) inside.",
+    "Cool slightly, then divide into 4 containers."
+  ],
+  "notes": [
+    "Cut the chicken into even strips so every piece is done at the same time.",
+    "Poultry to 165°F (74°C) (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": {
+    "proteinLabel": "about 41 g protein",
+    "proteinContent": "41 g",
+    "caloriesLabel": "about 320 calories",
+    "calorieContent": "320 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "amount": "1 1/2 lb (680 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "amount": "1 medium (119 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "169383",
+        "name": "Peppers, sweet, yellow, raw",
+        "amount": "1 large (186 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169383/nutrients"
+      },
+      {
+        "fdcId": "169961",
+        "name": "Beans, snap, green, raw",
+        "amount": "8 oz (227 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169961/nutrients"
+      },
+      {
+        "fdcId": "169291",
+        "name": "Squash, summer, zucchini, includes skin, raw",
+        "amount": "1 medium (196 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169291/nutrients"
+      },
+      {
+        "fdcId": "170000",
+        "name": "Onions, raw",
+        "amount": "1/2 medium (55 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170000/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1 tsp (3.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "171329",
+        "name": "Spices, paprika",
+        "amount": "1 tsp (2.3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171329/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "2 Tbsp (27 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "-l2qXO5s4Hw",
+    "title": "Easy High-Protein Meal Prep for the Week: 4 Recipes, 16 Servings | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=-l2qXO5s4Hw",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Four make-ahead recipes, 16 servings: sheet-pan chicken with peppers and green beans, a ground turkey, corn and tomato skillet, a spinach and red pepper frittata, and berry overnight oats, plus refrigerator and freezer storage notes from USDA FSIS and FoodSafety.gov.",
+    "pendingReplacement": true
+  },
+  "collection": "easy-high-protein-meal-prep-week",
+  "seriesOrder": 1,
+  "image": "/images/easy-high-protein-meal-prep-week.jpg",
+  "imageAlt": "YouTube thumbnail for Easy High-Protein Meal Prep for the Week.",
+  "photoCredit": "Photos: Ana Palade, https://www.pexels.com/photo/food-in-a-pan-15735597/; Eddie O., https://www.pexels.com/photo/delicious-frittata-with-arugula-and-cheese-topping-38544360/"
+}

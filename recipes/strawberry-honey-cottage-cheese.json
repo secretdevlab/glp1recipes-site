@@ -1,0 +1,96 @@
+{
+  "slug": "strawberry-honey-cottage-cheese",
+  "title": "Strawberry Honey Cottage Cheese",
+  "description": "Strawberry Honey Cottage Cheese. Time: about 3 minutes. Serving: 1 bowl. Yield: 1 snack.",
+  "datePublished": "2026-12-02",
+  "yield": "1 snack",
+  "yieldLabel": "1 snack",
+  "yieldCount": 1,
+  "serving": "1 bowl",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT3M",
+  "totalLabel": "about 3 minutes",
+  "timeSummary": "about 3 minutes",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "high-protein",
+    "strawberry",
+    "honey",
+    "cottage",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "amount": "3/4 cup (170 g)",
+      "item": "low-fat (1%) cottage cheese"
+    },
+    {
+      "amount": "1/2 cup (83 g)",
+      "item": "sliced strawberries"
+    },
+    {
+      "amount": "1 tsp (7 g)",
+      "item": "honey"
+    }
+  ],
+  "steps": [
+    "Spoon the honey into the bottom of a bowl or glass.",
+    "Add the cottage cheese.",
+    "Top with the strawberries."
+  ],
+  "notes": [
+    "Swap in any berries you have; the protein stays about the same."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 170 calories",
+    "calorieContent": "170 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "173417",
+        "name": "Cheese, cottage, lowfat, 1% milkfat",
+        "amount": "3/4 cup (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173417/nutrients"
+      },
+      {
+        "fdcId": "167762",
+        "name": "Strawberries, raw",
+        "amount": "1/2 cup (83 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167762/nutrients"
+      },
+      {
+        "fdcId": "169640",
+        "name": "Honey",
+        "amount": "1 tsp (7 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169640/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "jFTCc5wQf2k",
+    "title": "7 High-Protein Snacks Under 300 Calories (Easy Mini Meals) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=jFTCc5wQf2k",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Seven high-protein snacks and mini meals, each under 300 calories: hard-boiled eggs, sea salt edamame, shrimp cocktail, smoked salmon cottage cheese toasts, a Greek yogurt herb dip with veggie sticks, a tuna cucumber tomato salad, and strawberry honey cottage cheese.",
+    "pendingReplacement": true
+  },
+  "collection": "7-high-protein-snacks-under-300-calories",
+  "seriesOrder": 7,
+  "image": "/images/7-high-protein-snacks-under-300-calories.jpg",
+  "imageAlt": "YouTube thumbnail for 7 High-Protein Snacks Under 300 Calories.",
+  "photoCredit": "Photos: Matthew Osier, https://www.pexels.com/photo/9524171/; Helen Brudna, https://www.pexels.com/photo/32065590/"
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "greek-yogurt-herb-dip-veggie-sticks",
+  "title": "Greek Yogurt Herb Dip with Veggie Sticks",
+  "description": "Greek Yogurt Herb Dip with Veggie Sticks. Time: about 5 minutes. Serving: 3/4 cup dip + veggies. Yield: 1 snack.",
+  "datePublished": "2026-12-02",
+  "yield": "1 snack",
+  "yieldLabel": "1 snack",
+  "yieldCount": 1,
+  "serving": "3/4 cup dip + veggies",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "about 5 minutes",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "high-protein",
+    "greek",
+    "yogurt",
+    "herb",
+    "dip",
+    "veggie",
+    "sticks"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 container (6 oz / 170 g)",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "1/4 tsp (0.8 g)",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1/4 cup sprigs (2 g)",
+      "item": "fresh dill, chopped"
+    },
+    {
+      "amount": "1 tsp (5 g)",
+      "item": "lemon juice"
+    },
+    {
+      "amount": "1 medium (61 g)",
+      "item": "carrot, cut into sticks"
+    },
+    {
+      "amount": "1/2 cucumber (150 g)",
+      "item": "cucumber, cut into sticks"
+    },
+    {
+      "amount": "pinch",
+      "item": "salt and black pepper"
+    }
+  ],
+  "steps": [
+    "Stir the yogurt, garlic powder, dill, lemon juice, salt, and pepper together.",
+    "Cut the carrot and cucumber into sticks.",
+    "Dip and enjoy. Cover and refrigerate any leftover dip."
+  ],
+  "notes": [
+    "Make the dip the night before; the flavor gets better as it sits."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 19 g protein",
+    "proteinContent": "19 g",
+    "caloriesLabel": "about 150 calories",
+    "calorieContent": "150 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "1 container (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1/4 tsp (0.8 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "172233",
+        "name": "Dill weed, fresh",
+        "amount": "1/4 cup sprigs (2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172233/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "1 tsp (5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "170393",
+        "name": "Carrots, raw",
+        "amount": "1 medium (61 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170393/nutrients"
+      },
+      {
+        "fdcId": "168409",
+        "name": "Cucumber, with peel, raw",
+        "amount": "1/2 cucumber (150 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168409/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "jFTCc5wQf2k",
+    "title": "7 High-Protein Snacks Under 300 Calories (Easy Mini Meals) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=jFTCc5wQf2k",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Seven high-protein snacks and mini meals, each under 300 calories: hard-boiled eggs, sea salt edamame, shrimp cocktail, smoked salmon cottage cheese toasts, a Greek yogurt herb dip with veggie sticks, a tuna cucumber tomato salad, and strawberry honey cottage cheese.",
+    "pendingReplacement": true
+  },
+  "collection": "7-high-protein-snacks-under-300-calories",
+  "seriesOrder": 5,
+  "image": "/images/7-high-protein-snacks-under-300-calories.jpg",
+  "imageAlt": "YouTube thumbnail for 7 High-Protein Snacks Under 300 Calories.",
+  "photoCredit": "Photos: Matthew Osier, https://www.pexels.com/photo/9524171/; Helen Brudna, https://www.pexels.com/photo/32065590/"
+}

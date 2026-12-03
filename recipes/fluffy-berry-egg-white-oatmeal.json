@@ -1,0 +1,129 @@
+{
+  "slug": "fluffy-berry-egg-white-oatmeal",
+  "title": "Fluffy Berry Egg-White Oatmeal",
+  "description": "Fluffy Berry Egg-White Oatmeal. Time: about 10 minutes. Yield: 1 bowl.",
+  "datePublished": "2026-12-02",
+  "yield": "1 bowl",
+  "yieldLabel": "1 bowl",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "about 10 minutes",
+  "temperatures": [
+    "160°F (71°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "fluffy",
+    "berry",
+    "egg-white",
+    "oatmeal"
+  ],
+  "ingredients": [
+    {
+      "amount": "1/3 cup (27 g)",
+      "item": "old-fashioned rolled oats"
+    },
+    {
+      "amount": "1/2 cup (122 g)",
+      "item": "1% milk"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "water"
+    },
+    {
+      "amount": "1/2 cup (122 g)",
+      "item": "liquid egg whites"
+    },
+    {
+      "amount": "1/4 cup (37 g)",
+      "item": "blueberries"
+    },
+    {
+      "amount": "1/4 cup (31 g)",
+      "item": "raspberries"
+    },
+    {
+      "amount": "pinch",
+      "item": "salt"
+    }
+  ],
+  "steps": [
+    "Bring the milk, water, and salt to a simmer in a small saucepan over medium heat.",
+    "Stir in the oats and cook 3 to 4 minutes, stirring now and then.",
+    "Turn the heat to low. Slowly pour in the egg whites while stirring constantly.",
+    "Keep stirring 2 to 3 minutes, until the oatmeal is thick and fluffy and no liquid egg white remains.",
+    "Spoon into a bowl and top with the berries."
+  ],
+  "notes": [
+    "Stir the whole time the egg whites cook so they turn creamy instead of scrambled.",
+    "Egg dishes to 160°F (71°C) (USDA FSIS); cook until no liquid egg white remains. https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 250 calories",
+    "calorieContent": "250 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "173904",
+        "name": "Cereals, oats, regular and quick, not fortified, dry",
+        "amount": "1/3 cup (27 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173904/nutrients"
+      },
+      {
+        "fdcId": "170872",
+        "name": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+        "amount": "1/2 cup (122 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170872/nutrients"
+      },
+      {
+        "fdcId": "172183",
+        "name": "Egg, white, raw, fresh",
+        "amount": "1/2 cup (122 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172183/nutrients"
+      },
+      {
+        "fdcId": "171711",
+        "name": "Blueberries, raw",
+        "amount": "1/4 cup (37 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171711/nutrients"
+      },
+      {
+        "fdcId": "167755",
+        "name": "Raspberries, raw",
+        "amount": "1/4 cup (31 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167755/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "U1w6LHnCmDY",
+    "title": "5 High-Protein Breakfasts for Small Appetites (20g+ Protein Each) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=U1w6LHnCmDY",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Five single-serving breakfasts, each with more than 20 grams of protein: a spinach mushroom omelet, a peanut butter banana Greek yogurt bowl, a savory herb cottage cheese bowl, fluffy berry egg-white oatmeal, and an egg and cheese breakfast wrap.",
+    "pendingReplacement": true
+  },
+  "collection": "5-high-protein-breakfasts-small-appetites",
+  "seriesOrder": 4,
+  "image": "/images/5-high-protein-breakfasts-small-appetites.jpg",
+  "imageAlt": "YouTube thumbnail for 5 High-Protein Breakfasts for Small Appetites.",
+  "photoCredit": "Photos: Yisenia Soto, https://www.pexels.com/photo/healthy-yogurt-bowl-with-fresh-fruits-and-peanut-butter-37164708/; Aleyna Yetkin, https://www.pexels.com/photo/delicious-mushroom-spinach-omelette-close-up-37547474/"
+}

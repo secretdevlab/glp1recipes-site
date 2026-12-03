@@ -1,0 +1,167 @@
+{
+  "slug": "ground-turkey-corn-tomato-skillet",
+  "title": "Ground Turkey, Corn and Tomato Skillet",
+  "description": "Ground Turkey, Corn and Tomato Skillet. Time: about 25 minutes. Serving: 1/4 of the skillet with 1/2 cup rice. Yield: 4 servings.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": "1/4 of the skillet with 1/2 cup rice",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT25M",
+  "totalLabel": "about 25 minutes",
+  "timeSummary": "about 25 minutes",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "Meal prep",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "ground",
+    "turkey",
+    "corn",
+    "tomato",
+    "skillet"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb (453 g)",
+      "item": "93% lean ground turkey"
+    },
+    {
+      "amount": "1 small (70 g)",
+      "item": "onion, diced"
+    },
+    {
+      "amount": "1 cup (136 g)",
+      "item": "frozen corn"
+    },
+    {
+      "amount": "1 tsp (2.7 g)",
+      "item": "chili powder"
+    },
+    {
+      "amount": "1 tsp (2.1 g)",
+      "item": "ground cumin"
+    },
+    {
+      "amount": "1/2 tsp (1.6 g)",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "2 Roma (124 g)",
+      "item": "tomatoes, diced"
+    },
+    {
+      "amount": "2 cups (316 g)",
+      "item": "cooked white rice"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    }
+  ],
+  "steps": [
+    "Heat the oil in a large skillet over medium-high heat. Add the onion and cook 3 minutes.",
+    "Add the turkey and break it up. Cook 7 to 8 minutes, until no pink remains and it reaches 165°F (74°C).",
+    "Stir in the chili powder, cumin, garlic powder, and salt for 30 seconds.",
+    "Add the corn and cook 3 to 4 minutes, until hot.",
+    "Divide the rice and the turkey mixture into 4 containers. Top with the diced tomatoes, or pack them separately to keep them fresh."
+  ],
+  "notes": [
+    "Keep the fresh tomatoes in a small separate cup so they stay bright until you eat.",
+    "Ground poultry to 165°F (74°C) (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": {
+    "proteinLabel": "about 25 g protein",
+    "proteinContent": "25 g",
+    "caloriesLabel": "about 330 calories",
+    "calorieContent": "330 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "172850",
+        "name": "Turkey, ground, 93% lean, 7% fat, raw",
+        "amount": "1 lb (453 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172850/nutrients"
+      },
+      {
+        "fdcId": "170000",
+        "name": "Onions, raw",
+        "amount": "1 small (70 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170000/nutrients"
+      },
+      {
+        "fdcId": "168398",
+        "name": "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared",
+        "amount": "1 cup (136 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168398/nutrients"
+      },
+      {
+        "fdcId": "171319",
+        "name": "Spices, chili powder",
+        "amount": "1 tsp (2.7 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171319/nutrients"
+      },
+      {
+        "fdcId": "170923",
+        "name": "Spices, cumin seed",
+        "amount": "1 tsp (2.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170923/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1/2 tsp (1.55 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "170457",
+        "name": "Tomatoes, red, ripe, raw, year round average",
+        "amount": "2 Roma tomatoes (124 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170457/nutrients"
+      },
+      {
+        "fdcId": "168878",
+        "name": "Rice, white, long-grain, regular, enriched, cooked",
+        "amount": "2 cups (316 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168878/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "-l2qXO5s4Hw",
+    "title": "Easy High-Protein Meal Prep for the Week: 4 Recipes, 16 Servings | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=-l2qXO5s4Hw",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Four make-ahead recipes, 16 servings: sheet-pan chicken with peppers and green beans, a ground turkey, corn and tomato skillet, a spinach and red pepper frittata, and berry overnight oats, plus refrigerator and freezer storage notes from USDA FSIS and FoodSafety.gov.",
+    "pendingReplacement": true
+  },
+  "collection": "easy-high-protein-meal-prep-week",
+  "seriesOrder": 2,
+  "image": "/images/easy-high-protein-meal-prep-week.jpg",
+  "imageAlt": "YouTube thumbnail for Easy High-Protein Meal Prep for the Week.",
+  "photoCredit": "Photos: Ana Palade, https://www.pexels.com/photo/food-in-a-pan-15735597/; Eddie O., https://www.pexels.com/photo/delicious-frittata-with-arugula-and-cheese-topping-38544360/"
+}

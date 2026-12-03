@@ -1,0 +1,138 @@
+{
+  "slug": "pan-seared-salmon",
+  "title": "Pan-Seared Salmon with Lemon",
+  "description": "Seasoned salmon fillets pan-seared in olive oil and finished with lemon wedges.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings (1 fillet each)",
+  "yieldLabel": "4 servings (1 fillet each)",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT15M",
+  "totalLabel": "about 15 minutes",
+  "timeSummary": "About 15 minutes total.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "pan-seared",
+    "salmon",
+    "lemon"
+  ],
+  "ingredients": [
+    {
+      "amount": "4 fillets, about 5 oz each (1 1/4 lb, 567 g)",
+      "item": "salmon"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "paprika"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    },
+    {
+      "amount": "1",
+      "item": "lemon, cut into wedges"
+    }
+  ],
+  "steps": [
+    "Pat the salmon dry and season it with the paprika, garlic powder, salt, and pepper.",
+    "Heat the oil in a large skillet over medium-high heat.",
+    "Cook the salmon 4 minutes, flip, and cook 3 to 4 minutes more.",
+    "It's done at 145°F (63°C) in the thickest part.",
+    "Squeeze on the lemon and serve."
+  ],
+  "notes": [
+    "Skin-on fillets? Start them skin side down, and don't move them until the skin releases from the pan."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 29 g protein",
+    "proteinContent": "29 g",
+    "caloriesLabel": "about 320 calories",
+    "calorieContent": "320 calories",
+    "scope": "per fillet",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "175167",
+        "name": "Fish, salmon, Atlantic, farmed, raw",
+        "amount": "4 fillets, about 5 oz each (567 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175167/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "2 tsp (9 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "171329",
+        "name": "Spices, paprika",
+        "amount": "1 tsp (2.3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171329/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1 tsp (3.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "167746",
+        "name": "Lemons, raw, without peel",
+        "amount": "1 lemon (58 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167746/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/2 tsp (3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/4 tsp (0.575 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "Nbew-1xG0y4",
+    "title": "29g Protein Pan-Seared Salmon in 15 Minutes",
+    "url": "https://www.youtube.com/watch?v=Nbew-1xG0y4",
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Seasoned salmon fillets pan-seared in olive oil and finished with lemon wedges."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/pan-seared-salmon.jpg",
+  "imageAlt": "YouTube thumbnail for Pan-Seared Salmon with Lemon.",
+  "photoCredit": "Photos: Giovanna Kamimura, https://www.pexels.com/photo/delicious-grilled-salmon-fillets-on-plate-31043029/; IslandHopper X, https://www.pexels.com/video/cooking-perfectly-seared-salmon-fillets-35759031/"
+}

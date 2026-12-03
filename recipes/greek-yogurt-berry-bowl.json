@@ -1,0 +1,117 @@
+{
+  "slug": "greek-yogurt-berry-bowl",
+  "title": "High-Protein Greek Yogurt Berry Bowl",
+  "description": "A small no-cook Greek yogurt berry bowl with granola and honey, ready in about 5 minutes.",
+  "datePublished": "2026-12-02",
+  "yield": "1 bowl (1 serving)",
+  "yieldLabel": "1 bowl (1 serving)",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "About 5 minutes. No cooking.",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "greek",
+    "yogurt",
+    "berry",
+    "bowl"
+  ],
+  "ingredients": [
+    {
+      "amount": "8 oz (227 g)",
+      "item": "plain nonfat Greek yogurt (about 1 cup)"
+    },
+    {
+      "amount": "1/2 cup (83 g)",
+      "item": "sliced strawberries"
+    },
+    {
+      "amount": "1/4 cup (37 g)",
+      "item": "blueberries"
+    },
+    {
+      "amount": "2 tbsp (15 g)",
+      "item": "granola"
+    },
+    {
+      "amount": "1 tsp (7 g)",
+      "item": "honey"
+    }
+  ],
+  "steps": [
+    "Spoon the yogurt into a small bowl and smooth the top.",
+    "Slice the strawberries.",
+    "Add the strawberries and blueberries, then sprinkle on the granola.",
+    "Drizzle with the honey and eat right away so the granola stays crunchy."
+  ],
+  "notes": [
+    "Short on time? Slice the strawberries the night before and keep them covered in the fridge, then build the bowl in the morning."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 26 g protein",
+    "proteinContent": "26 g",
+    "caloriesLabel": "about 280 calories",
+    "calorieContent": "280 calories",
+    "scope": "per bowl",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "330137",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "8 oz (227 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/330137/nutrients"
+      },
+      {
+        "fdcId": "167762",
+        "name": "Strawberries, raw",
+        "amount": "1/2 cup sliced (83 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167762/nutrients"
+      },
+      {
+        "fdcId": "171711",
+        "name": "Blueberries, raw",
+        "amount": "1/4 cup (37 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171711/nutrients"
+      },
+      {
+        "fdcId": "171646",
+        "name": "Cereals ready-to-eat, granola, homemade",
+        "amount": "2 tbsp (15 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171646/nutrients"
+      },
+      {
+        "fdcId": "169640",
+        "name": "Honey",
+        "amount": "1 tsp (7 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169640/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "RfiYdwCVgl4",
+    "title": "26g Protein Greek Yogurt Berry Bowl in 5 Minutes",
+    "url": "https://www.youtube.com/watch?v=RfiYdwCVgl4",
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "A small no-cook Greek yogurt berry bowl with granola and honey, ready in about 5 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/greek-yogurt-berry-bowl.jpg",
+  "imageAlt": "YouTube thumbnail for High-Protein Greek Yogurt Berry Bowl.",
+  "photoCredit": "Photos: Sofía Nuñez, https://www.pexels.com/photo/yogurt-with-fruits-17834128/; Foodie Factor, https://www.pexels.com/photo/acai-bowl-with-mixed-berries-566564/"
+}

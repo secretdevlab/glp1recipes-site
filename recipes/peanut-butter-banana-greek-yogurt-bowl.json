@@ -1,0 +1,108 @@
+{
+  "slug": "peanut-butter-banana-greek-yogurt-bowl",
+  "title": "Peanut Butter Banana Greek Yogurt Bowl",
+  "description": "Peanut Butter Banana Greek Yogurt Bowl. Time: about 5 minutes. Yield: 1 bowl.",
+  "datePublished": "2026-12-02",
+  "yield": "1 bowl",
+  "yieldLabel": "1 bowl",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "about 5 minutes",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "peanut",
+    "butter",
+    "banana",
+    "greek",
+    "yogurt",
+    "bowl"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 container (6 oz / 170 g)",
+      "item": "plain nonfat Greek yogurt (about 3/4 cup)"
+    },
+    {
+      "amount": "1/2 small (50 g)",
+      "item": "banana, sliced"
+    },
+    {
+      "amount": "1/4 cup (42 g)",
+      "item": "sliced strawberries"
+    },
+    {
+      "amount": "1 Tbsp (16 g)",
+      "item": "smooth peanut butter"
+    }
+  ],
+  "steps": [
+    "Spoon the yogurt into a bowl and smooth the top.",
+    "Arrange the banana and strawberry slices on top.",
+    "Warm the peanut butter for a few seconds if it is stiff, then drizzle it over the bowl."
+  ],
+  "notes": [
+    "Want it sweeter without more sugar? Mash a few banana slices into the yogurt before topping."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 250 calories",
+    "calorieContent": "250 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "1 container (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "173944",
+        "name": "Bananas, raw",
+        "amount": "1/2 small (50 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients"
+      },
+      {
+        "fdcId": "167762",
+        "name": "Strawberries, raw",
+        "amount": "1/4 cup (42 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167762/nutrients"
+      },
+      {
+        "fdcId": "172470",
+        "name": "Peanut butter, smooth style, without salt",
+        "amount": "1 Tbsp (16 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172470/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "U1w6LHnCmDY",
+    "title": "5 High-Protein Breakfasts for Small Appetites (20g+ Protein Each) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=U1w6LHnCmDY",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Five single-serving breakfasts, each with more than 20 grams of protein: a spinach mushroom omelet, a peanut butter banana Greek yogurt bowl, a savory herb cottage cheese bowl, fluffy berry egg-white oatmeal, and an egg and cheese breakfast wrap.",
+    "pendingReplacement": true
+  },
+  "collection": "5-high-protein-breakfasts-small-appetites",
+  "seriesOrder": 2,
+  "image": "/images/5-high-protein-breakfasts-small-appetites.jpg",
+  "imageAlt": "YouTube thumbnail for 5 High-Protein Breakfasts for Small Appetites.",
+  "photoCredit": "Photos: Yisenia Soto, https://www.pexels.com/photo/healthy-yogurt-bowl-with-fresh-fruits-and-peanut-butter-37164708/; Aleyna Yetkin, https://www.pexels.com/photo/delicious-mushroom-spinach-omelette-close-up-37547474/"
+}
