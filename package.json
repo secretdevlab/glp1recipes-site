@@ -1,0 +1,16 @@
+{
+  "name": "glp1recipes-site",
+  "private": true,
+  "type": "module",
+  "description": "Static recipe site for the GLP1 Recipes YouTube channel.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "new-recipe": "node scripts/new-recipe.mjs",
+    "set-video": "node scripts/set-video.mjs",
+    "preview": "node scripts/build.mjs && node scripts/preview.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

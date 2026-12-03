@@ -1,0 +1,43 @@
+{
+  "name": "GLP1 Recipes",
+  "url": "https://secretdevlab.github.io/glp1recipes-site",
+  "handle": "@glp1recipesonly",
+  "channelUrl": "https://www.youtube.com/channel/UCWwqRkb5yZ_9yL4Z6LzKeTA",
+  "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
+  "locale": "en",
+  "description": "High-protein, smaller-portion recipes for people on GLP-1 medications, with the ingredients, steps, and USDA FoodData Central estimates from the GLP1 Recipes channel.",
+  "defaultImage": "/images/5-high-protein-breakfasts-small-appetites.jpg",
+  "defaultImageAlt": "YouTube thumbnail for 5 High-Protein Breakfasts for Small Appetites.",
+  "imageWidth": 1280,
+  "imageHeight": 720,
+  "tags": [
+    {
+      "name": "Breakfast",
+      "description": "Morning bowls, eggs, oats, and other breakfasts."
+    },
+    {
+      "name": "Lunch",
+      "description": "Midday bowls and salads."
+    },
+    {
+      "name": "Dinner",
+      "description": "Main dishes."
+    },
+    {
+      "name": "Snacks",
+      "description": "Smaller plates and mini meals."
+    },
+    {
+      "name": "Meal prep",
+      "description": "Make-ahead recipes from the meal prep video."
+    },
+    {
+      "name": "No-cook",
+      "description": "Recipes with no cooking step."
+    },
+    {
+      "name": "High-protein",
+      "description": "Recipes that publish a USDA FoodData Central protein estimate for the amounts on the page."
+    }
+  ]
+}

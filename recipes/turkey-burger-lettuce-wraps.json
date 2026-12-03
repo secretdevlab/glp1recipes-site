@@ -1,0 +1,149 @@
+{
+  "slug": "turkey-burger-lettuce-wraps",
+  "title": "Turkey Burger Lettuce Wraps",
+  "description": "Lean turkey burger patties wrapped in butter lettuce leaves with sliced tomato.",
+  "datePublished": "2026-12-02",
+  "yield": "4 wraps",
+  "yieldLabel": "4 wraps",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes total.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "turkey",
+    "burger",
+    "lettuce",
+    "wraps"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb",
+      "item": "93% lean ground turkey"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "onion powder"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "8 large",
+      "item": "butter lettuce leaves"
+    },
+    {
+      "amount": "1 medium",
+      "item": "tomato, sliced"
+    }
+  ],
+  "steps": [
+    "Mix the turkey with the garlic powder, onion powder, salt, and pepper, then shape 4 patties about 3/4 inch thick.",
+    "Heat the oil in a skillet over medium-high heat.",
+    "Cook the patties 4 to 5 minutes per side.",
+    "They're done at 165°F (74°C) in the center.",
+    "Wrap each patty in 2 lettuce leaves with tomato slices."
+  ],
+  "notes": [
+    "Press a shallow dent in the middle of each patty so it stays flat as it cooks."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 190 calories",
+    "calorieContent": "190 calories",
+    "scope": "per wrap",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "172850",
+        "name": "Turkey, ground, 93% lean, 7% fat, raw",
+        "amount": "1 lb (453.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172850/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1/2 tsp (1.55 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "171327",
+        "name": "Spices, onion powder",
+        "amount": "1/2 tsp (1.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171327/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/2 tsp (3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/4 tsp (0.575 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "168429",
+        "name": "Lettuce, butterhead (includes boston and bibb types), raw",
+        "amount": "8 large leaves (120 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168429/nutrients"
+      },
+      {
+        "fdcId": "170457",
+        "name": "Tomatoes, red, ripe, raw, year round average",
+        "amount": "1 medium (123 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170457/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "3OB4viGiSPU",
+    "title": "22g Protein Turkey Burger Lettuce Wraps",
+    "url": "https://www.youtube.com/watch?v=3OB4viGiSPU",
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Lean turkey burger patties wrapped in butter lettuce leaves with sliced tomato."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/turkey-burger-lettuce-wraps.jpg",
+  "imageAlt": "YouTube thumbnail for Turkey Burger Lettuce Wraps.",
+  "photoCredit": "Photo: Horizon Content, https://www.pexels.com/photo/close-up-shot-of-delicious-food-3826022/"
+}

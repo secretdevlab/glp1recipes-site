@@ -1,0 +1,139 @@
+{
+  "slug": "honey-garlic-chicken-skewers",
+  "title": "Honey Garlic Chicken Skewers",
+  "description": "Chicken breast cubes in a honey, garlic, and low-sodium soy marinade, grilled or broiled on skewers.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT35M",
+  "totalLabel": "about 35 minutes",
+  "timeSummary": "About 35 minutes total, including a 15-minute marinade.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "honey",
+    "garlic",
+    "chicken",
+    "skewers"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb",
+      "item": "boneless skinless chicken breast, cubed"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "low-sodium soy sauce"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "honey"
+    },
+    {
+      "amount": "3",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "canola oil"
+    },
+    {
+      "amount": "2",
+      "item": "green onions, sliced"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Mix the soy sauce, honey, garlic, oil, and pepper; toss the chicken and let it sit 15 minutes in the fridge.",
+    "Thread the chicken onto skewers.",
+    "Grill or broil over medium-high heat for 10 to 12 minutes, turning every few minutes.",
+    "They're done at 165°F (74°C) in the center.",
+    "Top with the green onions. Throw away any leftover marinade."
+  ],
+  "notes": [
+    "Using wooden skewers? Soak them in water for 15 minutes so they don't burn."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 26 g protein",
+    "proteinContent": "26 g",
+    "caloriesLabel": "about 170 calories",
+    "calorieContent": "170 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "amount": "1 lb (453.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "172473",
+        "name": "Soy sauce made from soy and wheat (shoyu), low sodium",
+        "amount": "2 tbsp (28.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172473/nutrients"
+      },
+      {
+        "fdcId": "169640",
+        "name": "Honey",
+        "amount": "1 tbsp (21 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169640/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "3 cloves (9 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "172336",
+        "name": "Oil, canola",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172336/nutrients"
+      },
+      {
+        "fdcId": "170005",
+        "name": "Onions, spring or scallions (includes tops and bulb), raw",
+        "amount": "2 medium (30 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170005/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/4 tsp (0.575 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": null,
+    "title": "26g Protein Honey Garlic Chicken Skewers",
+    "url": null,
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Chicken breast cubes in a honey, garlic, and low-sodium soy marinade, grilled or broiled on skewers."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/honey-garlic-chicken-skewers.jpg",
+  "imageAlt": "YouTube thumbnail for Honey Garlic Chicken Skewers.",
+  "photoCredit": "Photos: Marvin Sacdalan, https://www.pexels.com/photo/cooked-meat-on-white-ceramic-plate-13065186/; Tiya Nh, https://www.pexels.com/photo/delicious-grilled-teriyaki-chicken-skewers-37073896/"
+}

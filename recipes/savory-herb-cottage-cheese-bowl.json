@@ -1,0 +1,121 @@
+{
+  "slug": "savory-herb-cottage-cheese-bowl",
+  "title": "Savory Herb Cottage Cheese Bowl",
+  "description": "Savory Herb Cottage Cheese Bowl. Time: about 5 minutes. Serving: 1 bowl + 1 slice toast. Yield: 1 bowl.",
+  "datePublished": "2026-12-02",
+  "yield": "1 bowl",
+  "yieldLabel": "1 bowl",
+  "yieldCount": 1,
+  "serving": "1 bowl + 1 slice toast",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "about 5 minutes",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "savory",
+    "herb",
+    "cottage",
+    "cheese",
+    "bowl"
+  ],
+  "ingredients": [
+    {
+      "amount": "3/4 cup (170 g)",
+      "item": "low-fat (1%) cottage cheese"
+    },
+    {
+      "amount": "1 medium (15 g)",
+      "item": "green onion, thinly sliced"
+    },
+    {
+      "amount": "5 sprigs (1 g)",
+      "item": "fresh dill, chopped"
+    },
+    {
+      "amount": "1/4 tsp (0.6 g)",
+      "item": "paprika"
+    },
+    {
+      "amount": "1 slice (32 g)",
+      "item": "whole-wheat bread, toasted"
+    },
+    {
+      "amount": "pinch",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Spoon the cottage cheese into a bowl.",
+    "Top with the green onion and dill, then sprinkle with paprika and black pepper.",
+    "Toast the bread and eat it on the side, or spoon the cottage cheese right onto the toast."
+  ],
+  "notes": [
+    "Not a fan of the curds? Blend the cottage cheese for 20 seconds first for a smooth, creamy spread."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 25 g protein",
+    "proteinContent": "25 g",
+    "caloriesLabel": "about 210 calories",
+    "calorieContent": "210 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "173417",
+        "name": "Cheese, cottage, lowfat, 1% milkfat",
+        "amount": "3/4 cup (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173417/nutrients"
+      },
+      {
+        "fdcId": "170005",
+        "name": "Onions, spring or scallions (includes tops and bulb), raw",
+        "amount": "1 medium (15 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170005/nutrients"
+      },
+      {
+        "fdcId": "172233",
+        "name": "Dill weed, fresh",
+        "amount": "5 sprigs (1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172233/nutrients"
+      },
+      {
+        "fdcId": "171329",
+        "name": "Spices, paprika",
+        "amount": "1/4 tsp (0.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171329/nutrients"
+      },
+      {
+        "fdcId": "172688",
+        "name": "Bread, whole-wheat, commercially prepared",
+        "amount": "1 slice (32 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172688/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "U1w6LHnCmDY",
+    "title": "5 High-Protein Breakfasts for Small Appetites (20g+ Protein Each) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=U1w6LHnCmDY",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Five single-serving breakfasts, each with more than 20 grams of protein: a spinach mushroom omelet, a peanut butter banana Greek yogurt bowl, a savory herb cottage cheese bowl, fluffy berry egg-white oatmeal, and an egg and cheese breakfast wrap.",
+    "pendingReplacement": true
+  },
+  "collection": "5-high-protein-breakfasts-small-appetites",
+  "seriesOrder": 3,
+  "image": "/images/5-high-protein-breakfasts-small-appetites.jpg",
+  "imageAlt": "YouTube thumbnail for 5 High-Protein Breakfasts for Small Appetites.",
+  "photoCredit": "Photos: Yisenia Soto, https://www.pexels.com/photo/healthy-yogurt-bowl-with-fresh-fruits-and-peanut-butter-37164708/; Aleyna Yetkin, https://www.pexels.com/photo/delicious-mushroom-spinach-omelette-close-up-37547474/"
+}

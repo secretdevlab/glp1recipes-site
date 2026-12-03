@@ -1,0 +1,168 @@
+{
+  "slug": "chicken-fajita-skillet",
+  "title": "Chicken Fajita Skillet",
+  "description": "Chicken breast strips cooked with peppers and onion in chili powder, cumin, and garlic powder, finished with lime. No tortillas.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT25M",
+  "totalLabel": "about 25 minutes",
+  "timeSummary": "About 25 minutes total.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "chicken",
+    "fajita",
+    "skillet"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb",
+      "item": "chicken breast, thin strips"
+    },
+    {
+      "amount": "1",
+      "item": "red bell pepper, sliced"
+    },
+    {
+      "amount": "1",
+      "item": "green bell pepper, sliced"
+    },
+    {
+      "amount": "1",
+      "item": "onion, sliced"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "chili powder"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "ground cumin"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1",
+      "item": "lime, juiced"
+    }
+  ],
+  "steps": [
+    "Toss the chicken with the chili powder, cumin, garlic powder, and salt.",
+    "Heat half the oil in a large skillet over medium-high heat.",
+    "Cook the chicken 5 to 6 minutes, until it reaches 165°F (74°C), then set it aside.",
+    "Add the rest of the oil, the peppers, and the onion, and cook 5 to 6 minutes.",
+    "Return the chicken and squeeze the lime over the top."
+  ],
+  "notes": [
+    "Slice the chicken thin and even so every strip cooks at the same time."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 27 g protein",
+    "proteinContent": "27 g",
+    "caloriesLabel": "about 200 calories",
+    "calorieContent": "200 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "amount": "1 lb (453.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "amount": "1 medium red bell pepper (119 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "170427",
+        "name": "Peppers, sweet, green, raw",
+        "amount": "1 medium green bell pepper (119 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170427/nutrients"
+      },
+      {
+        "fdcId": "170000",
+        "name": "Onions, raw",
+        "amount": "1 medium onion (110 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170000/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tbsp (13.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "171319",
+        "name": "Spices, chili powder",
+        "amount": "1 tsp (2.7 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171319/nutrients"
+      },
+      {
+        "fdcId": "170923",
+        "name": "Spices, cumin seed",
+        "amount": "1 tsp (2.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170923/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1/2 tsp (1.55 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/2 tsp (3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "168156",
+        "name": "Lime juice, raw",
+        "amount": "1 lime, juiced (44 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168156/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": null,
+    "title": "27g Protein Chicken Fajita Skillet in 25 Minutes",
+    "url": null,
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Chicken breast strips cooked with peppers and onion in chili powder, cumin, and garlic powder, finished with lime. No tortillas."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/chicken-fajita-skillet.jpg",
+  "imageAlt": "YouTube thumbnail for Chicken Fajita Skillet.",
+  "photoCredit": "Photo: César O'neill, https://www.pexels.com/photo/delicious-chicken-fajitas-on-sizzling-skillet-38366547/"
+}

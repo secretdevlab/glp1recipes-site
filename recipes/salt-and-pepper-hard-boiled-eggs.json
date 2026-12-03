@@ -1,0 +1,82 @@
+{
+  "slug": "salt-and-pepper-hard-boiled-eggs",
+  "title": "Salt and Pepper Hard-Boiled Eggs",
+  "description": "Salt and Pepper Hard-Boiled Eggs. Time: about 20 minutes (mostly hands-off). Serving: 2 eggs. Yield: 1 snack.",
+  "datePublished": "2026-12-02",
+  "yield": "1 snack",
+  "yieldLabel": "1 snack",
+  "yieldCount": 1,
+  "serving": "2 eggs",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes (mostly hands-off)",
+  "timeSummary": "about 20 minutes (mostly hands-off)",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "high-protein",
+    "salt",
+    "pepper",
+    "hard-boiled",
+    "eggs"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 large (100 g)",
+      "item": "eggs, hard-boiled"
+    },
+    {
+      "amount": "pinch",
+      "item": "salt, black pepper, and paprika"
+    }
+  ],
+  "steps": [
+    "Put the eggs in a saucepan and cover with cold water by 1 inch.",
+    "Bring to a boil, cover, take the pan off the heat, and let stand 12 minutes.",
+    "Move the eggs to ice water for 5 minutes, then peel.",
+    "Halve and sprinkle with salt, pepper, and a pinch of paprika."
+  ],
+  "notes": [
+    "Boil a dozen at once: hard-cooked eggs keep 1 week in the fridge.",
+    "Hard-cooked eggs keep 1 week refrigerated and should not be frozen (FoodSafety.gov Cold Food Storage Chart). https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+  ],
+  "nutrition": {
+    "proteinLabel": "about 13 g protein",
+    "proteinContent": "13 g",
+    "caloriesLabel": "about 160 calories",
+    "calorieContent": "160 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "173424",
+        "name": "Egg, whole, cooked, hard-boiled",
+        "amount": "2 large (100 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173424/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "jFTCc5wQf2k",
+    "title": "7 High-Protein Snacks Under 300 Calories (Easy Mini Meals) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=jFTCc5wQf2k",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Seven high-protein snacks and mini meals, each under 300 calories: hard-boiled eggs, sea salt edamame, shrimp cocktail, smoked salmon cottage cheese toasts, a Greek yogurt herb dip with veggie sticks, a tuna cucumber tomato salad, and strawberry honey cottage cheese.",
+    "pendingReplacement": true
+  },
+  "collection": "7-high-protein-snacks-under-300-calories",
+  "seriesOrder": 1,
+  "image": "/images/7-high-protein-snacks-under-300-calories.jpg",
+  "imageAlt": "YouTube thumbnail for 7 High-Protein Snacks Under 300 Calories.",
+  "photoCredit": "Photos: Matthew Osier, https://www.pexels.com/photo/9524171/; Helen Brudna, https://www.pexels.com/photo/32065590/"
+}

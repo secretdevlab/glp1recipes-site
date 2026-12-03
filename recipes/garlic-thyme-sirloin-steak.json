@@ -1,0 +1,140 @@
+{
+  "slug": "garlic-thyme-sirloin-steak",
+  "title": "Garlic Thyme Sirloin Steak",
+  "description": "Top sirloin seared in a heavy skillet with olive oil, butter, smashed garlic, and fresh thyme.",
+  "datePublished": "2026-12-02",
+  "yield": "4 servings (4 oz raw steak each)",
+  "yieldLabel": "4 servings (4 oz raw steak each)",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes total, including a 5-minute rest.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "garlic",
+    "thyme",
+    "sirloin",
+    "steak"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb (454 g)",
+      "item": "top sirloin steak, about 1 inch thick, fat trimmed"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "butter"
+    },
+    {
+      "amount": "3",
+      "item": "garlic cloves, smashed"
+    },
+    {
+      "amount": "4 sprigs",
+      "item": "fresh thyme"
+    },
+    {
+      "amount": "3/4 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Pat the steak dry and season it with the salt and pepper.",
+    "Heat the oil in a heavy skillet over medium-high heat.",
+    "Sear the steak 4 minutes, flip, then add the butter, garlic, and thyme.",
+    "Spoon the butter over the steak for 3 to 4 minutes, until it reads 145°F (63°C) for medium.",
+    "Rest 5 minutes, then slice it thin against the grain."
+  ],
+  "notes": [
+    "Slicing thin against the grain makes each bite more tender, and 4 ounces raw is one serving.",
+    "The 5-minute rest covers the USDA rest of at least 3 minutes after 145°F (63°C)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 25 g protein",
+    "proteinContent": "25 g",
+    "caloriesLabel": "about 210 calories",
+    "calorieContent": "210 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "174763",
+        "name": "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, choice, raw",
+        "amount": "1 lb (454 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174763/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tbsp (13.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "173410",
+        "name": "Butter, salted",
+        "amount": "1 tbsp (14.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173410/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "3 cloves (9 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "173470",
+        "name": "Thyme, fresh",
+        "amount": "about 1 tsp leaves (0.8 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173470/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "3/4 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/2 tsp (1.15 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "ozfAQ5JTt98",
+    "title": "25g Protein Garlic Thyme Sirloin Steak",
+    "url": "https://www.youtube.com/watch?v=ozfAQ5JTt98",
+    "uploadDate": "2026-12-02",
+    "type": "short",
+    "description": "Top sirloin seared in a heavy skillet with olive oil, butter, smashed garlic, and fresh thyme."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/garlic-thyme-sirloin-steak.jpg",
+  "imageAlt": "YouTube thumbnail for Garlic Thyme Sirloin Steak.",
+  "photoCredit": "Photos: Emre Vonal, https://www.pexels.com/photo/sliced-steak-on-a-wooden-chopping-board-7712535/; Deane Bayas, https://www.pexels.com/photo/steak-on-a-pan-13854062/"
+}

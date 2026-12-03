@@ -1,0 +1,107 @@
+{
+  "slug": "classic-shrimp-cocktail",
+  "title": "Classic Shrimp Cocktail",
+  "description": "Classic Shrimp Cocktail. Time: about 10 minutes. Serving: 4 oz shrimp + sauce. Yield: 1 snack.",
+  "datePublished": "2026-12-02",
+  "yield": "1 snack",
+  "yieldLabel": "1 snack",
+  "yieldCount": 1,
+  "serving": "4 oz shrimp + sauce",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "about 10 minutes",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "high-protein",
+    "classic",
+    "shrimp",
+    "cocktail"
+  ],
+  "ingredients": [
+    {
+      "amount": "4 oz (113 g)",
+      "item": "cooked, peeled shrimp, chilled"
+    },
+    {
+      "amount": "2 Tbsp (34 g)",
+      "item": "ketchup"
+    },
+    {
+      "amount": "1 tsp (5 g)",
+      "item": "prepared horseradish"
+    },
+    {
+      "amount": "1 tsp (5 g)",
+      "item": "lemon juice"
+    }
+  ],
+  "steps": [
+    "If the shrimp are frozen, thaw them in the refrigerator and pat dry.",
+    "Stir the ketchup, horseradish, and lemon juice together.",
+    "Hang the shrimp around a small glass or bowl of the sauce and serve cold."
+  ],
+  "notes": [
+    "Like it spicier? Add a little more horseradish.",
+    "Shrimp keep 3 to 5 days refrigerated (FoodSafety.gov Cold Food Storage Chart). https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+    "Thaw frozen shrimp in the refrigerator (USDA FSIS). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
+  ],
+  "nutrition": {
+    "proteinLabel": "about 26 g protein",
+    "proteinContent": "26 g",
+    "caloriesLabel": "about 170 calories",
+    "calorieContent": "170 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "171971",
+        "name": "Crustaceans, shrimp, mixed species, cooked, moist heat",
+        "amount": "4 oz (113 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171971/nutrients"
+      },
+      {
+        "fdcId": "168556",
+        "name": "Catsup",
+        "amount": "2 Tbsp (34 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168556/nutrients"
+      },
+      {
+        "fdcId": "173472",
+        "name": "Horseradish, prepared",
+        "amount": "1 tsp (5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173472/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "1 tsp (5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "jFTCc5wQf2k",
+    "title": "7 High-Protein Snacks Under 300 Calories (Easy Mini Meals) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=jFTCc5wQf2k",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Seven high-protein snacks and mini meals, each under 300 calories: hard-boiled eggs, sea salt edamame, shrimp cocktail, smoked salmon cottage cheese toasts, a Greek yogurt herb dip with veggie sticks, a tuna cucumber tomato salad, and strawberry honey cottage cheese.",
+    "pendingReplacement": true
+  },
+  "collection": "7-high-protein-snacks-under-300-calories",
+  "seriesOrder": 3,
+  "image": "/images/7-high-protein-snacks-under-300-calories.jpg",
+  "imageAlt": "YouTube thumbnail for 7 High-Protein Snacks Under 300 Calories.",
+  "photoCredit": "Photos: Matthew Osier, https://www.pexels.com/photo/9524171/; Helen Brudna, https://www.pexels.com/photo/32065590/"
+}

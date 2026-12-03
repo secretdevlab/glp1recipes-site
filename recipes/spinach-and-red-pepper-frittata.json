@@ -1,0 +1,157 @@
+{
+  "slug": "spinach-and-red-pepper-frittata",
+  "title": "Spinach and Red Pepper Frittata",
+  "description": "Spinach and Red Pepper Frittata. Time: about 30 minutes. Serving: 2 wedges (1/4 of the frittata). Yield: 8 wedges (4 servings).",
+  "datePublished": "2026-12-02",
+  "yield": "8 wedges (4 servings)",
+  "yieldLabel": "8 wedges (4 servings)",
+  "yieldCount": 4,
+  "serving": "2 wedges (1/4 of the frittata)",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT30M",
+  "totalLabel": "about 30 minutes",
+  "timeSummary": "about 30 minutes",
+  "temperatures": [
+    "375°F (190°C)",
+    "160°F (71°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "Meal prep",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "spinach",
+    "red",
+    "pepper",
+    "frittata"
+  ],
+  "ingredients": [
+    {
+      "amount": "8 large",
+      "item": "eggs"
+    },
+    {
+      "amount": "1 cup (243 g)",
+      "item": "liquid egg whites"
+    },
+    {
+      "amount": "1/2 cup (113 g)",
+      "item": "low-fat (1%) cottage cheese"
+    },
+    {
+      "amount": "2 cups (60 g)",
+      "item": "baby spinach"
+    },
+    {
+      "amount": "1 medium (119 g)",
+      "item": "red bell pepper, diced"
+    },
+    {
+      "amount": "1/4 cup (20 g)",
+      "item": "shredded parmesan"
+    },
+    {
+      "amount": "1 cup (20 g)",
+      "item": "arugula, for topping"
+    },
+    {
+      "amount": "1 Tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp salt + 1/4 tsp black pepper",
+      "item": "salt and black pepper"
+    }
+  ],
+  "steps": [
+    "Heat the oven to 375°F (190°C).",
+    "Heat the oil in a 10-inch oven-safe nonstick skillet over medium heat. Cook the bell pepper 3 minutes, then add the spinach until wilted.",
+    "Whisk the eggs, egg whites, cottage cheese, salt, and pepper. Pour over the vegetables and cook 2 to 3 minutes, until the edges start to set.",
+    "Sprinkle with the parmesan and bake 15 to 18 minutes, until the center is set and reaches 160°F (71°C).",
+    "Cool 10 minutes, cut into 8 wedges, and top with arugula when you serve it."
+  ],
+  "notes": [
+    "Store the arugula separately and add it right before eating so it stays crisp.",
+    "Egg dishes to 160°F (71°C) (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": {
+    "proteinLabel": "about 25 g protein",
+    "proteinContent": "25 g",
+    "caloriesLabel": "about 260 calories",
+    "calorieContent": "260 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "8 large (400 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "172183",
+        "name": "Egg, white, raw, fresh",
+        "amount": "1 cup (243 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172183/nutrients"
+      },
+      {
+        "fdcId": "173417",
+        "name": "Cheese, cottage, lowfat, 1% milkfat",
+        "amount": "1/2 cup (113 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173417/nutrients"
+      },
+      {
+        "fdcId": "168462",
+        "name": "Spinach, raw",
+        "amount": "2 cups (60 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168462/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "amount": "1 medium (119 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "173431",
+        "name": "Cheese, parmesan, shredded",
+        "amount": "1/4 cup (20 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173431/nutrients"
+      },
+      {
+        "fdcId": "169387",
+        "name": "Arugula, raw",
+        "amount": "1 cup (20 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169387/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 Tbsp (13.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "-l2qXO5s4Hw",
+    "title": "Easy High-Protein Meal Prep for the Week: 4 Recipes, 16 Servings | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=-l2qXO5s4Hw",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Four make-ahead recipes, 16 servings: sheet-pan chicken with peppers and green beans, a ground turkey, corn and tomato skillet, a spinach and red pepper frittata, and berry overnight oats, plus refrigerator and freezer storage notes from USDA FSIS and FoodSafety.gov.",
+    "pendingReplacement": true
+  },
+  "collection": "easy-high-protein-meal-prep-week",
+  "seriesOrder": 3,
+  "image": "/images/easy-high-protein-meal-prep-week.jpg",
+  "imageAlt": "YouTube thumbnail for Easy High-Protein Meal Prep for the Week.",
+  "photoCredit": "Photos: Ana Palade, https://www.pexels.com/photo/food-in-a-pan-15735597/; Eddie O., https://www.pexels.com/photo/delicious-frittata-with-arugula-and-cheese-topping-38544360/"
+}

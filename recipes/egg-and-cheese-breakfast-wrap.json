@@ -1,0 +1,145 @@
+{
+  "slug": "egg-and-cheese-breakfast-wrap",
+  "title": "Egg and Cheese Breakfast Wrap",
+  "description": "Egg and Cheese Breakfast Wrap. Time: about 10 minutes. Yield: 1 wrap.",
+  "datePublished": "2026-12-02",
+  "yield": "1 wrap",
+  "yieldLabel": "1 wrap",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "about 10 minutes",
+  "temperatures": [
+    "160°F (71°C)",
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "egg",
+    "cheese",
+    "wrap"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 large",
+      "item": "egg"
+    },
+    {
+      "amount": "1/4 cup (61 g)",
+      "item": "liquid egg whites"
+    },
+    {
+      "amount": "1/4 cup (37 g)",
+      "item": "red bell pepper, finely chopped"
+    },
+    {
+      "amount": "1/2 oz (14 g)",
+      "item": "shredded cheddar (about 2 Tbsp)"
+    },
+    {
+      "amount": "1 small (41 g)",
+      "item": "whole-wheat tortilla"
+    },
+    {
+      "amount": "2 Tbsp (36 g)",
+      "item": "salsa"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "pinch",
+      "item": "salt and black pepper"
+    }
+  ],
+  "steps": [
+    "Heat the oil in a nonstick skillet over medium heat. Cook the bell pepper about 2 minutes.",
+    "Whisk the egg, egg whites, salt, and pepper. Pour into the pan and stir gently 2 to 3 minutes, until fully set.",
+    "Warm the tortilla for about 20 seconds in a dry pan or the microwave.",
+    "Spoon the eggs onto the tortilla, sprinkle with cheddar, add the salsa, then fold in the sides and roll it up."
+  ],
+  "notes": [
+    "Make two on Sunday: wrap in foil and refrigerate, then reheat to 165°F (74°C).",
+    "Egg dishes to 160°F (71°C) (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+    "Leftovers reheated to 165°F (74°C). Refrigerate within 2 hours (USDA FSIS Leftovers and Food Safety). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety"
+  ],
+  "nutrition": {
+    "proteinLabel": "about 21 g protein",
+    "proteinContent": "21 g",
+    "caloriesLabel": "about 330 calories",
+    "calorieContent": "330 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "1 large (50 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "172183",
+        "name": "Egg, white, raw, fresh",
+        "amount": "1/4 cup (61 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172183/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "amount": "1/4 cup (37 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "173414",
+        "name": "Cheese, cheddar",
+        "amount": "1/2 oz (14 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173414/nutrients"
+      },
+      {
+        "fdcId": "174081",
+        "name": "Tortillas, ready-to-bake or -fry, whole wheat",
+        "amount": "1 small (41 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174081/nutrients"
+      },
+      {
+        "fdcId": "174524",
+        "name": "Sauce, salsa, ready-to-serve",
+        "amount": "2 Tbsp (36 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174524/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1/2 tsp (2.25 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "U1w6LHnCmDY",
+    "title": "5 High-Protein Breakfasts for Small Appetites (20g+ Protein Each) | GLP-1 Friendly",
+    "url": "https://www.youtube.com/watch?v=U1w6LHnCmDY",
+    "uploadDate": "2026-12-02",
+    "type": "long",
+    "description": "Five single-serving breakfasts, each with more than 20 grams of protein: a spinach mushroom omelet, a peanut butter banana Greek yogurt bowl, a savory herb cottage cheese bowl, fluffy berry egg-white oatmeal, and an egg and cheese breakfast wrap.",
+    "pendingReplacement": true
+  },
+  "collection": "5-high-protein-breakfasts-small-appetites",
+  "seriesOrder": 5,
+  "image": "/images/5-high-protein-breakfasts-small-appetites.jpg",
+  "imageAlt": "YouTube thumbnail for 5 High-Protein Breakfasts for Small Appetites.",
+  "photoCredit": "Photos: Yisenia Soto, https://www.pexels.com/photo/healthy-yogurt-bowl-with-fresh-fruits-and-peanut-butter-37164708/; Aleyna Yetkin, https://www.pexels.com/photo/delicious-mushroom-spinach-omelette-close-up-37547474/"
+}
