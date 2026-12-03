@@ -141,6 +141,8 @@ if (!robots.includes(`Sitemap: ${site.url}/sitemap.xml`) || !robots.includes("Al
   fail("robots.txt must allow crawling and point at the sitemap");
 }
 if (site.domain) {
+  const rootCname = existsSync(join(root, "CNAME")) ? readFileSync(join(root, "CNAME"), "utf8").trim() : "";
+  if (rootCname !== site.domain) fail(`repository CNAME must be exactly ${site.domain}`);
   const cnameFile = join(out, "CNAME");
   const cname = existsSync(cnameFile) ? readFileSync(cnameFile, "utf8").trim() : "";
   if (cname !== site.domain) fail(`built CNAME must be ${site.domain}`);

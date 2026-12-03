@@ -1,4 +1,4 @@
-import { cpSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadAll, pageUrl, tagSlug } from "./content.mjs";
@@ -68,7 +68,9 @@ write(
   ),
 );
 write("robots.txt", renderRobots(site));
-if (site.domain) write("CNAME", `${site.domain}\n`);
+const cnameSource = join(root, "CNAME");
+if (existsSync(cnameSource)) cpSync(cnameSource, join(out, "CNAME"));
+else if (site.domain) write("CNAME", `${site.domain}\n`);
 
 cpSync(join(root, "assets", "images"), join(out, "images"), { recursive: true });
 cpSync(join(root, "assets", "fonts"), join(out, "fonts"), { recursive: true });

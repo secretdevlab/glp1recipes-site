@@ -29,7 +29,7 @@ Preview:
 npm run preview
 ```
 
-While `url` in `site.json` is the GitHub Pages project address, that command serves the site under the project path, for example `http://127.0.0.1:4173/glp1recipes-site/`.
+`npm run preview` serves `_site` at `http://127.0.0.1:4173/`. The public site is [https://glp1recipe.com](https://glp1recipe.com).
 
 ## Add a recipe
 
@@ -166,17 +166,7 @@ Current tags, declared in `site.json`: Breakfast, Lunch, Dinner, Snacks, Meal pr
 
 ## Domain and GitHub Pages
 
-The domain is not chosen yet. `url` in `site.json` is the only base URL. It is `https://secretdevlab.github.io/glp1recipes-site` until you pick one. The path on that URL is the base path for links, so the project site works on GitHub Pages before a custom domain exists.
-
-There is no `CNAME` file in the repository. The build writes `_site/CNAME` only when `url` uses a hostname that is not `github.io`. Do not add a `CNAME` file by hand before that.
-
-When the domain is chosen, change that one value and redeploy. For an apex domain:
-
-```json
-"url": "https://example.com"
-```
-
-Use the real hostname, with `https://`, no path, no `www`, and no trailing slash. The next build writes a `CNAME` of `example.com` into the Pages artifact and switches links to the domain root. For a subdomain, set `url` to `https://recipes.example.com`. The `CNAME` hostname is whatever hostname `url` uses.
+The site is published at [https://glp1recipe.com](https://glp1recipe.com). `url` in `site.json` is that base URL, with no path and no trailing slash. The repository root `CNAME` file contains `glp1recipe.com`. `scripts/build.mjs` copies that file into `_site/CNAME`, which is what the Pages artifact ships. Canonical links, the sitemap, robots.txt, and Open Graph tags use `site.json` `url`.
 
 ### Pages settings
 
@@ -184,9 +174,8 @@ Do this before changing DNS at the registrar. GitHub recommends claiming the dom
 
 1. Open the repository on GitHub and go to **Settings → Pages**.
 2. Under **Build and deployment**, set **Source** to **GitHub Actions**. Pushing `.github/workflows/pages.yml` to `main` is what that source runs. If the first deploy fails because Pages is not enabled yet, set the source to GitHub Actions and re-run the failed **Pages** workflow.
-3. Leave **Custom domain** empty until you have chosen the domain and set `url`.
-4. After you set `url`, open **Settings → Pages** again. Under **Custom domain**, enter the hostname only (`example.com`, not `https://` and not `www`) and save.
-5. After the DNS records propagate and the Pages DNS check succeeds, enable **Enforce HTTPS**. The checkbox can take up to 24 hours to become available. Leave it on.
+3. Under **Custom domain**, enter `glp1recipe.com` (the hostname only, not `https://` and not `www`) and save.
+4. After the DNS records propagate and the Pages DNS check succeeds, enable **Enforce HTTPS**. The checkbox can take up to 24 hours to become available. Leave it on.
 
 Some top-level domains, including `.app` and `.dev`, are on the HTTPS preload list. Browsers will only open those names over HTTPS. Wait until the certificate is issued and Enforce HTTPS is on before expecting that kind of domain to load.
 
@@ -194,7 +183,7 @@ Optional, and worth doing: in the account or organization **Settings → Pages �
 
 ### DNS records
 
-At the registrar, remove any parking-page A or AAAA records, and do not use a wildcard such as `*.example.com`.
+At the registrar for `glp1recipe.com`, remove any parking-page A or AAAA records, and do not use a wildcard such as `*.glp1recipe.com`.
 
 For an apex domain, add all of the following. The `www` target is this repository owner's GitHub Pages host, `secretdevlab.github.io`, with no `https://` and no repository name. Do not point `www` at the apex domain. That breaks certificate issuance.
 
@@ -217,9 +206,9 @@ Some registrars want the apex name left blank instead of `@`, and some want a tr
 DNS can take up to 24 hours to propagate. Check an apex domain with:
 
 ```bash
-dig example.com +noall +answer -t A
-dig example.com +noall +answer -t AAAA
-dig www.example.com +nostats +nocomments +nocmd
+dig glp1recipe.com +noall +answer -t A
+dig glp1recipe.com +noall +answer -t AAAA
+dig www.glp1recipe.com +nostats +nocomments +nocmd
 ```
 
 The A and AAAA answers should be the eight addresses in the table. The `www` answer should be a CNAME to `secretdevlab.github.io`.
