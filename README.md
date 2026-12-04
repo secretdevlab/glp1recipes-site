@@ -31,6 +31,10 @@ npm run preview
 
 `npm run preview` serves `_site` at `http://127.0.0.1:4173/`. The public site is [https://glp1recipe.com](https://glp1recipe.com).
 
+## Blog
+
+Articles live in `content/blog/` as one Markdown file each. The build publishes `/blog/`, the post, category, and tag pages, and `/blog/feed.xml`. See [BLOG_AUTHORING.md](BLOG_AUTHORING.md) for the file format, shop links, sources, and the medical note the build adds to every post.
+
 ## Add a recipe
 
 Do not edit the HTML. Add one JSON file and one image. The next build picks the file up.
