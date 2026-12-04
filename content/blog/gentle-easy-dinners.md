@@ -1,7 +1,8 @@
 ---
 title: "Gentle, Easy Dinners for Quiet Nights"
 slug: "gentle-easy-dinners"
-date: "2026-12-14"
+date: "2026-12-03"
+time: "18:00"
 description: "Short-list dinners with familiar seasoning, checked temperatures, and portions you can pause."
 category: "Recipes"
 tags:

@@ -268,6 +268,13 @@ export function normalizePost(data, body, fileName, root, recipeSlugs) {
   if (data.slug !== fileName.replace(/\.md$/, "")) fail(`${fileName} slug must match the file name`);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(data.slug)) fail(`${fileName} slug must be lowercase words and hyphens`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date)) fail(`${fileName} date must be YYYY-MM-DD`);
+  let time = "00:00";
+  if (data.time != null && data.time !== "") {
+    time = String(data.time);
+    if (!/^\d{2}:\d{2}$/.test(time)) fail(`${fileName} time must be HH:MM`);
+    const [hour, minute] = time.split(":").map(Number);
+    if (hour > 23 || minute > 59) fail(`${fileName} time is not a real clock time`);
+  }
   if (!BLOG_CATEGORIES.includes(data.category)) {
     fail(`${fileName} category must be one of: ${BLOG_CATEGORIES.join(", ")}`);
   }
@@ -308,6 +315,7 @@ export function normalizePost(data, body, fileName, root, recipeSlugs) {
     title: String(data.title),
     slug: String(data.slug),
     date: String(data.date),
+    time,
     description: String(data.description),
     category: String(data.category),
     tags,
@@ -338,13 +346,23 @@ export function loadPosts(root, recipeSlugs) {
       const { data, body } = parseFrontMatter(raw);
       return normalizePost(data, body, name, root, recipeSlugs);
     });
-  posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+  posts.sort((a, b) => b.date.localeCompare(a.date) || b.time.localeCompare(a.time) || a.title.localeCompare(b.title));
   const slugs = new Set();
   for (const post of posts) {
     if (slugs.has(post.slug)) fail(`duplicate blog slug ${post.slug}`);
     slugs.add(post.slug);
   }
-  return posts;
+  const today = pacificDate();
+  return posts.filter((post) => post.date <= today);
+}
+
+export function pacificDate(now = new Date()) {
+  return new Intl.DateTimeFormat("en-CA", {
+    timeZone: "America/Los_Angeles",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(now);
 }
 
 export function paginate(posts, page, perPage = POSTS_PER_PAGE) {

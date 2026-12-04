@@ -1,7 +1,8 @@
 ---
 title: "Pantry Staples for Busy Weeks"
 slug: "pantry-staples-for-busy-weeks"
-date: "2026-12-05"
+date: "2026-12-03"
+time: "09:00"
 description: "The oats, tuna, spices, and fridge staples that make the recipes on this site possible on a tired night."
 category: "Ingredients"
 tags:
@@ -14,7 +15,7 @@ heroCredit: "Photos: MART PRODUCTION, https://www.pexels.com/video/a-bowl-of-oat
 youtube:
   - "vfqOO5mTQGM"
   - "RfiYdwCVgl4"
-  - "jFTCc5wQf2k"
+  - "kDO5_MlUvQ4"
 recipes:
   - "chocolate-protein-overnight-oats"
   - "berry-overnight-oats"

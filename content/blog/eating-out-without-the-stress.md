@@ -1,7 +1,8 @@
 ---
 title: "Eating Out Without the Stress"
 slug: "eating-out-without-the-stress"
-date: "2026-12-11"
+date: "2026-12-03"
+time: "15:00"
 description: "How to order, share, and bring food home when restaurant plates are larger than your appetite."
 category: "Lifestyle"
 tags:

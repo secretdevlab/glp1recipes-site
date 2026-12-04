@@ -1,7 +1,8 @@
 ---
 title: "Easy Fiber Boosts for Smaller Plates"
 slug: "easy-fiber-boosts"
-date: "2026-12-17"
+date: "2026-12-03"
+time: "21:00"
 description: "Where fiber already shows up in the recipes on this site, without adding numbers the pages do not publish."
 category: "Nutrition"
 tags:
@@ -12,7 +13,7 @@ hero: "/images/easy-high-protein-meal-prep-week.jpg"
 heroAlt: "YouTube thumbnail for Easy High-Protein Meal Prep for the Week."
 heroCredit: "Photos: Ana Palade, https://www.pexels.com/photo/food-in-a-pan-15735597/; Eddie O., https://www.pexels.com/photo/delicious-frittata-with-arugula-and-cheese-topping-38544360/"
 youtube:
-  - "-l2qXO5s4Hw"
+  - "47ngLnAwOxI"
   - "RfiYdwCVgl4"
 recipes:
   - "berry-overnight-oats"

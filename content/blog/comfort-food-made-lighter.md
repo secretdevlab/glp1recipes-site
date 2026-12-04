@@ -1,7 +1,8 @@
 ---
 title: "Comfort Food Made Lighter"
 slug: "comfort-food-made-lighter"
-date: "2026-12-07"
+date: "2026-12-03"
+time: "11:00"
 description: "Familiar shapes, like a burger, a skillet, and cocoa oats, in the portions the recipe pages already measure."
 category: "Recipes"
 tags:
@@ -13,7 +14,7 @@ heroAlt: "YouTube thumbnail for Turkey Burger Lettuce Wraps."
 heroCredit: "Photo: Horizon Content, https://www.pexels.com/photo/close-up-shot-of-delicious-food-3826022/"
 youtube:
   - "3OB4viGiSPU"
-  - "-l2qXO5s4Hw"
+  - "47ngLnAwOxI"
 recipes:
   - "turkey-burger-lettuce-wraps"
   - "ground-turkey-corn-tomato-skillet"

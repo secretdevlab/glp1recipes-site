@@ -1,7 +1,8 @@
 ---
 title: "Freezer-Friendly Meals for Later"
 slug: "freezer-friendly-meals"
-date: "2026-12-08"
+date: "2026-12-03"
+time: "12:00"
 description: "Which cooked recipes cool, freeze, thaw, and reheat cleanly, using the food-safety notes already on the site."
 category: "Guides"
 tags:
@@ -12,7 +13,7 @@ hero: "/images/easy-high-protein-meal-prep-week.jpg"
 heroAlt: "YouTube thumbnail for Easy High-Protein Meal Prep for the Week."
 heroCredit: "Photos: Ana Palade, https://www.pexels.com/photo/food-in-a-pan-15735597/; Eddie O., https://www.pexels.com/photo/delicious-frittata-with-arugula-and-cheese-topping-38544360/"
 youtube:
-  - "-l2qXO5s4Hw"
+  - "47ngLnAwOxI"
 recipes:
   - "sheet-pan-chicken-peppers-green-beans"
   - "ground-turkey-corn-tomato-skillet"

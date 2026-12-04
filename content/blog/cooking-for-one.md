@@ -1,7 +1,8 @@
 ---
 title: "Cooking for One, On Purpose"
 slug: "cooking-for-one"
-date: "2026-12-09"
+date: "2026-12-03"
+time: "13:00"
 description: "Single-serving bowls and eggs, plus how to portion a larger recipe for later meals."
 category: "Lifestyle"
 tags:
@@ -14,7 +15,7 @@ heroCredit: "Photos: Yisenia Soto, https://www.pexels.com/photo/healthy-yogurt-b
 youtube:
   - "RfiYdwCVgl4"
   - "O3eCqgMBWso"
-  - "U1w6LHnCmDY"
+  - "A9B-AUGWAho"
 recipes:
   - "greek-yogurt-berry-bowl"
   - "cottage-cheese-scrambled-eggs"

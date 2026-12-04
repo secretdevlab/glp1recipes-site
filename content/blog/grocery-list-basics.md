@@ -1,7 +1,8 @@
 ---
 title: "Grocery List Basics for High-Protein Weeks"
 slug: "grocery-list-basics"
-date: "2026-12-12"
+date: "2026-12-03"
+time: "16:00"
 description: "A short cart that matches yogurt, eggs, tuna, and chicken recipes you can cook this week."
 category: "Ingredients"
 tags:

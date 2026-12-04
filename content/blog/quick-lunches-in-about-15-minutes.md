@@ -1,7 +1,8 @@
 ---
 title: "Quick Lunches in About 15 Minutes"
 slug: "quick-lunches-in-about-15-minutes"
-date: "2026-12-06"
+date: "2026-12-03"
+time: "10:00"
 description: "Lunches that match the times printed on the recipe pages, from a cold tuna bowl to a fifteen-minute salmon fillet."
 category: "Recipes"
 tags:
@@ -14,7 +15,7 @@ heroCredit: "Photos: Tuğba ÖZTÜRK, https://www.pexels.com/photo/bowl-of-salad
 youtube:
   - "ZtESUyCjkY4"
   - "Nbew-1xG0y4"
-  - "U1w6LHnCmDY"
+  - "A9B-AUGWAho"
 recipes:
   - "greek-yogurt-tuna-salad-bowl"
   - "pan-seared-salmon"

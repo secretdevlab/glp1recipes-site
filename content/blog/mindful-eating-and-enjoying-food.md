@@ -1,7 +1,8 @@
 ---
 title: "Mindful Eating and Enjoying Food"
 slug: "mindful-eating-and-enjoying-food"
-date: "2026-12-04"
+date: "2026-12-03"
+time: "08:00"
 description: "Noticing taste, comfort, and the choice to stop, using small recipes that are worth sitting down for."
 category: "Lifestyle"
 tags:
@@ -14,7 +15,7 @@ heroCredit: "Photos: Giovanna Kamimura, https://www.pexels.com/photo/delicious-g
 youtube:
   - "RfiYdwCVgl4"
   - "Nbew-1xG0y4"
-  - "jFTCc5wQf2k"
+  - "kDO5_MlUvQ4"
 recipes:
   - "greek-yogurt-berry-bowl"
   - "strawberry-honey-cottage-cheese"

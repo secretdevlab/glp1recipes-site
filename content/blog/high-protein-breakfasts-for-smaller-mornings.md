@@ -1,7 +1,8 @@
 ---
 title: "High-Protein Breakfasts for Smaller Mornings"
 slug: "high-protein-breakfasts-for-smaller-mornings"
-date: "2026-12-18"
+date: "2026-12-03"
+time: "22:00"
 description: "Breakfasts you can cook in about five to ten minutes, with the protein and calorie estimates already on each recipe page."
 category: "Recipes"
 tags:
@@ -12,7 +13,7 @@ hero: "/images/cottage-cheese-scrambled-eggs.jpg"
 heroAlt: "YouTube thumbnail for Green Onion Cottage Cheese Scrambled Eggs."
 heroCredit: "Photos: Anya Dunes, https://www.pexels.com/photo/delicious-breakfast-with-scrambled-eggs-and-toast-35064875/; Annushka Ahuja, https://www.pexels.com/photo/a-person-cooking-scrambled-eggs-8055161/"
 youtube:
-  - "U1w6LHnCmDY"
+  - "A9B-AUGWAho"
   - "O3eCqgMBWso"
   - "RfiYdwCVgl4"
 recipes:

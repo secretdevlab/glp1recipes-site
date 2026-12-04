@@ -1,7 +1,8 @@
 ---
 title: "Easy High-Protein Meals That Feel Good on a GLP-1"
 slug: "easy-high-protein-meals-that-feel-good"
-date: "2026-12-19"
+date: "2026-12-03"
+time: "23:00"
 description: "A beginner guide to smaller, satisfying meals built from the high-protein recipes already on this site."
 category: "Guides"
 tags:

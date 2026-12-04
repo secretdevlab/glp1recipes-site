@@ -1,7 +1,8 @@
 ---
 title: "Staying Hydrated with Flavor"
 slug: "staying-hydrated-with-flavor"
-date: "2026-12-15"
+date: "2026-12-03"
+time: "19:00"
 description: "Simple flavored water and the cold, savory recipes that sit well beside a glass."
 category: "Lifestyle"
 tags:
@@ -14,7 +15,7 @@ heroCredit: "Photos: Tuğba ÖZTÜRK, https://www.pexels.com/photo/bowl-of-salad
 youtube:
   - "RfiYdwCVgl4"
   - "ZtESUyCjkY4"
-  - "jFTCc5wQf2k"
+  - "kDO5_MlUvQ4"
 recipes:
   - "greek-yogurt-berry-bowl"
   - "greek-yogurt-tuna-salad-bowl"

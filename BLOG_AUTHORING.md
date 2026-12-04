@@ -58,7 +58,7 @@ recipe:
 
 `category` must be one of: Recipes, Nutrition, Guides, Lifestyle, Ingredients.
 
-`date` is `YYYY-MM-DD`. Posts are listed newest first.
+`date` is `YYYY-MM-DD`. A post dated after the build's calendar day in America/Los_Angeles is left out of the site, so a future date cannot appear early. Optional `time` is `HH:MM` on that date. Later times are listed first. If `time` is omitted it is treated as `00:00`.
 
 `youtube` is a list of 11-character video ids already used on a recipe page. Quote an id that starts with a hyphen. Each one becomes a lazy `youtube-nocookie` embed and a "Watch on YouTube" link. Leave the list out when no video matches the article.
 
