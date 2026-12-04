@@ -2,6 +2,8 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { DISCLAIMER, ingredientLine, loadAll, pageUrl, stripTemperatures, tagSlug } from "./content.mjs";
+import { loadPosts, MEDICAL_NOTE, parseFrontMatter, tagSlug as blogTag } from "./blog.mjs";
+import { renderPost } from "./blog-render.mjs";
 import { seedLock } from "./seed-lock.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -72,6 +74,12 @@ function allowedHosts(site) {
     "www.foodsafety.gov",
     "www.niddk.nih.gov",
     "www.pexels.com",
+    "www.mayoclinic.org",
+    "my.clevelandclinic.org",
+    "www.myplate.gov",
+    "www.fda.gov",
+    "medlineplus.gov",
+    "www.amazon.com",
     "schema.org",
   ]);
 }
@@ -132,6 +140,11 @@ const css = read("css/site.css");
 const homeText = pageText(home);
 const aboutText = pageText(about);
 
+if (!home.includes('href="/blog/"') || !home.includes("Latest articles")) fail("home page is missing the blog");
+if (!home.includes("As an Amazon Associate I earn from qualifying purchases.")) {
+  fail("footer is missing the Amazon Associate line");
+}
+if (!home.includes('href="/disclosure/"')) fail("footer is missing the disclosure link");
 if (!home.includes(site.channelUrl)) fail("home page is missing the YouTube channel link");
 if (!about.includes(site.channelUrl)) fail("about page is missing the YouTube channel link");
 if (!aboutText.includes("AI-generated")) fail("about page must say the voiceovers are AI-generated");
@@ -427,6 +440,69 @@ if (aboutBlocks.length !== 1 || nodesOf(aboutBlocks[0], "AboutPage").length !== 
   fail("about JSON-LD needs an AboutPage");
 }
 
+const posts = loadPosts(root, new Set(recipes.map((recipe) => recipe.slug)));
+if (posts.length < 1) fail("no blog posts were loaded");
+const disclosure = read("disclosure/index.html");
+if (!disclosure.includes("Amazon Services LLC Associates Program")) fail("disclosure page is incomplete");
+if (!disclosure.includes("GLP1 Recipes participates")) fail("disclosure page is missing the site name");
+const blogIndex = read("blog/index.html");
+const blogPageTwo = read("blog/page/2/index.html");
+const feed = read("blog/feed.xml");
+if (!blogIndex.includes("Easy High-Protein Meals")) fail("blog index is missing the starter post");
+if (!blogPageTwo.includes("<article")) fail("blog page 2 is missing articles");
+if (!feed.includes("<rss") || !feed.includes(posts[0].slug)) fail("blog feed is missing posts");
+for (const post of posts) {
+  const html = read(`blog/${post.slug}/index.html`);
+  const text = pageText(html);
+  if (!text.includes(MEDICAL_NOTE)) fail(`${post.slug} is missing the medical note`);
+  if (!text.includes("GLP1 Recipes")) fail(`${post.slug} is missing the byline`);
+  if (!html.includes('rel="canonical"') || !html.includes(`https://glp1recipe.com/blog/${post.slug}/`)) {
+    fail(`${post.slug} is missing its canonical URL`);
+  }
+  if (!html.includes("BlogPosting") || !html.includes("Article")) fail(`${post.slug} is missing Article JSON-LD`);
+  if (post.words < 800 || post.words > 1200) fail(`${post.slug} is ${post.words} words; aim for 800 to 1,200`);
+  for (const source of post.healthSources) {
+    if (!html.includes(source.url) || !text.includes(source.title)) fail(`${post.slug} is missing source ${source.title}`);
+  }
+  for (const slug of post.recipes) {
+    if (!html.includes(`/recipes/${slug}/`)) fail(`${post.slug} is missing recipe link ${slug}`);
+  }
+  for (const id of post.youtube) {
+    if (!html.includes(`youtube-nocookie.com/embed/${id}`)) fail(`${post.slug} is missing the YouTube embed ${id}`);
+    if (!html.includes(`https://www.youtube.com/watch?v=${id}`)) fail(`${post.slug} is missing the YouTube link ${id}`);
+  }
+  if (post.products.length && !html.includes("Shop this post")) fail(`${post.slug} is missing Shop this post`);
+  if (post.affiliate && !text.includes("This post contains affiliate links.")) fail(`${post.slug} is missing the affiliate note`);
+  if (post.heroCredit && !text.includes(post.heroCredit)) fail(`${post.slug} is missing the photo credit`);
+  assertUrls(html, post.slug, hosts);
+  assertTemps(text, post.slug);
+}
+const templateRaw = readFileSync(join(root, "content", "blog", "_template.md"), "utf8");
+const template = parseFrontMatter(templateRaw);
+if (!template.data.products?.length || !template.data.tools?.length || !template.data.recipe?.title || !template.data.health_sources?.length) {
+  fail("blog template is missing products, tools, sources, or an embedded recipe");
+}
+const fixtureHtml = renderPost(site, {
+  ...posts[0],
+  affiliate: true,
+  products: [{ name: "Example skillet", url: "https://www.amazon.com/dp/EXAMPLE?tag=247deals0390-20", note: "A note" }],
+  tools: [{ name: "Example thermometer", url: "https://www.amazon.com/dp/EXAMPLE2?tag=247deals0390-20", note: "" }],
+  recipe: {
+    ...template.data.recipe,
+    ingredients: template.data.recipe.ingredients,
+    steps: template.data.recipe.steps,
+  },
+  youtube: posts.find((post) => post.youtube.length)?.youtube.slice(0, 1) || ["RfiYdwCVgl4"],
+  healthSources: posts[0].healthSources,
+}, recipes, []);
+if (!fixtureHtml.includes('rel="sponsored nofollow noopener"')) fail("affiliate links are missing sponsored rel");
+if (!fixtureHtml.includes("Shop this post") || !fixtureHtml.includes("Kitchen tools")) fail("product sections are missing");
+if (!fixtureHtml.includes("This post contains affiliate links.")) fail("affiliate disclosure is missing on a post with products");
+if (!fixtureHtml.includes('"@type":"Recipe"') && !fixtureHtml.includes('"@type": "Recipe"')) {
+  fail("embedded recipe is missing Recipe JSON-LD");
+}
+if (!fixtureHtml.includes(MEDICAL_NOTE)) fail("embedded fixture is missing the medical note");
+
 const sitemapLocs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
 const usedTagPaths = site.tags
   .filter((tag) => recipes.some((recipe) => recipe.tags.includes(tag.name)))
@@ -434,6 +510,11 @@ const usedTagPaths = site.tags
 const expectedLocs = new Set([
   pageUrl(site, "/"),
   pageUrl(site, "/about/"),
+  pageUrl(site, "/disclosure/"),
+  pageUrl(site, "/blog/"),
+  ...posts.map((post) => pageUrl(site, `/blog/${post.slug}/`)),
+  ...[...new Set(posts.map((post) => post.category))].map((category) => pageUrl(site, `/blog/category/${blogTag(category)}/`)),
+  ...[...new Set(posts.flatMap((post) => post.tags))].map((tag) => pageUrl(site, `/blog/tag/${blogTag(tag)}/`)),
   ...recipes.map((recipe) => pageUrl(site, `/recipes/${recipe.slug}/`)),
   ...collections.map((collection) => pageUrl(site, `/collections/${collection.slug}/`)),
   ...usedTagPaths,
@@ -457,4 +538,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Checked ${recipes.length} recipe pages, ${collections.length} collections, ${site.tags.length} categories, and JSON-LD.`);
+console.log(`Checked ${recipes.length} recipe pages, ${posts.length} articles, ${collections.length} collections, ${site.tags.length} categories, and JSON-LD.`);

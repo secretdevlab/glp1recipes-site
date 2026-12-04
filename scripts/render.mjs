@@ -44,7 +44,7 @@ function disclaimerNote() {
   return `<p class="disclaimer-note">${escapeHtml(DISCLAIMER)}</p>`;
 }
 
-function documentHtml({
+export function documentHtml({
   site,
   title,
   description,
@@ -60,6 +60,7 @@ function documentHtml({
   const canonical = pageUrl(site, canonicalPath);
   const imageUrl = absoluteImage(site, image);
   const recipesCurrent = current === "recipes" ? ` aria-current="page"` : "";
+  const blogCurrent = current === "blog" ? ` aria-current="page"` : "";
   const aboutCurrent = current === "about" ? ` aria-current="page"` : "";
   return `<!DOCTYPE html>
 <html lang="en">
@@ -98,6 +99,7 @@ function documentHtml({
       <a class="brand" href="${sitePath(site, "/")}">${LOGO}<span>${escapeHtml(site.name)}</span></a>
       <nav aria-label="Primary">
         <a href="${sitePath(site, "/")}"${recipesCurrent}>Recipes</a>
+        <a href="${sitePath(site, "/blog/")}"${blogCurrent}>Blog</a>
         <a href="${sitePath(site, "/about/")}"${aboutCurrent}>About</a>
         ${externalLink(site.channelUrl, "YouTube")}
       </nav>
@@ -110,7 +112,8 @@ function documentHtml({
     <div class="wrap footer-inner">
       <p><strong>${escapeHtml(site.name)}</strong> · ${escapeHtml(site.handle)}</p>
       <p class="disclaimer">${escapeHtml(DISCLAIMER)}</p>
-      <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="${sitePath(site, "/about/")}">About this site</a></p>
+      <p><a href="${sitePath(site, "/disclosure/")}">As an Amazon Associate I earn from qualifying purchases.</a></p>
+      <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="${sitePath(site, "/about/")}">About this site</a> · <a href="${sitePath(site, "/disclosure/")}">Affiliate disclosure</a></p>
     </div>
   </footer>
   ${includeSearchScript ? `<script src="${sitePath(site, "/js/home.js")}" defer></script>` : ""}
@@ -409,7 +412,7 @@ function card(site, recipe) {
   </article>`;
 }
 
-export function renderHome(site, recipes, collections) {
+export function renderHome(site, recipes, collections, latestHtml = "") {
   const lede = "High-protein recipes in smaller portions, with the ingredients, amounts, steps, and times from each video.";
   const jsonLd = {
     "@context": "https://schema.org",
@@ -460,6 +463,7 @@ export function renderHome(site, recipes, collections) {
         </div>
       </article>`)
       .join("")}
+    ${latestHtml}
     <form class="search no-print" role="search" action="${sitePath(site, "/")}" method="get">
       <label for="q">Search recipes</label>
       <input id="q" name="q" type="search" placeholder="Try yogurt, chicken, oats" autocomplete="off" aria-controls="recipe-grid">
