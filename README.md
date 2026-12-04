@@ -8,7 +8,7 @@ Voiceovers on the channel are AI-generated. That is stated on the About page.
 
 Protein and calorie figures are a nutrition estimate from [USDA FoodData Central](https://fdc.nal.usda.gov/) for the amounts on the page. The site does not invent nutrition, and it does not promise weight loss or give medical advice. Every recipe page, the footer, and the About page say: General info, not medical advice; talk to your doctor.
 
-There is no analytics on this site.
+Every page includes the Google Analytics 4 tag G-DPD6RYDHQY.
 
 ## Build
 
@@ -21,7 +21,7 @@ node scripts/check.mjs
 
 `npm run build` and `npm run check` do the same thing. The site is written to `_site/`.
 
-`scripts/check.mjs` fails the build if a page drops a locked amount, step, time, yield, or USDA figure, if the JSON-LD does not match the recipe file, if a banned phrase appears, or if a temperature is not Fahrenheit then Celsius.
+`scripts/check.mjs` fails the build if a page drops a locked amount, step, time, yield, or USDA figure, if the JSON-LD does not match the recipe file, if a banned phrase appears, if a temperature is not Fahrenheit then Celsius, or if a page is missing the Google tag G-DPD6RYDHQY. Other analytics ids, including G-09VE7E6WWZ and GTM-PKR9ZFGX, still fail the check.
 
 Preview:
 
