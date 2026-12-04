@@ -81,6 +81,7 @@ function allowedHosts(site) {
     "medlineplus.gov",
     "www.amazon.com",
     "schema.org",
+    "www.googletagmanager.com",
   ]);
 }
 
@@ -182,9 +183,20 @@ function collectHtml(dir, prefix = "") {
 }
 collectHtml(out);
 
+const GA_ID = "G-DPD6RYDHQY";
+const gaSnippet = `<!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
+  <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', '${GA_ID}');</script>`;
+for (const file of htmlFiles) {
+  if (!read(file).includes(gaSnippet)) fail(`${file} is missing the Google tag ${GA_ID}`);
+}
 const rawSite = htmlFiles.map((file) => read(file)).join("\n") + css;
-if (/googletagmanager|google-analytics|gtag\/js|gtag\(|GTM-/i.test(rawSite)) {
-  fail("analytics snippet found; this site does not include analytics");
+for (const id of ["G-09VE7E6WWZ", "GTM-PKR9ZFGX"]) {
+  if (rawSite.includes(id)) fail(`published output includes forbidden analytics id ${id}`);
+}
+const withoutApproved = rawSite.replaceAll(gaSnippet, "");
+if (/googletagmanager|google-analytics|gtag\/js|gtag\(|GTM-/i.test(withoutApproved)) {
+  fail("unexpected analytics snippet found");
 }
 const bannedScan = htmlFiles.map((file) => pageText(read(file))).join("\n");
 for (const phrase of BANNED) {
