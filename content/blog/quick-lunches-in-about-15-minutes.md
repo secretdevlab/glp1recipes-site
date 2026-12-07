@@ -13,7 +13,7 @@ hero: "/images/greek-yogurt-tuna-salad-bowl.jpg"
 heroAlt: "YouTube thumbnail for Greek Yogurt Tuna Salad Bowl."
 heroCredit: "Photos: Tuğba ÖZTÜRK, https://www.pexels.com/photo/bowl-of-salad-19572488/; Tuğba ÖZTÜRK, https://www.pexels.com/photo/bowl-of-salad-and-fork-near-19572489/"
 youtube:
-  - "ZtESUyCjkY4"
+  - "Ux7MyH9RbFs"
   - "Nbew-1xG0y4"
   - "A9B-AUGWAho"
 recipes:

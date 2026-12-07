@@ -504,7 +504,7 @@ const fixtureHtml = renderPost(site, {
     ingredients: template.data.recipe.ingredients,
     steps: template.data.recipe.steps,
   },
-  youtube: posts.find((post) => post.youtube.length)?.youtube.slice(0, 1) || ["RfiYdwCVgl4"],
+  youtube: posts.find((post) => post.youtube.length)?.youtube.slice(0, 1) || ["zkYUjzjdu8M"],
   healthSources: posts[0].healthSources,
 }, recipes, []);
 if (!fixtureHtml.includes('rel="sponsored nofollow noopener"')) fail("affiliate links are missing sponsored rel");

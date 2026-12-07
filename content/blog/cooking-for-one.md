@@ -13,7 +13,7 @@ hero: "/images/5-high-protein-breakfasts-small-appetites.jpg"
 heroAlt: "YouTube thumbnail for 5 High-Protein Breakfasts for Small Appetites."
 heroCredit: "Photos: Yisenia Soto, https://www.pexels.com/photo/healthy-yogurt-bowl-with-fresh-fruits-and-peanut-butter-37164708/; Aleyna Yetkin, https://www.pexels.com/photo/delicious-mushroom-spinach-omelette-close-up-37547474/"
 youtube:
-  - "RfiYdwCVgl4"
+  - "zkYUjzjdu8M"
   - "O3eCqgMBWso"
   - "A9B-AUGWAho"
 recipes:

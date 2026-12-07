@@ -15,7 +15,7 @@ heroCredit: "Photos: Giovanna Kamimura, https://www.pexels.com/photo/delicious-g
 youtube:
   - "vfqOO5mTQGM"
   - "Nbew-1xG0y4"
-  - "3OB4viGiSPU"
+  - "ns0Qvg286eQ"
 recipes:
   - "paprika-garlic-chicken"
   - "pan-seared-salmon"

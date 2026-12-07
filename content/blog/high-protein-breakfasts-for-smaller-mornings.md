@@ -15,7 +15,7 @@ heroCredit: "Photos: Anya Dunes, https://www.pexels.com/photo/delicious-breakfas
 youtube:
   - "A9B-AUGWAho"
   - "O3eCqgMBWso"
-  - "RfiYdwCVgl4"
+  - "zkYUjzjdu8M"
 recipes:
   - "spinach-mushroom-omelet"
   - "cottage-cheese-scrambled-eggs"

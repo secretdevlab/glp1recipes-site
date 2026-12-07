@@ -13,7 +13,7 @@ hero: "/images/greek-yogurt-berry-bowl.jpg"
 heroAlt: "YouTube thumbnail for High-Protein Greek Yogurt Berry Bowl."
 heroCredit: "Photos: Sofía Nuñez, https://www.pexels.com/photo/yogurt-with-fruits-17834128/; Foodie Factor, https://www.pexels.com/photo/acai-bowl-with-mixed-berries-566564/"
 youtube:
-  - "RfiYdwCVgl4"
+  - "zkYUjzjdu8M"
   - "vfqOO5mTQGM"
 recipes:
   - "greek-yogurt-berry-bowl"

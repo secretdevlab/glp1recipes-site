@@ -27,7 +27,7 @@ hero: /images/greek-yogurt-berry-bowl.jpg
 heroAlt: What the picture shows.
 heroCredit: Photo credit with the photographer and the Pexels or Pixabay URL.
 youtube:
-  - RfiYdwCVgl4
+  - zkYUjzjdu8M
 recipes:
   - greek-yogurt-berry-bowl
 tools:
