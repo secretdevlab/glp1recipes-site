@@ -166,9 +166,17 @@ if (site.domain) {
 if (!css.includes("@media print") || !css.includes(".video-block") || !css.includes("prefers-reduced-motion")) {
   fail("stylesheet is missing print or reduced-motion rules");
 }
-if (!existsSync(join(out, "favicon.svg")) || !existsSync(join(out, "js/home.js"))) {
-  fail("favicon or home script was not copied");
+if (!existsSync(join(out, "js/home.js"))) fail("home script was not copied");
+for (const file of ["favicon.ico", "favicon-16x16.png", "favicon-32x32.png", "apple-touch-icon.png", "images/logo.jpg"]) {
+  if (!existsSync(join(out, file))) fail(`missing ${file}`);
 }
+if (!home.includes('src="/images/logo.jpg"') || !about.includes('src="/images/logo.jpg"')) {
+  fail("header, footer, or about is missing the channel logo");
+}
+if (!home.includes('href="/favicon.ico"') || !home.includes("apple-touch-icon") || !home.includes("favicon-32x32.png")) {
+  fail("homepage is missing the favicon links");
+}
+if (!home.includes(`${site.url}/images/logo.jpg`)) fail("homepage JSON-LD is missing the channel logo");
 for (const font of ["newsreader-600.woff2", "newsreader-700.woff2", "nunito-sans-400.woff2", "nunito-sans-600.woff2", "nunito-sans-700.woff2"]) {
   if (!existsSync(join(out, "fonts", font))) fail(`missing font ${font}`);
 }

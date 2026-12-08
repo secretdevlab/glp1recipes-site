@@ -167,6 +167,15 @@ export function sitePath(site, path) {
   return `${base}${clean}`;
 }
 
+export function siteLogo(site) {
+  return {
+    "@type": "ImageObject",
+    url: `${site.url}/images/logo.jpg`,
+    width: 800,
+    height: 800,
+  };
+}
+
 export function ingredientLine(ingredient) {
   return [ingredient.amount, ingredient.item].filter(Boolean).join(" ");
 }

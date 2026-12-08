@@ -141,7 +141,23 @@ a:hover { color: var(--honey-dark); }
   letter-spacing: -0.02em;
 }
 .brand:hover { color: var(--honey-dark); }
-.logo { display: block; flex: none; }
+.logo {
+  display: block;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 22%;
+  object-fit: cover;
+}
+.logo-sm { width: 40px; height: 40px; }
+.logo-lg { width: 56px; height: 56px; }
+.page-head .logo { margin-bottom: 0.75rem; }
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--ink);
+}
 
 .site-header nav {
   display: flex;
@@ -448,6 +464,14 @@ h3 { font-size: 1.28rem; margin: 0 0 0.35rem; }
 .disclaimer { max-width: 42rem; }
 
 .print-url { display: none; }
+
+@media (max-width: 520px) {
+  .brand { font-size: 1.05rem; gap: 0.5rem; }
+  .brand .logo { width: 40px; height: 40px; }
+  .header-inner { min-height: 3.5rem; gap: 0.45rem 0.75rem; }
+  .site-header nav { gap: 0.15rem 0.7rem; }
+  .site-header nav a { padding: 0.2rem 0; }
+}
 
 @media (min-width: 720px) {
   .feature { grid-template-columns: 1.15fr 0.95fr; align-items: center; }

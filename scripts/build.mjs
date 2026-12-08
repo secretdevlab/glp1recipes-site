@@ -141,6 +141,8 @@ if (existsSync(join(root, "content", "blog", "images"))) {
 cpSync(join(root, "assets", "fonts"), join(out, "fonts"), { recursive: true });
 cpSync(join(root, "src", "css", "site.css"), join(out, "css", "site.css"));
 cpSync(join(root, "src", "js", "home.js"), join(out, "js", "home.js"));
-cpSync(join(root, "src", "favicon.svg"), join(out, "favicon.svg"));
+for (const icon of ["favicon.ico", "favicon-16x16.png", "favicon-32x32.png", "apple-touch-icon.png"]) {
+  cpSync(join(root, "src", icon), join(out, icon));
+}
 
 console.log(`Built ${recipes.length} recipes, ${posts.length} articles, and ${collections.length} collection page${collections.length === 1 ? "" : "s"} (${urls.length} URLs).`);

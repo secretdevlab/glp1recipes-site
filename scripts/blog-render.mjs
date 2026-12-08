@@ -1,4 +1,4 @@
-import { escapeHtml, formatDate, ingredientLine, pageUrl, sitePath } from "./content.mjs";
+import { escapeHtml, formatDate, ingredientLine, pageUrl, siteLogo, sitePath } from "./content.mjs";
 import { AFFILIATE_NOTE, MEDICAL_NOTE, tagSlug } from "./blog.mjs";
 import { documentHtml } from "./render.mjs";
 
@@ -201,7 +201,7 @@ function recipeJsonLd(site, post, recipe) {
     name: recipe.title,
     description: recipe.description,
     image: [image],
-    author: { "@type": "Organization", name: site.name, url: site.channelUrl },
+    author: { "@type": "Organization", name: site.name, url: site.channelUrl, logo: siteLogo(site) },
     datePublished: post.date,
     recipeYield: recipe.yieldCount ? [String(recipe.yieldCount), recipe.yield] : recipe.yield,
     recipeIngredient: recipe.ingredients.map((item) => ingredientLine(item)),
@@ -241,8 +241,8 @@ export function renderPost(site, post, recipes, related) {
       description: post.description,
       image: [`${site.url}${image}`],
       datePublished: post.date,
-      author: { "@type": "Organization", name: "GLP1 Recipes", url: `${site.url}/` },
-      publisher: { "@type": "Organization", name: site.name, url: `${site.url}/` },
+      author: { "@type": "Organization", name: "GLP1 Recipes", url: `${site.url}/`, logo: siteLogo(site) },
+      publisher: { "@type": "Organization", name: site.name, url: `${site.url}/`, logo: siteLogo(site) },
       mainEntityOfPage: url,
       articleSection: post.category,
       keywords: post.tags.join(", "),

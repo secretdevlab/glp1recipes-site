@@ -5,16 +5,15 @@ import {
   ingredientLine,
   jsonLdScript,
   pageUrl,
+  siteLogo,
   sitePath,
   tagSlug,
 } from "./content.mjs";
 
-const LOGO = `<svg class="logo" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
-  <rect width="32" height="32" rx="9" fill="#c4893a"/>
-  <path d="M7.5 14.5h17c.2 5.6-3.4 10-8.5 10s-8.7-4.4-8.5-10z" fill="#fffaf3"/>
-  <path d="M11 14.2c.8-2.6 2.2-4 5-4.4" fill="none" stroke="#2f6f62" stroke-width="1.7" stroke-linecap="round"/>
-  <path d="M20.2 11.2c.7.2 1.2.8 1.3 1.5" fill="none" stroke="#8a5a22" stroke-width="1.4" stroke-linecap="round"/>
-</svg>`;
+function logoImg(site, size, extraClass = "") {
+  const cls = extraClass ? `logo ${extraClass}` : "logo";
+  return `<img class="${cls}" src="${sitePath(site, "/images/logo.jpg")}" width="${size}" height="${size}" alt="">`;
+}
 
 function externalLink(href, label) {
   return `<a href="${escapeHtml(href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}<span class="sr-only"> (opens in a new tab)</span></a>`;
@@ -89,7 +88,10 @@ export function documentHtml({
   <meta name="twitter:description" content="${escapeHtml(description)}">
   <meta name="twitter:image" content="${escapeHtml(imageUrl)}">
   <meta name="twitter:image:alt" content="${escapeHtml(imageAlt)}">
-  <link rel="icon" href="${sitePath(site, "/favicon.svg")}" type="image/svg+xml">
+  <link rel="icon" href="${sitePath(site, "/favicon.ico")}" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="${sitePath(site, "/favicon-32x32.png")}">
+  <link rel="icon" type="image/png" sizes="16x16" href="${sitePath(site, "/favicon-16x16.png")}">
+  <link rel="apple-touch-icon" sizes="180x180" href="${sitePath(site, "/apple-touch-icon.png")}">
   <link rel="preload" href="${sitePath(site, "/fonts/newsreader-700.woff2")}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="${sitePath(site, "/fonts/nunito-sans-400.woff2")}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${sitePath(site, "/css/site.css")}">
@@ -99,7 +101,7 @@ export function documentHtml({
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header no-print">
     <div class="wrap header-inner">
-      <a class="brand" href="${sitePath(site, "/")}">${LOGO}<span>${escapeHtml(site.name)}</span></a>
+      <a class="brand" href="${sitePath(site, "/")}">${logoImg(site, 48)}<span>${escapeHtml(site.name)}</span></a>
       <nav aria-label="Primary">
         <a href="${sitePath(site, "/")}"${recipesCurrent}>Recipes</a>
         <a href="${sitePath(site, "/blog/")}"${blogCurrent}>Blog</a>
@@ -113,7 +115,7 @@ export function documentHtml({
   </main>
   <footer class="site-footer no-print">
     <div class="wrap footer-inner">
-      <p><strong>${escapeHtml(site.name)}</strong> · ${escapeHtml(site.handle)}</p>
+      <p class="footer-brand">${logoImg(site, 40, "logo-sm")}<span><strong>${escapeHtml(site.name)}</strong> · ${escapeHtml(site.handle)}</span></p>
       <p class="disclaimer">${escapeHtml(DISCLAIMER)}</p>
       <p><a href="${sitePath(site, "/disclosure/")}">As an Amazon Associate I earn from qualifying purchases.</a></p>
       <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="${sitePath(site, "/about/")}">About this site</a> · <a href="${sitePath(site, "/disclosure/")}">Affiliate disclosure</a></p>
@@ -234,6 +236,7 @@ function recipeJsonLd(site, recipe, crumbItems) {
       "@type": "Organization",
       name: site.name,
       url: site.channelUrl,
+      logo: siteLogo(site),
     },
     datePublished: recipe.datePublished,
     description: recipe.description,
@@ -431,6 +434,7 @@ export function renderHome(site, recipes, collections, latestHtml = "") {
           "@type": "Organization",
           name: site.name,
           url: `${site.url}/`,
+          logo: siteLogo(site),
           sameAs: [site.channelUrl],
         },
       },
@@ -449,6 +453,7 @@ export function renderHome(site, recipes, collections, latestHtml = "") {
   const eyebrow = site.domain || site.handle;
   const main = `<div class="wrap">
     <header class="page-head">
+      ${logoImg(site, 56, "logo-lg")}
       <p class="eyebrow">${escapeHtml(eyebrow)}</p>
       <h1>${escapeHtml(site.name)}</h1>
       <p class="lede">${escapeHtml(lede)}</p>
@@ -723,6 +728,7 @@ export function renderAbout(site) {
   const main = `<div class="wrap"><article class="prose">
     ${breadcrumbs(site, crumbItems)}
     <header class="page-head">
+      ${logoImg(site, 56, "logo-lg")}
       <p class="eyebrow">${escapeHtml(eyebrow)}</p>
       <h1>About</h1>
     </header>
