@@ -171,8 +171,8 @@ export function siteLogo(site) {
   return {
     "@type": "ImageObject",
     url: `${site.url}/images/logo.jpg`,
-    width: 800,
-    height: 800,
+    width: 512,
+    height: 512,
   };
 }
 
