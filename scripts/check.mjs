@@ -78,6 +78,7 @@ function allowedHosts(site) {
     "my.clevelandclinic.org",
     "www.myplate.gov",
     "www.fda.gov",
+    "www.accessdata.fda.gov",
     "medlineplus.gov",
     "www.amazon.com",
     "schema.org",
