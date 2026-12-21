@@ -1,0 +1,163 @@
+{
+  "slug": "chicken-salad-greek-yogurt-dressing",
+  "title": "Chicken Salad with Creamy Greek Yogurt Dressing",
+  "description": "Sliced chicken breast over romaine and cherry tomatoes, with a Greek yogurt, lemon, and garlic dressing.",
+  "datePublished": "2026-12-06",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT25M",
+  "totalLabel": "about 25 minutes",
+  "timeSummary": "About 25 minutes, including a 5-minute rest. Cook the chicken 6 to 7 minutes per side.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Lunch",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Salad",
+  "keywords": [
+    "high-protein",
+    "chicken",
+    "romaine",
+    "greek yogurt"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz (340 g)",
+      "item": "boneless skinless chicken breast (2 small breasts)"
+    },
+    {
+      "amount": "4 cups",
+      "item": "chopped romaine lettuce"
+    },
+    {
+      "amount": "1 cup",
+      "item": "cherry tomatoes, halved"
+    },
+    {
+      "amount": "6 oz (170 g)",
+      "item": "plain nonfat Greek yogurt (1 container)"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "lemon juice"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "garlic powder, divided"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt, divided"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    },
+    {
+      "amount": "1 to 2 tbsp",
+      "item": "water"
+    }
+  ],
+  "steps": [
+    "Pat the chicken dry. Season it with 1/2 tsp garlic powder, 1/4 tsp salt, and the pepper.",
+    "Heat the oil in a skillet over medium heat. Cook the chicken 6 to 7 minutes per side, until it reaches 165°F (74°C) inside.",
+    "Rest the chicken 5 minutes, then slice it.",
+    "Whisk the yogurt, lemon juice, the other 1/2 tsp garlic powder, 1/4 tsp salt, and 1 to 2 tbsp water until creamy.",
+    "Toss the romaine and tomatoes, top with the sliced chicken, and drizzle on the dressing."
+  ],
+  "notes": [
+    "Let the chicken rest 5 minutes before slicing so it stays juicy."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 49 g protein",
+    "proteinContent": "49 g",
+    "caloriesLabel": "about 310 calories",
+    "calorieContent": "310 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "169247",
+        "name": "Lettuce, cos or romaine, raw",
+        "amount": "4 cups chopped (188 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169247/nutrients"
+      },
+      {
+        "fdcId": "170457",
+        "name": "Tomatoes, red, ripe, raw, year round average",
+        "amount": "1 cup (149 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170457/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "6 oz (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "1 tbsp (15.25 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1 tsp (3.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/2 tsp (3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/4 tsp (0.575 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "4H6_HuQfv8k",
+    "title": "49g Protein Chicken Salad with Creamy Greek Yogurt Dressing",
+    "url": "https://www.youtube.com/watch?v=4H6_HuQfv8k",
+    "uploadDate": "2026-12-06",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Sliced chicken breast over romaine and cherry tomatoes, with a Greek yogurt, lemon, and garlic dressing."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/chicken-salad-greek-yogurt-dressing.jpg",
+  "imageAlt": "YouTube thumbnail for Chicken Salad with Creamy Greek Yogurt Dressing.",
+  "photoCredit": null
+}

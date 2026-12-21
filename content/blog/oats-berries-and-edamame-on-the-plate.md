@@ -13,7 +13,7 @@ hero: "/images/chocolate-protein-overnight-oats.jpg"
 heroAlt: "YouTube thumbnail for Chocolate Protein Overnight Oats."
 heroCredit: "Photos: MART PRODUCTION, https://www.pexels.com/video/a-bowl-of-oatmeal-flavored-with-chocolate-8107792/; caffeine, https://www.pexels.com/photo/eggbeater-over-bowl-17021074/"
 youtube:
-  - "tg8fVCUJ17Q"
+  - "sNlg0ct3jtM"
   - "A9B-AUGWAho"
   - "kDO5_MlUvQ4"
 recipes:

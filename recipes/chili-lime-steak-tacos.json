@@ -1,0 +1,155 @@
+{
+  "slug": "chili-lime-steak-tacos",
+  "title": "Chili-Lime Steak Tacos",
+  "description": "Chili-lime sirloin in corn tortillas with onion, cilantro, avocado, and lime. Three tacos per serving.",
+  "datePublished": "2026-12-18",
+  "yield": "2 servings (6 tacos)",
+  "yieldLabel": "2 servings (6 tacos)",
+  "yieldCount": 2,
+  "serving": "3 tacos",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Sear the steak about 4 minutes per side, then rest 3 minutes.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": "Mexican",
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "steak",
+    "tacos",
+    "chili",
+    "lime"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "top sirloin steak, about 1 inch thick"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "chili powder"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "salt"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "6 small",
+      "item": "corn tortillas (6-inch)"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "white onion, diced"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "fresh cilantro, chopped"
+    },
+    {
+      "amount": "1/2",
+      "item": "avocado, diced"
+    },
+    {
+      "amount": "1",
+      "item": "lime, cut into wedges"
+    }
+  ],
+  "steps": [
+    "Pat the steak dry and season both sides with the chili powder and salt.",
+    "Heat the oil in a large skillet over medium-high heat. Sear the steak about 4 minutes per side, until it reaches 145°F (63°C) in the center.",
+    "Move the steak to a cutting board and rest 3 minutes. Slice it thin across the grain, then chop it into bite-size pieces.",
+    "While the steak rests, warm the tortillas in the dry skillet about 30 seconds per side.",
+    "Fill the tortillas with the steak, top with onion, cilantro and avocado, and squeeze lime over the top. 3 tacos per serving."
+  ],
+  "notes": [
+    "Take whole-cut beef like steak to 145°F (63°C), then let it rest 3 minutes before slicing.",
+    "Want some heat? Add a spoonful of your favorite salsa on top (not included in the nutrition numbers)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 43 g protein",
+    "proteinContent": "43 g",
+    "caloriesLabel": "about 500 calories",
+    "calorieContent": "500 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "174055",
+        "name": "Beef, top sirloin, separable lean only, raw",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174055/nutrients"
+      },
+      {
+        "fdcId": "175036",
+        "name": "Tortillas, ready-to-bake or -fry, corn",
+        "amount": "6 small (144 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175036/nutrients"
+      },
+      {
+        "fdcId": "170000",
+        "name": "Onions, raw",
+        "amount": "1/4 cup diced (40 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170000/nutrients"
+      },
+      {
+        "fdcId": "169997",
+        "name": "Coriander (cilantro) leaves, raw",
+        "amount": "1/4 cup chopped (4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169997/nutrients"
+      },
+      {
+        "fdcId": "171705",
+        "name": "Avocados, raw, all commercial varieties",
+        "amount": "1/2 avocado (100.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171705/nutrients"
+      },
+      {
+        "fdcId": "168156",
+        "name": "Lime juice, raw",
+        "amount": "1 lime (44 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168156/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "171319",
+        "name": "Spices, chili powder",
+        "amount": "1 tsp (2.7 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171319/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "tglpdXUTh3s",
+    "title": "7-Ingredient Chili-Lime Steak Tacos (43g Protein)",
+    "url": "https://www.youtube.com/watch?v=tglpdXUTh3s",
+    "uploadDate": "2026-12-18",
+    "duration": "PT53S",
+    "type": "short",
+    "description": "Chili-lime sirloin in corn tortillas with onion, cilantro, avocado, and lime. Three tacos per serving."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/chili-lime-steak-tacos.jpg",
+  "imageAlt": "YouTube thumbnail for Chili-Lime Steak Tacos.",
+  "photoCredit": null
+}

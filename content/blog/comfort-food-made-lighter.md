@@ -13,7 +13,7 @@ hero: "/images/turkey-burger-lettuce-wraps.jpg"
 heroAlt: "YouTube thumbnail for Turkey Burger Lettuce Wraps."
 heroCredit: "Photo: Horizon Content, https://www.pexels.com/photo/close-up-shot-of-delicious-food-3826022/"
 youtube:
-  - "ns0Qvg286eQ"
+  - "s7W-mvzLLpI"
   - "47ngLnAwOxI"
 recipes:
   - "turkey-burger-lettuce-wraps"
@@ -46,9 +46,9 @@ You do not have to give up comfort to eat the recipes here. You have to cook the
 
 The [ground turkey, corn, and tomato skillet](/recipes/ground-turkey-corn-tomato-skillet/) tastes like a weeknight chili-adjacent pan: savory, soft, and easy to reheat. A serving is about 25 g protein and about 330 calories, with the half cup of rice the page includes, in about 25 minutes. It is the bowl you eat on the couch if you put it in a real bowl and sit down.
 
-[Chicken fajita skillet](/recipes/chicken-fajita-skillet/) is about 27 g protein and about 200 calories per serving. Peppers and onion smell like fajita night. The recipe has no tortillas, so the comfort is the seasoned chicken and vegetables, not a wrap contest. Four servings, about 25 minutes, chicken to 165°F (74°C). There is no video id yet. The steps are on the page.
+[Chicken fajita skillet](/recipes/chicken-fajita-skillet/) is about 27 g protein and about 200 calories per serving. Peppers and onion smell like fajita night. The recipe has no tortillas, so the comfort is the seasoned chicken and vegetables, not a wrap contest. Four servings, about 25 minutes, chicken to 165°F (74°C). The video and the steps are on the page.
 
-[Chocolate protein overnight oats](/recipes/chocolate-protein-overnight-oats/) are the sweet comfort. One jar is about 28 g protein and about 350 calories. Prep is 5 minutes, then overnight. There is no protein powder. The cocoa and the yogurt do the work. There is no video id yet for this one either. Eat it cold when you want dessert energy at breakfast.
+[Chocolate protein overnight oats](/recipes/chocolate-protein-overnight-oats/) are the sweet comfort. One jar is about 28 g protein and about 350 calories. Prep is 5 minutes, then overnight. There is no protein powder. The cocoa and the yogurt do the work. The video is on the recipe page. Eat it cold when you want dessert energy at breakfast.
 
 ## How to keep comfort comforting
 

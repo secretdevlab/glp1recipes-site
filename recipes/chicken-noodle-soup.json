@@ -1,0 +1,180 @@
+{
+  "slug": "chicken-noodle-soup",
+  "title": "Chicken Noodle Soup",
+  "description": "A one-pot soup with chicken breast, egg noodles, carrots, celery, onion, garlic, and parsley.",
+  "datePublished": "2026-12-04",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT30M",
+  "totalLabel": "about 30 minutes",
+  "timeSummary": "About 30 minutes. Cook the vegetables 5 minutes, simmer the chicken 12 minutes, then simmer the noodles 6 minutes.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Soup",
+  "keywords": [
+    "high-protein",
+    "chicken",
+    "noodle",
+    "broth"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb (454 g)",
+      "item": "boneless skinless chicken breast, cut into 3 or 4 pieces"
+    },
+    {
+      "amount": "6 cups",
+      "item": "low-sodium chicken broth"
+    },
+    {
+      "amount": "2 oz (57 g)",
+      "item": "dry egg noodles (about 1 1/2 cups)"
+    },
+    {
+      "amount": "2 medium",
+      "item": "carrots, sliced"
+    },
+    {
+      "amount": "2",
+      "item": "celery ribs, sliced"
+    },
+    {
+      "amount": "1 small",
+      "item": "onion, diced"
+    },
+    {
+      "amount": "2",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "chopped fresh parsley"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Warm the oil in a large pot over medium heat. Cook the onion, carrots, and celery 5 minutes.",
+    "Stir in the garlic for 30 seconds.",
+    "Add the broth and chicken. Bring to a simmer, cover, and simmer 12 minutes, until the chicken reaches 165°F (74°C) inside.",
+    "Lift out the chicken and shred it with two forks.",
+    "Simmer the noodles in the broth 6 minutes, until tender.",
+    "Return the chicken, stir in the parsley, salt, and pepper."
+  ],
+  "notes": [
+    "Cut the chicken into 3 or 4 pieces first so it cooks evenly."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 33 g protein",
+    "proteinContent": "33 g",
+    "caloriesLabel": "about 260 calories",
+    "calorieContent": "260 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "amount": "1 lb (454 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "172888",
+        "name": "Soup, chicken broth, less sodium, ready to serve",
+        "amount": "6 cups (1440 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172888/nutrients"
+      },
+      {
+        "fdcId": "169731",
+        "name": "Noodles, egg, dry, enriched",
+        "amount": "2 oz (57 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169731/nutrients"
+      },
+      {
+        "fdcId": "170393",
+        "name": "Carrots, raw",
+        "amount": "2 medium (122 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170393/nutrients"
+      },
+      {
+        "fdcId": "169988",
+        "name": "Celery, raw",
+        "amount": "2 ribs (80 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169988/nutrients"
+      },
+      {
+        "fdcId": "170000",
+        "name": "Onions, raw",
+        "amount": "1 small (70 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170000/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "2 cloves (6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "170416",
+        "name": "Parsley, fresh",
+        "amount": "2 tbsp (7.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170416/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "2 tsp (9 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/2 tsp (3 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/4 tsp (0.575 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "voa8IFZvZCE",
+    "title": "33g Protein Chicken Noodle Soup in 30 Minutes",
+    "url": "https://www.youtube.com/watch?v=voa8IFZvZCE",
+    "uploadDate": "2026-12-04",
+    "duration": "PT58S",
+    "type": "short",
+    "description": "A one-pot soup with chicken breast, egg noodles, carrots, celery, onion, garlic, and parsley."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/chicken-noodle-soup.jpg",
+  "imageAlt": "YouTube thumbnail for Chicken Noodle Soup.",
+  "photoCredit": null
+}

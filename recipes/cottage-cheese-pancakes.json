@@ -1,0 +1,146 @@
+{
+  "slug": "cottage-cheese-pancakes",
+  "title": "Cottage Cheese Pancakes",
+  "description": "Cottage cheese pancakes topped with Greek yogurt, blueberries, and maple syrup. Three pancakes per serving.",
+  "datePublished": "2026-12-06",
+  "yield": "2 servings (about 6 pancakes)",
+  "yieldLabel": "2 servings (about 6 pancakes)",
+  "yieldCount": 2,
+  "serving": "3 pancakes",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Cook 2 to 3 minutes, flip, then 1 to 2 minutes more.",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "cottage cheese",
+    "pancakes",
+    "blueberries"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 cup (226 g)",
+      "item": "low-fat (1%) cottage cheese"
+    },
+    {
+      "amount": "2 large",
+      "item": "eggs"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "whole-wheat flour"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "baking powder"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "canola oil"
+    },
+    {
+      "amount": "1 container (6 oz, 170 g)",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "blueberries"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "maple syrup"
+    }
+  ],
+  "steps": [
+    "In a bowl, whisk the cottage cheese and eggs until mostly smooth. Whisk in the flour and baking powder.",
+    "Heat the oil in a nonstick skillet over medium heat. Pour about 1/4 cup of batter per pancake (about 6 pancakes).",
+    "Cook 2 to 3 minutes, until bubbles form and the edges look set. Flip and cook 1 to 2 minutes more, until golden and cooked through.",
+    "Serve 3 pancakes each, topped with the Greek yogurt, blueberries, and maple syrup."
+  ],
+  "notes": [
+    "Keep the heat at medium so the centers cook through before the outsides get too dark."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 33 g protein",
+    "proteinContent": "33 g",
+    "caloriesLabel": "about 370 calories",
+    "calorieContent": "370 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "173417",
+        "name": "Cheese, cottage, lowfat, 1% milkfat",
+        "amount": "1 cup (226 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173417/nutrients"
+      },
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "2 large (100 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "168893",
+        "name": "Wheat flour, whole-grain",
+        "amount": "1/2 cup (60 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168893/nutrients"
+      },
+      {
+        "fdcId": "172803",
+        "name": "Leavening agents, baking powder, double-acting",
+        "amount": "1 tsp (4.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172803/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "1 container (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "171711",
+        "name": "Blueberries, raw",
+        "amount": "1/2 cup (74 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171711/nutrients"
+      },
+      {
+        "fdcId": "169661",
+        "name": "Syrups, maple",
+        "amount": "1 tbsp (20 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169661/nutrients"
+      },
+      {
+        "fdcId": "172336",
+        "name": "Oil, canola",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172336/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "lep25c2MEoU",
+    "title": "33g Protein Cottage Cheese Pancakes in 20 Minutes",
+    "url": "https://www.youtube.com/watch?v=lep25c2MEoU",
+    "uploadDate": "2026-12-06",
+    "duration": "PT51S",
+    "type": "short",
+    "description": "Cottage cheese pancakes topped with Greek yogurt, blueberries, and maple syrup. Three pancakes per serving."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/cottage-cheese-pancakes.jpg",
+  "imageAlt": "YouTube thumbnail for Cottage Cheese Pancakes.",
+  "photoCredit": null
+}

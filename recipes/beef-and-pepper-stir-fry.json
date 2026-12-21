@@ -1,0 +1,152 @@
+{
+  "slug": "beef-and-pepper-stir-fry",
+  "title": "Beef and Pepper Stir-Fry",
+  "description": "Thin strips of top sirloin with red bell peppers and onion in a soy, ginger, and garlic sauce. No rice.",
+  "datePublished": "2026-12-06",
+  "yield": "4 servings (about 1 cup each)",
+  "yieldLabel": "4 servings (about 1 cup each)",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Sear the beef 2 to 3 minutes, stir-fry the vegetables 3 to 4 minutes, then toss about 1 minute.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "beef",
+    "peppers",
+    "stir-fry"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb (454 g)",
+      "item": "top sirloin steak, thinly sliced"
+    },
+    {
+      "amount": "2 medium",
+      "item": "red bell peppers, sliced"
+    },
+    {
+      "amount": "1 medium",
+      "item": "onion, sliced"
+    },
+    {
+      "amount": "3",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "grated fresh ginger"
+    },
+    {
+      "amount": "3 tbsp",
+      "item": "low-sodium soy sauce (1 tbsp for the beef, 2 tbsp for the sauce)"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "cornstarch"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "canola oil"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "water"
+    }
+  ],
+  "steps": [
+    "Toss the sliced beef with 1 tbsp of the soy sauce and the cornstarch.",
+    "Heat the oil in a large skillet over high heat. Sear the beef in one layer about 2 to 3 minutes, until browned. Move it to a plate.",
+    "Add the peppers and onion and stir-fry 3 to 4 minutes, until crisp-tender. Add the garlic and ginger for 30 seconds.",
+    "Return the beef with the remaining 2 tbsp soy sauce and 2 tbsp water. Toss about 1 minute, until glossy and the beef reaches 145°F (63°C)."
+  ],
+  "notes": [
+    "Slice the steak thin against the grain; partly freezing it for about 15 minutes makes slicing easier."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 27 g protein",
+    "proteinContent": "27 g",
+    "caloriesLabel": "about 220 calories",
+    "calorieContent": "220 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171804",
+        "name": "Beef, top sirloin, steak, separable lean only, trimmed to 1/8\" fat, choice, raw",
+        "amount": "1 lb (454 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171804/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "amount": "2 medium (238 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "170000",
+        "name": "Onions, raw",
+        "amount": "1 medium (110 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170000/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "3 cloves (9 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "169231",
+        "name": "Ginger root, raw",
+        "amount": "2 tsp (4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169231/nutrients"
+      },
+      {
+        "fdcId": "172473",
+        "name": "Soy sauce made from soy and wheat (shoyu), low sodium",
+        "amount": "3 tbsp (42.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172473/nutrients"
+      },
+      {
+        "fdcId": "169698",
+        "name": "Cornstarch",
+        "amount": "1 tbsp (8 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169698/nutrients"
+      },
+      {
+        "fdcId": "172336",
+        "name": "Oil, canola",
+        "amount": "1 tbsp (14 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172336/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "YEdbikV9mRA",
+    "title": "27g Protein Beef and Pepper Stir-Fry in 20 Minutes",
+    "url": "https://www.youtube.com/watch?v=YEdbikV9mRA",
+    "uploadDate": "2026-12-06",
+    "duration": "PT58S",
+    "type": "short",
+    "description": "Thin strips of top sirloin with red bell peppers and onion in a soy, ginger, and garlic sauce. No rice."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/beef-and-pepper-stir-fry.jpg",
+  "imageAlt": "YouTube thumbnail for Beef and Pepper Stir-Fry.",
+  "photoCredit": null
+}

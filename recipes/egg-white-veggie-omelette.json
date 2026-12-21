@@ -1,0 +1,120 @@
+{
+  "slug": "egg-white-veggie-omelette",
+  "title": "Egg White Veggie Omelette",
+  "description": "A one-pan omelette with two eggs, liquid egg whites, red bell pepper, and green onions, ready in 10 minutes.",
+  "datePublished": "2026-12-20",
+  "yield": "1 omelette (1 serving)",
+  "yieldLabel": "1 omelette (1 serving)",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "About 10 minutes. Cook about 3 minutes, then 1 more minute after folding.",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "egg",
+    "omelette",
+    "vegetables"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 large",
+      "item": "eggs"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "liquid egg whites"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "diced red bell pepper"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "sliced green onions"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "Pinch",
+      "item": "of salt and black pepper"
+    }
+  ],
+  "steps": [
+    "Whisk the eggs, egg whites, bell pepper, green onions, salt, and pepper in a bowl.",
+    "Heat the olive oil in a nonstick pan over medium heat.",
+    "Pour in the eggs and cook about 3 minutes, lifting the edges so raw egg flows underneath.",
+    "When the top is set, fold it in half and cook 1 more minute."
+  ],
+  "notes": [
+    "Keep the heat at medium so the bottom doesn't brown before the top sets."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 26 g protein",
+    "proteinContent": "26 g",
+    "caloriesLabel": "about 260 calories",
+    "calorieContent": "260 calories",
+    "scope": "per omelette",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "2 large (100 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "172183",
+        "name": "Egg, white, raw, fresh",
+        "amount": "1/2 cup (121.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172183/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "amount": "1/4 cup (37.25 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "170005",
+        "name": "Onions, spring or scallions, raw",
+        "amount": "2 tbsp (12 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170005/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "5k_daB7wrjc",
+    "title": "Egg White Veggie Omelette (26g Protein, 10 Minutes)",
+    "url": "https://www.youtube.com/watch?v=5k_daB7wrjc",
+    "uploadDate": "2026-12-20",
+    "duration": "PT51S",
+    "type": "short",
+    "description": "A one-pan omelette with two eggs, liquid egg whites, red bell pepper, and green onions, ready in 10 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/egg-white-veggie-omelette.jpg",
+  "imageAlt": "YouTube thumbnail for Egg White Veggie Omelette.",
+  "photoCredit": null
+}

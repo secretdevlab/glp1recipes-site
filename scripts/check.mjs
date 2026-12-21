@@ -135,6 +135,7 @@ for (const slug of Object.keys(seedLock)) {
 if (Object.keys(seedLock).length !== 26) fail("seed lock should cover the 26 imported recipes");
 
 const home = read("index.html");
+const recipesIndex = read("recipes/index.html");
 const about = read("about/index.html");
 const robots = read("robots.txt");
 const sitemap = read("sitemap.xml");
@@ -143,6 +144,10 @@ const homeText = pageText(home);
 const aboutText = pageText(about);
 
 if (!home.includes('href="/blog/"') || !home.includes("Latest articles")) fail("home page is missing the blog");
+if (!recipesIndex.includes("All recipes")) fail("recipes index is missing its heading");
+for (const recipe of recipes) {
+  if (!recipesIndex.includes(`/recipes/${recipe.slug}/`)) fail(`recipes index is missing ${recipe.slug}`);
+}
 if (!home.includes("As an Amazon Associate I earn from qualifying purchases.")) {
   fail("footer is missing the Amazon Associate line");
 }
@@ -535,6 +540,7 @@ const expectedLocs = new Set([
   pageUrl(site, "/about/"),
   pageUrl(site, "/disclosure/"),
   pageUrl(site, "/blog/"),
+  pageUrl(site, "/recipes/"),
   ...posts.map((post) => pageUrl(site, `/blog/${post.slug}/`)),
   ...[...new Set(posts.map((post) => post.category))].map((category) => pageUrl(site, `/blog/category/${blogTag(category)}/`)),
   ...[...new Set(posts.flatMap((post) => post.tags))].map((tag) => pageUrl(site, `/blog/tag/${blogTag(tag)}/`)),

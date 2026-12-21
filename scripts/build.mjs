@@ -10,6 +10,7 @@ import {
   renderHome,
   renderNotFound,
   renderRecipe,
+  renderRecipesIndex,
   renderRobots,
   renderSitemap,
   renderTag,
@@ -79,6 +80,7 @@ for (const post of posts) {
 }
 write("blog/feed.xml", renderFeed(site, posts));
 
+write("recipes/index.html", renderRecipesIndex(site, recipes));
 for (const recipe of recipes) {
   const collection = collections.find((item) => item.slug === recipe.collection) ?? null;
   write(`recipes/${recipe.slug}/index.html`, renderRecipe(site, recipe, collection));
@@ -103,6 +105,7 @@ const urls = [
   { path: "/about/", lastmod: latest },
   { path: "/disclosure/", lastmod: posts[0]?.date || latest },
   { path: "/blog/", lastmod: posts[0]?.date || latest },
+  { path: "/recipes/", lastmod: latest },
 ];
 for (const post of posts) urls.push({ path: `/blog/${post.slug}/`, lastmod: post.date });
 for (const category of categories) {

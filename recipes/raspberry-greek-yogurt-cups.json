@@ -1,0 +1,127 @@
+{
+  "slug": "raspberry-greek-yogurt-cups",
+  "title": "No-Bake Raspberry Greek Yogurt Cups",
+  "description": "No-bake cups with graham cracker crumbs, mashed raspberries, and a Greek yogurt and light cream cheese filling.",
+  "datePublished": "2026-12-09",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": "1 cup",
+  "prepLabel": "10 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "About 10 minutes. No baking. Chill 15 minutes if you like them extra thick.",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Dessert",
+  "keywords": [
+    "high-protein",
+    "raspberry",
+    "greek yogurt",
+    "no-bake"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz (340 g)",
+      "item": "plain nonfat Greek yogurt (2 containers, about 1 1/2 cups)"
+    },
+    {
+      "amount": "2 oz (57 g)",
+      "item": "light cream cheese (Neufchatel, 1/3-less-fat), softened"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "honey"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "vanilla extract"
+    },
+    {
+      "amount": "2 full",
+      "item": "graham cracker sheets, crushed (28 g)"
+    },
+    {
+      "amount": "1 cup (123 g)",
+      "item": "fresh raspberries, divided"
+    }
+  ],
+  "steps": [
+    "Crush the 2 graham cracker sheets into crumbs and press them into the bottom of 2 small glasses.",
+    "Mash 1/2 cup raspberries with a fork and spoon them over the crumbs.",
+    "Whisk the softened cream cheese until smooth, then whisk in the yogurt, honey, and vanilla until silky.",
+    "Pile the cheesecake cream on top and finish with the other 1/2 cup raspberries. No baking."
+  ],
+  "notes": [
+    "Chill the cups 15 minutes if you like them extra thick, or enjoy right away."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 300 calories",
+    "calorieContent": "300 calories",
+    "scope": "per cup",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "171246",
+        "name": "Cheese, cream, low fat",
+        "amount": "2 oz (57 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171246/nutrients"
+      },
+      {
+        "fdcId": "169640",
+        "name": "Honey",
+        "amount": "1 tbsp (21 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169640/nutrients"
+      },
+      {
+        "fdcId": "173471",
+        "name": "Vanilla extract",
+        "amount": "1/2 tsp (2.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173471/nutrients"
+      },
+      {
+        "fdcId": "174957",
+        "name": "Cookies, graham crackers, plain or honey",
+        "amount": "2 sheets (28 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174957/nutrients"
+      },
+      {
+        "fdcId": "167755",
+        "name": "Raspberries, raw",
+        "amount": "1 cup (123 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167755/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "v-71YB9Fp6k",
+    "title": "Craving Cheesecake? Try These No-Bake Raspberry Greek Yogurt Cups",
+    "url": "https://www.youtube.com/watch?v=v-71YB9Fp6k",
+    "uploadDate": "2026-12-09",
+    "duration": "PT55S",
+    "type": "short",
+    "description": "No-bake cups with graham cracker crumbs, mashed raspberries, and a Greek yogurt and light cream cheese filling."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/raspberry-greek-yogurt-cups.jpg",
+  "imageAlt": "YouTube thumbnail for No-Bake Raspberry Greek Yogurt Cups.",
+  "photoCredit": null
+}

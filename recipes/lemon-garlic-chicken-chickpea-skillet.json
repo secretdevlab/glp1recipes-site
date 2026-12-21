@@ -1,0 +1,141 @@
+{
+  "slug": "lemon-garlic-chicken-chickpea-skillet",
+  "title": "Lemon Garlic Chicken and Chickpea Skillet",
+  "description": "Chicken breast, chickpeas, garlic, lemon, and spinach cooked in one skillet in about 20 minutes.",
+  "datePublished": "2026-12-18",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Cook the chicken 6 to 7 minutes, then finish with chickpeas, lemon, and spinach.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "chicken",
+    "chickpeas",
+    "lemon"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "boneless skinless chicken breast, cut into bite-size pieces"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "dried oregano"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "3",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "1 can (15 oz)",
+      "item": "chickpeas, drained and rinsed"
+    },
+    {
+      "amount": "1",
+      "item": "lemon, juiced"
+    },
+    {
+      "amount": "3 cups",
+      "item": "baby spinach"
+    },
+    {
+      "amount": "",
+      "item": "Salt and pepper"
+    }
+  ],
+  "steps": [
+    "Cut the chicken into bite-size pieces and toss with the oregano, salt, and pepper.",
+    "Heat the olive oil in a large skillet over medium-high heat. Cook the chicken 6 to 7 minutes, stirring, until browned and it reaches 165°F (74°C).",
+    "Add the garlic and cook 30 seconds, until fragrant.",
+    "Add the chickpeas and lemon juice and cook 2 minutes, stirring, until heated through.",
+    "Stir in the spinach until just wilted, about 1 minute. Divide into 2 bowls."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 49 g protein",
+    "proteinContent": "49 g",
+    "caloriesLabel": "about 460 calories",
+    "calorieContent": "460 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "173801",
+        "name": "Chickpeas, canned, drained and rinsed",
+        "amount": "1 can (254 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173801/nutrients"
+      },
+      {
+        "fdcId": "168462",
+        "name": "Spinach, raw",
+        "amount": "3 cups (90 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168462/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "3 cloves (9 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "1 lemon (48 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "171328",
+        "name": "Spices, oregano, dried",
+        "amount": "1 tsp (1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171328/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tbsp (13.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "VhFnpxmipfs",
+    "title": "Lemon Garlic Chicken & Chickpea Skillet (49g Protein)",
+    "url": "https://www.youtube.com/watch?v=VhFnpxmipfs",
+    "uploadDate": "2026-12-18",
+    "duration": "PT58S",
+    "type": "short",
+    "description": "Chicken breast, chickpeas, garlic, lemon, and spinach cooked in one skillet in about 20 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/lemon-garlic-chicken-chickpea-skillet.jpg",
+  "imageAlt": "YouTube thumbnail for Lemon Garlic Chicken and Chickpea Skillet.",
+  "photoCredit": null
+}

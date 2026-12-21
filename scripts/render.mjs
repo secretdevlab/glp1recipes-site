@@ -506,6 +506,73 @@ export function renderHome(site, recipes, collections, latestHtml = "") {
   });
 }
 
+export function renderRecipesIndex(site, recipes) {
+  const path = "/recipes/";
+  const crumbItems = [
+    { label: "Home", href: "/" },
+    { label: "Recipes", href: path, path },
+  ];
+  const lede = "Every recipe from the channel, with ingredients, steps, times, and a USDA FoodData Central estimate.";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        name: "All recipes",
+        description: lede,
+        url: pageUrl(site, path),
+        isPartOf: { "@id": `${site.url}/#website` },
+        mainEntity: { "@id": `${pageUrl(site, path)}#list` },
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${pageUrl(site, path)}#list`,
+        name: "All recipes",
+        itemListElement: recipes.map((recipe, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          url: pageUrl(site, `/recipes/${recipe.slug}/`),
+          name: recipe.title,
+        })),
+      },
+      breadcrumbLd(site, crumbItems),
+    ],
+  };
+  const main = `<div class="wrap">
+    ${breadcrumbs(site, crumbItems)}
+    <header class="page-head">
+      <p class="eyebrow">Recipes</p>
+      <h1>All recipes</h1>
+      <p class="lede">${escapeHtml(lede)}</p>
+    </header>
+    <form class="search no-print" role="search" action="${sitePath(site, path)}" method="get">
+      <label for="q">Search recipes</label>
+      <input id="q" name="q" type="search" placeholder="Try yogurt, chicken, oats" autocomplete="off" aria-controls="recipe-grid">
+    </form>
+    <div class="list-head">
+      <h2>Recipes</h2>
+      <p id="result-count">${recipes.length} recipes</p>
+    </div>
+    <p id="empty" class="empty" hidden>No recipes match that search.</p>
+    <div class="grid" id="recipe-grid">
+      ${recipes.map((recipe) => card(site, recipe)).join("")}
+    </div>
+  </div>`;
+  return documentHtml({
+    site,
+    title: `All recipes | ${site.name}`,
+    description: lede,
+    canonicalPath: path,
+    image: site.defaultImage,
+    imageAlt: site.defaultImageAlt,
+    ogType: "website",
+    jsonLd,
+    main,
+    current: "recipes",
+    includeSearchScript: true,
+  });
+}
+
 export function renderTag(site, tag, recipes) {
   const path = `/tags/${tagSlug(tag.name)}/`;
   const crumbItems = [
