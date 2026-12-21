@@ -1,0 +1,158 @@
+{
+  "slug": "mediterranean-turkey-meatballs-tzatziki",
+  "title": "Mediterranean Turkey Meatballs with Tzatziki",
+  "description": "Turkey meatballs seared in a skillet and served with cucumber-dill tzatziki made from Greek yogurt.",
+  "datePublished": "2026-12-21",
+  "yield": "2 servings (12 small meatballs)",
+  "yieldLabel": "2 servings (12 small meatballs)",
+  "yieldCount": 2,
+  "serving": "6 meatballs with half the tzatziki",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Sear the meatballs 10 to 12 minutes.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": "Mediterranean",
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "turkey",
+    "meatballs",
+    "tzatziki"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "93% lean ground turkey"
+    },
+    {
+      "amount": "2 cloves",
+      "item": "garlic, minced (divided)"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "dried oregano"
+    },
+    {
+      "amount": "6 oz (about 3/4 cup)",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "grated cucumber"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "chopped fresh dill"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "lemon juice"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "salt for tzatziki"
+    }
+  ],
+  "steps": [
+    "Mix the ground turkey, half the garlic, dried oregano, salt, and black pepper in a bowl, then roll into 12 small meatballs.",
+    "Heat the olive oil in a skillet over medium heat. Sear the meatballs for 10 to 12 minutes, turning occasionally, until browned and cooked through to 165°F (74°C).",
+    "While they cook, stir the Greek yogurt, grated cucumber, remaining garlic, fresh dill, lemon juice, and a pinch of salt into a creamy tzatziki sauce.",
+    "Serve 6 meatballs per portion with half the cucumber tzatziki on the side for dipping."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 41 g protein",
+    "proteinContent": "41 g",
+    "caloriesLabel": "about 335 calories",
+    "calorieContent": "335 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "172850",
+        "name": "Turkey, ground, 93% lean, 7% fat, raw",
+        "amount": "12 oz (339 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172850/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "6 oz (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "2 cloves (6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "168409",
+        "name": "Cucumber, with peel, raw",
+        "amount": "1/2 cup (52 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168409/nutrients"
+      },
+      {
+        "fdcId": "171328",
+        "name": "Spices, oregano, dried",
+        "amount": "1 tsp (1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171328/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "1 tbsp (15.25 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "172233",
+        "name": "Dill weed, fresh",
+        "amount": "1 tbsp chopped (1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172233/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "s2aD3sFejK8",
+    "title": "Mediterranean Turkey Meatballs with Tzatziki (41g Protein)",
+    "url": "https://www.youtube.com/watch?v=s2aD3sFejK8",
+    "uploadDate": "2026-12-21",
+    "duration": "PT59S",
+    "type": "short",
+    "description": "Turkey meatballs seared in a skillet and served with cucumber-dill tzatziki made from Greek yogurt."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/mediterranean-turkey-meatballs-tzatziki.jpg",
+  "imageAlt": "YouTube thumbnail for Mediterranean Turkey Meatballs with Tzatziki.",
+  "photoCredit": null
+}

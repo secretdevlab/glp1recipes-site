@@ -1,0 +1,131 @@
+{
+  "slug": "lemon-garlic-butter-shrimp",
+  "title": "Lemon Garlic Butter Shrimp",
+  "description": "Peeled shrimp seared in butter and olive oil, then tossed with garlic, lemon juice, and parsley in one skillet.",
+  "datePublished": "2026-12-09",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT15M",
+  "totalLabel": "about 15 minutes",
+  "timeSummary": "About 15 minutes. Cook the shrimp about 2 minutes per side.",
+  "temperatures": [],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "shrimp",
+    "lemon",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "raw shrimp, peeled and deveined"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "butter"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "3 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "lemon juice"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "chopped fresh parsley"
+    },
+    {
+      "amount": "1 pinch each",
+      "item": "salt and black pepper"
+    }
+  ],
+  "steps": [
+    "Pat the shrimp dry and season with salt and pepper.",
+    "Heat the oil and half the butter in a large skillet over medium-high heat.",
+    "Add the shrimp in one layer and cook about 2 minutes per side, until pink and opaque.",
+    "Turn the heat to medium, add the rest of the butter and the garlic, and stir about 30 seconds.",
+    "Take the pan off the heat, add the lemon juice and parsley, and toss."
+  ],
+  "notes": [
+    "Dry shrimp sear instead of steam, so pat them really dry first."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 35 g protein",
+    "proteinContent": "35 g",
+    "caloriesLabel": "about 225 calories",
+    "calorieContent": "225 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "175179",
+        "name": "Crustaceans, shrimp, raw",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175179/nutrients"
+      },
+      {
+        "fdcId": "173410",
+        "name": "Butter, salted",
+        "amount": "1 tbsp (14.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173410/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "3 cloves (9 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "1 tbsp (15.25 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "170416",
+        "name": "Parsley, fresh",
+        "amount": "2 tbsp (7.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170416/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "vgimfWeCtzM",
+    "title": "Lemon Garlic Butter Shrimp for a Quick Weeknight Dinner",
+    "url": "https://www.youtube.com/watch?v=vgimfWeCtzM",
+    "uploadDate": "2026-12-09",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Peeled shrimp seared in butter and olive oil, then tossed with garlic, lemon juice, and parsley in one skillet."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/lemon-garlic-butter-shrimp.jpg",
+  "imageAlt": "YouTube thumbnail for Lemon Garlic Butter Shrimp.",
+  "photoCredit": null
+}

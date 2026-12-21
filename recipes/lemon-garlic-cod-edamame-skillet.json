@@ -1,0 +1,152 @@
+{
+  "slug": "lemon-garlic-cod-edamame-skillet",
+  "title": "One-Pan Lemon Garlic Cod and Edamame Skillet",
+  "description": "Pan-seared Atlantic cod with cherry tomatoes, shelled edamame, baby spinach, garlic, and lemon in one skillet.",
+  "datePublished": "2026-12-20",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": "5 min",
+  "cookLabel": "13 min",
+  "totalTime": "PT18M",
+  "totalLabel": "18 minutes",
+  "timeSummary": "18 minutes total: 5 minutes prep and 13 minutes cook.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "cod",
+    "edamame",
+    "skillet"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz (340 g)",
+      "item": "skinless Atlantic cod fillets"
+    },
+    {
+      "amount": "1 cup (155 g)",
+      "item": "shelled edamame, thawed"
+    },
+    {
+      "amount": "2 cups (60 g)",
+      "item": "fresh baby spinach"
+    },
+    {
+      "amount": "1 cup (149 g)",
+      "item": "cherry tomatoes, halved"
+    },
+    {
+      "amount": "2 cloves (6 g)",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "2 tbsp (30.5 g)",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "dried oregano"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "",
+      "item": "Salt and black pepper, to taste"
+    }
+  ],
+  "steps": [
+    "Pat the cod dry and season both sides with oregano, salt, and black pepper.",
+    "Heat olive oil in a skillet over medium-high heat and sear the cod about 4 minutes per side, to 145°F (63°C), until it flakes easily. Move it to a plate.",
+    "In the same skillet over medium heat, sauté the garlic, cherry tomatoes, and edamame for 3 minutes until blistered.",
+    "Stir in the baby spinach and lemon juice for 1 minute until wilted, then serve topped with the seared cod."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 41 g protein",
+    "proteinContent": "41 g",
+    "caloriesLabel": "about 300 calories",
+    "calorieContent": "300 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "171955",
+        "name": "Fish, cod, Atlantic, raw",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171955/nutrients"
+      },
+      {
+        "fdcId": "168411",
+        "name": "Edamame, frozen, prepared",
+        "amount": "1 cup (155 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168411/nutrients"
+      },
+      {
+        "fdcId": "168462",
+        "name": "Spinach, raw",
+        "amount": "2 cups (60 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168462/nutrients"
+      },
+      {
+        "fdcId": "170457",
+        "name": "Tomatoes, red, ripe, raw, year round average",
+        "amount": "1 cup (149 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170457/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "2 cloves (6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "2 tbsp (30.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "171328",
+        "name": "Spices, oregano, dried",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171328/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "2 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "wJk9y-rdX2M",
+    "title": "One-Pan Lemon Garlic Cod & Edamame Skillet (Ready in 18 Minutes)",
+    "url": "https://www.youtube.com/watch?v=wJk9y-rdX2M",
+    "uploadDate": "2026-12-20",
+    "duration": "PT59S",
+    "type": "short",
+    "description": "Pan-seared Atlantic cod with cherry tomatoes, shelled edamame, baby spinach, garlic, and lemon in one skillet."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/lemon-garlic-cod-edamame-skillet.jpg",
+  "imageAlt": "YouTube thumbnail for One-Pan Lemon Garlic Cod and Edamame Skillet.",
+  "photoCredit": null,
+  "prepTime": "PT5M",
+  "cookTime": "PT13M"
+}

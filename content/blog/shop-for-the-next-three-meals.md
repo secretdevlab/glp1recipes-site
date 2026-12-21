@@ -16,7 +16,7 @@ youtube:
   - "zkYUjzjdu8M"
   - "O3eCqgMBWso"
   - "kDO5_MlUvQ4"
-  - "V6t25fY-zX4"
+  - "wRpbi-7xGAI"
 recipes:
   - "greek-yogurt-berry-bowl"
   - "cottage-cheese-scrambled-eggs"

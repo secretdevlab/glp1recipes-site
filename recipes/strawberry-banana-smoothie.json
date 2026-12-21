@@ -1,0 +1,107 @@
+{
+  "slug": "strawberry-banana-smoothie",
+  "title": "Strawberry Banana Smoothie",
+  "description": "A no-cook smoothie with Greek yogurt, frozen strawberries, banana, and fat-free milk, blended in about 5 minutes.",
+  "datePublished": "2026-12-20",
+  "yield": "2 servings (about 1 1/2 cups each)",
+  "yieldLabel": "2 servings (about 1 1/2 cups each)",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "About 5 minutes. Blend 45 to 60 seconds. No cooking.",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "strawberry",
+    "banana",
+    "smoothie"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 containers (6 oz / 170 g each, 12 oz total)",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "1 cup",
+      "item": "frozen unsweetened strawberries"
+    },
+    {
+      "amount": "1 medium",
+      "item": "ripe banana, sliced"
+    },
+    {
+      "amount": "1 cup",
+      "item": "fat-free (skim) milk"
+    }
+  ],
+  "steps": [
+    "Pour the milk into the blender first.",
+    "Add the Greek yogurt, the frozen strawberries, and the sliced banana.",
+    "Blend about 45 to 60 seconds, until thick and smooth.",
+    "Pour into 2 glasses and serve right away."
+  ],
+  "notes": [
+    "Milk goes in first so the blades spin freely; if it's too thick, add a splash more milk."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 220 calories",
+    "calorieContent": "220 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "168173",
+        "name": "Strawberries, frozen, unsweetened",
+        "amount": "1 cup (149 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168173/nutrients"
+      },
+      {
+        "fdcId": "173944",
+        "name": "Bananas, raw",
+        "amount": "1 medium (118 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173944/nutrients"
+      },
+      {
+        "fdcId": "171269",
+        "name": "Milk, nonfat, fluid",
+        "amount": "1 cup (245 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171269/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "BZSonn0jDSk",
+    "title": "22g Protein Strawberry Banana Smoothie in 5 Minutes",
+    "url": "https://www.youtube.com/watch?v=BZSonn0jDSk",
+    "uploadDate": "2026-12-20",
+    "duration": "PT53S",
+    "type": "short",
+    "description": "A no-cook smoothie with Greek yogurt, frozen strawberries, banana, and fat-free milk, blended in about 5 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/strawberry-banana-smoothie.jpg",
+  "imageAlt": "YouTube thumbnail for Strawberry Banana Smoothie.",
+  "photoCredit": null
+}

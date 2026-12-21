@@ -58,7 +58,7 @@ Then:
 
 ### Fill in a video id after an upload
 
-Three Shorts ship with `video.id` and `video.url` set to null: Honey Garlic Chicken Skewers, Chicken Fajita Skillet, and Chocolate Protein Overnight Oats. Three long videos keep their current ids and are marked `pendingReplacement` on the video object. Those ids stay in place until you replace them. The flag is not shown on the page.
+A Short or a long video keeps its current YouTube id until a replacement upload is live. Set `pendingReplacement` on the video object only while a current id is waiting to be swapped. The flag is not shown on the page.
 
 Changing an id is a data edit. This writes the watch URL and clears `pendingReplacement`:
 

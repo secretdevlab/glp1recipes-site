@@ -13,7 +13,7 @@ hero: "/images/chicken-fajita-skillet.jpg"
 heroAlt: "YouTube thumbnail for Chicken Fajita Skillet."
 heroCredit: "Photo: César O'neill, https://www.pexels.com/photo/delicious-chicken-fajitas-on-sizzling-skillet-38366547/"
 youtube:
-  - "Ux7MyH9RbFs"
+  - "AYeXe8GyH_c"
   - "O3eCqgMBWso"
 recipes:
   - "greek-yogurt-berry-bowl"
@@ -46,7 +46,7 @@ For the [Greek yogurt berry bowl](/recipes/greek-yogurt-berry-bowl/) and the [Gr
 
 For [cottage cheese scrambled eggs](/recipes/cottage-cheese-scrambled-eggs/), buy eggs and low-fat cottage cheese. That plate is about 27 g protein and about 310 calories, in about 8 minutes. Green onions are the fresh note. They keep for several days in the fridge.
 
-For [chicken fajita skillet](/recipes/chicken-fajita-skillet/), buy chicken breast, peppers, and onion. The recipe is about 27 g protein and about 200 calories per serving, 4 servings, in about 25 minutes, with chicken to 165°F (74°C). There is no video id yet, so the written steps are the method. Chili powder, cumin, and garlic powder are the spices. There are no tortillas in that recipe. Do not add a stack of them and keep the same estimate.
+For [chicken fajita skillet](/recipes/chicken-fajita-skillet/), buy chicken breast, peppers, and onion. The recipe is about 27 g protein and about 200 calories per serving, 4 servings, in about 25 minutes, with chicken to 165°F (74°C). The video and the written steps are the method. Chili powder, cumin, and garlic powder are the spices. There are no tortillas in that recipe. Do not add a stack of them and keep the same estimate.
 
 ## Produce and jars that repeat
 

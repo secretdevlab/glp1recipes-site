@@ -1,0 +1,155 @@
+{
+  "slug": "garlic-herb-steak-bites-green-beans",
+  "title": "Garlic Herb Steak Bites and Green Beans",
+  "description": "Top sirloin cubes seared in a skillet, then tossed with green beans, garlic butter, parsley, and thyme.",
+  "datePublished": "2026-12-19",
+  "yield": "3 servings",
+  "yieldLabel": "3 servings",
+  "yieldCount": 3,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Sear the steak 3 to 4 minutes, then cook the green beans 4 to 5 minutes.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "steak",
+    "green beans",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb",
+      "item": "lean top sirloin steak, 1-inch cubes"
+    },
+    {
+      "amount": "12 oz",
+      "item": "fresh green beans, trimmed"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "unsalted butter"
+    },
+    {
+      "amount": "4",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "fresh parsley, chopped"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "fresh thyme leaves"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "black pepper"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "water (for steaming green beans)"
+    }
+  ],
+  "steps": [
+    "Pat the sirloin cubes dry and season with salt and black pepper.",
+    "Heat olive oil in a skillet over medium-high heat and sear the steak bites 3 to 4 minutes until browned at 145°F (63°C), then transfer to a plate.",
+    "Add the green beans with 2 tablespoons of water and cook 4 to 5 minutes until crisp-tender.",
+    "Lower to medium-low, stir in the butter and minced garlic for 30 seconds until fragrant.",
+    "Return the steak bites and juices to the pan, toss with fresh parsley and thyme, and serve."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 36 g protein",
+    "proteinContent": "36 g",
+    "caloriesLabel": "about 315 calories",
+    "calorieContent": "315 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 3,
+    "sources": [
+      {
+        "fdcId": "174055",
+        "name": "Beef, top sirloin, separable lean only, raw",
+        "amount": "1 lb (453.6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174055/nutrients"
+      },
+      {
+        "fdcId": "169961",
+        "name": "Beans, snap, green, raw",
+        "amount": "12 oz (340.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169961/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tbsp (13.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "173430",
+        "name": "Butter, without salt",
+        "amount": "1 tbsp (14.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173430/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "4 cloves (12 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "170416",
+        "name": "Parsley, fresh",
+        "amount": "2 tbsp (7.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170416/nutrients"
+      },
+      {
+        "fdcId": "173470",
+        "name": "Thyme, fresh",
+        "amount": "1 tsp (0.8 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173470/nutrients"
+      },
+      {
+        "fdcId": "170931",
+        "name": "Spices, pepper, black",
+        "amount": "1/2 tsp (1.15 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170931/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "ikF1tYNDt4M",
+    "title": "36g Protein Garlic Herb Steak Bites & Green Beans",
+    "url": "https://www.youtube.com/watch?v=ikF1tYNDt4M",
+    "uploadDate": "2026-12-19",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Top sirloin cubes seared in a skillet, then tossed with green beans, garlic butter, parsley, and thyme."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/garlic-herb-steak-bites-green-beans.jpg",
+  "imageAlt": "YouTube thumbnail for Garlic Herb Steak Bites and Green Beans.",
+  "photoCredit": null
+}

@@ -45,7 +45,7 @@ USDA FSIS describes the practical rules this site already repeats on the meal-pr
 
 The [ground turkey, corn, and tomato skillet](/recipes/ground-turkey-corn-tomato-skillet/) is about 25 g protein and about 330 calories per serving, in about 25 minutes. The serving includes a half cup of rice with a quarter of the skillet. Freeze the turkey mixture and the rice in the same container if you want the serving the page describes. Turkey should reach 165°F (74°C) when you first cook it, and again to 165°F (74°C) when you reheat.
 
-[Chicken fajita skillet](/recipes/chicken-fajita-skillet/) is about 27 g protein and about 200 calories per serving, 4 servings, about 25 minutes. There is no video yet, so follow the written steps and the 165°F (74°C) chicken temperature. Peppers and onion freeze well beside the chicken. Skip tortillas, because the recipe does not include them and the estimate does not include them.
+[Chicken fajita skillet](/recipes/chicken-fajita-skillet/) is about 27 g protein and about 200 calories per serving, 4 servings, about 25 minutes. Watch the video, then follow the written steps and the 165°F (74°C) chicken temperature. Peppers and onion freeze well beside the chicken. Skip tortillas, because the recipe does not include them and the estimate does not include them.
 
 The [spinach and red pepper frittata](/recipes/spinach-and-red-pepper-frittata/) is about 25 g protein and about 260 calories per serving. Two wedges are a serving. Egg dishes on the page point to 160°F (71°C) when baked. The meal-prep notes say casseroles with eggs can be frozen, with freezer time described as a quality window, not a safety magic number. Wrap wedges so they do not pick up freezer smells.
 

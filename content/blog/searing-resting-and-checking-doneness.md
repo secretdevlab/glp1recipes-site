@@ -16,7 +16,7 @@ youtube:
   - "ozfAQ5JTt98"
   - "Nbew-1xG0y4"
   - "vfqOO5mTQGM"
-  - "1kQgJo3udpg"
+  - "hrkw0XNQOoY"
 recipes:
   - "garlic-thyme-sirloin-steak"
   - "pan-seared-salmon"

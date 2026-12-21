@@ -1,0 +1,216 @@
+{
+  "slug": "lemon-blueberry-greek-yogurt-muffins",
+  "title": "Lemon Blueberry Greek Yogurt Muffins",
+  "description": "Muffins made with Greek yogurt, oat flour, vanilla whey protein, lemon, and blueberries. Makes 12 muffins in about 30 minutes.",
+  "datePublished": "2026-12-20",
+  "yield": "12 muffins",
+  "yieldLabel": "12 muffins",
+  "yieldCount": 12,
+  "serving": "1 muffin",
+  "prepLabel": "10 min",
+  "cookLabel": "20 min",
+  "totalTime": "PT30M",
+  "totalLabel": "about 30 minutes",
+  "timeSummary": "About 30 minutes: 10 minutes prep and 20 minutes bake. Bake 18 to 22 minutes.",
+  "temperatures": [
+    "350°F (175°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "Snacks",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein",
+    "lemon",
+    "blueberry",
+    "muffins"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 cup (245 g)",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "2 large",
+      "item": "eggs"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "pure maple syrup"
+    },
+    {
+      "amount": "2 tablespoons",
+      "item": "olive oil"
+    },
+    {
+      "amount": "2 tablespoons",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1 tablespoon",
+      "item": "lemon zest"
+    },
+    {
+      "amount": "1 teaspoon",
+      "item": "vanilla extract"
+    },
+    {
+      "amount": "1 cup",
+      "item": "oat flour"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "all-purpose flour"
+    },
+    {
+      "amount": "1/2 cup (about 50 g)",
+      "item": "vanilla whey protein powder"
+    },
+    {
+      "amount": "2 teaspoons",
+      "item": "baking powder"
+    },
+    {
+      "amount": "1/2 teaspoon",
+      "item": "baking soda"
+    },
+    {
+      "amount": "1/4 teaspoon",
+      "item": "salt"
+    },
+    {
+      "amount": "1 cup",
+      "item": "fresh blueberries"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (175°C) and line a 12-cup muffin tin with paper liners, lightly coated with cooking spray.",
+    "Whisk together Greek yogurt, eggs, maple syrup, olive oil, lemon juice, lemon zest, and vanilla until smooth.",
+    "In a separate bowl, mix oat flour, all-purpose flour, vanilla whey protein powder, baking powder, baking soda, and salt.",
+    "Gently fold the dry ingredients into the wet ingredients until just combined; avoid overmixing.",
+    "Gently fold in the blueberries, reserving a few for topping.",
+    "Divide batter evenly among the 12 muffin cups and top with the reserved blueberries.",
+    "Bake for 18–22 minutes, or until a toothpick inserted in the center comes out clean.",
+    "Cool for 5 minutes before transferring to a wire rack."
+  ],
+  "notes": [
+    "Start checking at 18 minutes since whey protein can dry out muffins if overbaked.",
+    "Optional glaze, not counted in the nutrition: whisk 1/4 cup plain nonfat Greek yogurt, 1 tablespoon powdered monk fruit sweetener, 1 teaspoon fresh lemon juice, and 1/2 teaspoon lemon zest. Drizzle over completely cooled muffins, and refrigerate glazed muffins."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 8 g protein",
+    "proteinContent": "8 g",
+    "caloriesLabel": "about 142 calories",
+    "calorieContent": "142 calories",
+    "scope": "per muffin",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 12,
+    "sources": [
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "1 cup (245 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "2 large (100 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "169661",
+        "name": "Syrups, maple",
+        "amount": "1/4 cup (80.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169661/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "2 tablespoons (27 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "2 tablespoons (30.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "167749",
+        "name": "Lemon peel, raw",
+        "amount": "1 tablespoon (6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167749/nutrients"
+      },
+      {
+        "fdcId": "173471",
+        "name": "Vanilla extract",
+        "amount": "1 teaspoon (4.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173471/nutrients"
+      },
+      {
+        "fdcId": "169741",
+        "name": "Oat flour, partially debranned",
+        "amount": "1 cup (104 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169741/nutrients"
+      },
+      {
+        "fdcId": "168936",
+        "name": "Wheat flour, white, all-purpose, enriched, unbleached",
+        "amount": "1/2 cup (62.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168936/nutrients"
+      },
+      {
+        "fdcId": "2338621",
+        "name": "Whey protein powder, vanilla",
+        "amount": "1/2 cup (about 50 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/2338621/nutrients"
+      },
+      {
+        "fdcId": "172805",
+        "name": "Baking powder",
+        "amount": "2 teaspoons (9.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172805/nutrients"
+      },
+      {
+        "fdcId": "175040",
+        "name": "Baking soda",
+        "amount": "1/2 teaspoon",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175040/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/4 teaspoon",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "171711",
+        "name": "Blueberries, raw",
+        "amount": "1 cup (148 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171711/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "2cgUjyq5TYo",
+    "title": "8g Protein Lemon Blueberry Greek Yogurt Muffins",
+    "url": "https://www.youtube.com/watch?v=2cgUjyq5TYo",
+    "uploadDate": "2026-12-20",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "Muffins made with Greek yogurt, oat flour, vanilla whey protein, lemon, and blueberries. Makes 12 muffins in about 30 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/lemon-blueberry-greek-yogurt-muffins.jpg",
+  "imageAlt": "YouTube thumbnail for Lemon Blueberry Greek Yogurt Muffins.",
+  "photoCredit": null,
+  "prepTime": "PT10M",
+  "cookTime": "PT20M"
+}

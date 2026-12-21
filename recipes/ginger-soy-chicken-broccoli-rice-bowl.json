@@ -1,0 +1,160 @@
+{
+  "slug": "ginger-soy-chicken-broccoli-rice-bowl",
+  "title": "Ginger Soy Chicken and Broccoli Rice Bowl",
+  "description": "Chicken thighs glazed with soy, honey, garlic, and ginger, served over rice with skillet-steamed broccoli.",
+  "datePublished": "2026-12-20",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": "1/2 cup warm rice per bowl",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Cook the thighs about 5 minutes per side, steam the broccoli about 3 minutes, then glaze about 1 minute.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "Meal prep",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "high-protein",
+    "ginger",
+    "chicken",
+    "broccoli",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "boneless skinless chicken thighs"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "low-sodium soy sauce"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "honey"
+    },
+    {
+      "amount": "2 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "fresh ginger, minced"
+    },
+    {
+      "amount": "2 cups",
+      "item": "broccoli florets"
+    },
+    {
+      "amount": "1 cup",
+      "item": "cooked white rice, warm"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "canola oil"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "water"
+    },
+    {
+      "amount": "1 pinch",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Stir the soy sauce, honey, garlic, and ginger together in a small bowl.",
+    "Heat the oil in a large skillet over medium-high heat. Season the chicken thighs with pepper and cook about 5 minutes per side, until browned and 165°F (74°C) in the thickest part.",
+    "Move the chicken to a plate. Add the broccoli and the water to the skillet, cover, and steam about 3 minutes, until bright green and crisp-tender. Move the broccoli to the bowls.",
+    "Turn the heat to medium, put the chicken back in, pour in the sauce, and turn the chicken about 1 minute, until the sauce bubbles and coats it.",
+    "Slice the chicken and serve over 1/2 cup warm rice per bowl with the broccoli; spoon the pan sauce on top."
+  ],
+  "notes": [
+    "Check the thickest part of each thigh with a food thermometer; all poultry, thighs included, is safe at 165°F (74°C).",
+    "Pack the second bowl for later; cooked chicken keeps 3 to 4 days in the fridge."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 40 g protein",
+    "proteinContent": "40 g",
+    "caloriesLabel": "about 395 calories",
+    "calorieContent": "395 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "173627",
+        "name": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173627/nutrients"
+      },
+      {
+        "fdcId": "172473",
+        "name": "Soy sauce made from soy and wheat (shoyu), low sodium",
+        "amount": "2 tbsp (28.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172473/nutrients"
+      },
+      {
+        "fdcId": "169640",
+        "name": "Honey",
+        "amount": "2 tsp (14 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169640/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "2 cloves (6 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "169231",
+        "name": "Ginger root, raw",
+        "amount": "1 tsp (2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169231/nutrients"
+      },
+      {
+        "fdcId": "170379",
+        "name": "Broccoli, raw",
+        "amount": "2 cups (182 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170379/nutrients"
+      },
+      {
+        "fdcId": "168878",
+        "name": "Rice, white, long-grain, regular, enriched, cooked",
+        "amount": "1 cup (158 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168878/nutrients"
+      },
+      {
+        "fdcId": "172336",
+        "name": "Oil, canola",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172336/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "TmQgx-BCskE",
+    "title": "Ginger Soy Chicken and Broccoli Rice Bowl (40g Protein)",
+    "url": "https://www.youtube.com/watch?v=TmQgx-BCskE",
+    "uploadDate": "2026-12-20",
+    "duration": "PT55S",
+    "type": "short",
+    "description": "Chicken thighs glazed with soy, honey, garlic, and ginger, served over rice with skillet-steamed broccoli."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/ginger-soy-chicken-broccoli-rice-bowl.jpg",
+  "imageAlt": "YouTube thumbnail for Ginger Soy Chicken and Broccoli Rice Bowl.",
+  "photoCredit": null
+}

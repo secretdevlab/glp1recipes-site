@@ -1,0 +1,155 @@
+{
+  "slug": "seared-salmon-salad",
+  "title": "Seared Salmon Salad with Lemon-Dill Yogurt Dressing",
+  "description": "Seared salmon over romaine, cherry tomatoes, and cucumber, with a lemon-dill Greek yogurt dressing.",
+  "datePublished": "2026-12-20",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Sear the salmon about 4 minutes, then 3 to 4 minutes more.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Lunch",
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Salad",
+  "keywords": [
+    "high-protein",
+    "salmon",
+    "romaine",
+    "lemon"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "skinless salmon fillets (2 fillets, about 6 oz each)"
+    },
+    {
+      "amount": "4 cups",
+      "item": "romaine lettuce, chopped"
+    },
+    {
+      "amount": "1 cup",
+      "item": "cherry tomatoes, halved"
+    },
+    {
+      "amount": "1 cup",
+      "item": "cucumber, sliced"
+    },
+    {
+      "amount": "6 oz (one 6-oz container, about 3/4 cup)",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "lemon juice"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "dried dill"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "",
+      "item": "Salt and black pepper, to taste"
+    }
+  ],
+  "steps": [
+    "Pat the salmon dry and season both sides with salt and pepper.",
+    "Heat the oil in a large skillet over medium-high heat. Sear the salmon about 4 minutes, flip, and cook 3 to 4 minutes more, until it reaches 145°F (63°C) in the center and flakes easily with a fork.",
+    "In a small bowl, stir the Greek yogurt, lemon juice, dill, and a pinch of salt into a dressing.",
+    "In a large bowl, toss the romaine, tomatoes, and cucumber, then divide between 2 plates or bowls.",
+    "Top each salad with a salmon fillet (whole or flaked) and spoon on the dressing."
+  ],
+  "notes": [
+    "Cook fish like salmon to 145°F (63°C), or until the flesh is no longer translucent and separates easily with a fork.",
+    "No romaine? Baby spinach works too (not included in the nutrition numbers)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 46 g protein",
+    "proteinContent": "46 g",
+    "caloriesLabel": "about 470 calories",
+    "calorieContent": "470 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. Values are for these amounts, rounded for the public figures below. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "175167",
+        "name": "Fish, salmon, Atlantic, farmed, raw",
+        "amount": "12 oz (340 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175167/nutrients"
+      },
+      {
+        "fdcId": "169247",
+        "name": "Lettuce, cos or romaine, raw",
+        "amount": "4 cups chopped (188 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169247/nutrients"
+      },
+      {
+        "fdcId": "170457",
+        "name": "Tomatoes, red, ripe, raw, year round average",
+        "amount": "1 cup (149 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170457/nutrients"
+      },
+      {
+        "fdcId": "168409",
+        "name": "Cucumber, with peel, raw",
+        "amount": "1 cup sliced (104 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168409/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "6 oz (170 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "Lemon juice, raw",
+        "amount": "2 tbsp (30.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "171322",
+        "name": "Spices, dill weed, dried",
+        "amount": "1 tsp (1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171322/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp (4.5 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "8usKW0dXyrE",
+    "title": "46g Protein Seared Salmon Salad with Lemon-Dill Yogurt Dressing",
+    "url": "https://www.youtube.com/watch?v=8usKW0dXyrE",
+    "uploadDate": "2026-12-20",
+    "duration": "PT1M",
+    "type": "short",
+    "description": "Seared salmon over romaine, cherry tomatoes, and cucumber, with a lemon-dill Greek yogurt dressing."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/seared-salmon-salad.jpg",
+  "imageAlt": "YouTube thumbnail for Seared Salmon Salad with Lemon-Dill Yogurt Dressing.",
+  "photoCredit": null
+}

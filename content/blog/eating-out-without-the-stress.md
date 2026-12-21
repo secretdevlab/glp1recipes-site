@@ -13,8 +13,8 @@ hero: "/images/turkey-burger-lettuce-wraps.jpg"
 heroAlt: "YouTube thumbnail for Turkey Burger Lettuce Wraps."
 heroCredit: "Photo: Horizon Content, https://www.pexels.com/photo/close-up-shot-of-delicious-food-3826022/"
 youtube:
-  - "ns0Qvg286eQ"
-  - "Ux7MyH9RbFs"
+  - "s7W-mvzLLpI"
+  - "AYeXe8GyH_c"
   - "Nbew-1xG0y4"
 recipes:
   - "turkey-burger-lettuce-wraps"

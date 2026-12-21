@@ -15,7 +15,7 @@ heroCredit: "Photos: Giovanna Kamimura, https://www.pexels.com/photo/delicious-g
 youtube:
   - "vfqOO5mTQGM"
   - "Nbew-1xG0y4"
-  - "ns0Qvg286eQ"
+  - "s7W-mvzLLpI"
 recipes:
   - "paprika-garlic-chicken"
   - "pan-seared-salmon"
@@ -53,7 +53,7 @@ The recipes below are already portioned. Slice chicken. Flake salmon. Wrap turke
 
 [Turkey burger lettuce wraps](/recipes/turkey-burger-lettuce-wraps/) are about 22 g protein and about 190 calories per wrap. The recipe makes 4 wraps in about 20 minutes. Turkey burgers should reach 165°F (74°C). Lettuce instead of a large bun keeps the meal easy to hold. Tomato slices are in the recipe. Stop at one wrap if that is enough.
 
-[Honey garlic chicken skewers](/recipes/honey-garlic-chicken-skewers/) are about 26 g protein and about 170 calories per serving, about 35 minutes including a 15-minute marinade. The yield is 4 servings. There is not a YouTube id for this one yet, so use the written steps. Chicken still needs to reach 165°F (74°C). The honey-garlic flavor is familiar, and the sticks make the portion visible.
+[Honey garlic chicken skewers](/recipes/honey-garlic-chicken-skewers/) are about 26 g protein and about 170 calories per serving, about 35 minutes including a 15-minute marinade. The yield is 4 servings. Watch the video, then use the written steps. Chicken still needs to reach 165°F (74°C). The honey-garlic flavor is familiar, and the sticks make the portion visible.
 
 ## A calm way to cook them
 
