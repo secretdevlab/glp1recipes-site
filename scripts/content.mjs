@@ -170,10 +170,18 @@ export function sitePath(site, path) {
 export function siteLogo(site) {
   return {
     "@type": "ImageObject",
-    url: `${site.url}/images/logo.jpg`,
-    width: 512,
-    height: 512,
+    url: `${site.url}/images/channel-avatar.png`,
+    width: 1254,
+    height: 1254,
   };
+}
+
+export function loadPublicVideos(root) {
+  const data = JSON.parse(readFileSync(join(root, "public-videos.json"), "utf8"));
+  if (!Array.isArray(data.publicLongs) || !Array.isArray(data.publicShorts)) {
+    fail("public-videos.json needs publicLongs and publicShorts");
+  }
+  return data;
 }
 
 export function ingredientLine(ingredient) {

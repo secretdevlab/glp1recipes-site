@@ -16,7 +16,6 @@ youtube:
   - "vfqOO5mTQGM"
   - "s7W-mvzLLpI"
   - "sNlg0ct3jtM"
-  - "kDO5_MlUvQ4"
 recipes:
   - "paprika-garlic-chicken"
   - "turkey-burger-lettuce-wraps"

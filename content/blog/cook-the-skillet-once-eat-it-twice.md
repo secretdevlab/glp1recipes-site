@@ -15,7 +15,6 @@ heroCredit: "Photo: Horizon Content, https://www.pexels.com/photo/close-up-shot-
 youtube:
   - "wRpbi-7xGAI"
   - "s7W-mvzLLpI"
-  - "A9B-AUGWAho"
 recipes:
   - "chicken-fajita-skillet"
   - "turkey-burger-lettuce-wraps"

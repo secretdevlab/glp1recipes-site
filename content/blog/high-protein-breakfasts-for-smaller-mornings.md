@@ -13,9 +13,8 @@ hero: "/images/cottage-cheese-scrambled-eggs.jpg"
 heroAlt: "YouTube thumbnail for Green Onion Cottage Cheese Scrambled Eggs."
 heroCredit: "Photos: Anya Dunes, https://www.pexels.com/photo/delicious-breakfast-with-scrambled-eggs-and-toast-35064875/; Annushka Ahuja, https://www.pexels.com/photo/a-person-cooking-scrambled-eggs-8055161/"
 youtube:
-  - "A9B-AUGWAho"
-  - "O3eCqgMBWso"
-  - "zkYUjzjdu8M"
+  - "5HAMNs30zEk"
+  - "QSyCzFjbTV4"
 recipes:
   - "spinach-mushroom-omelet"
   - "cottage-cheese-scrambled-eggs"

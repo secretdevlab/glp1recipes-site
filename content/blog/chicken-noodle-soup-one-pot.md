@@ -9,6 +9,8 @@ tags:
   - "featured"
   - "soup"
   - "dinner"
+hero: "/images/chicken-noodle-soup.jpg"
+heroAlt: "YouTube thumbnail for Chicken Noodle Soup."
 youtube:
   - "voa8IFZvZCE"
   - "wJk9y-rdX2M"

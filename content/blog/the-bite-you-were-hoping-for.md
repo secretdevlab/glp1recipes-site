@@ -14,8 +14,6 @@ heroAlt: "YouTube thumbnail for Pan-Seared Salmon with Lemon."
 heroCredit: "Photos: Giovanna Kamimura, https://www.pexels.com/photo/delicious-grilled-salmon-fillets-on-plate-31043029/; IslandHopper X, https://www.pexels.com/video/cooking-perfectly-seared-salmon-fillets-35759031/"
 youtube:
   - "Nbew-1xG0y4"
-  - "A9B-AUGWAho"
-  - "kDO5_MlUvQ4"
 recipes:
   - "pan-seared-salmon"
   - "peanut-butter-banana-greek-yogurt-bowl"

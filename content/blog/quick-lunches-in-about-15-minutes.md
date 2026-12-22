@@ -15,7 +15,6 @@ heroCredit: "Photos: Tuğba ÖZTÜRK, https://www.pexels.com/photo/bowl-of-salad
 youtube:
   - "AYeXe8GyH_c"
   - "Nbew-1xG0y4"
-  - "A9B-AUGWAho"
 recipes:
   - "greek-yogurt-tuna-salad-bowl"
   - "pan-seared-salmon"

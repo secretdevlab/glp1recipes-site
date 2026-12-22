@@ -14,7 +14,7 @@ heroAlt: "YouTube thumbnail for Chicken Fajita Skillet."
 heroCredit: "Photo: César O'neill, https://www.pexels.com/photo/delicious-chicken-fajitas-on-sizzling-skillet-38366547/"
 youtube:
   - "AYeXe8GyH_c"
-  - "O3eCqgMBWso"
+  - "5HAMNs30zEk"
 recipes:
   - "greek-yogurt-berry-bowl"
   - "greek-yogurt-tuna-salad-bowl"

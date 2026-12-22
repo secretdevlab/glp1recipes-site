@@ -14,8 +14,6 @@ heroAlt: "YouTube thumbnail for Honey Garlic Chicken Skewers."
 heroCredit: "Photos: Marvin Sacdalan, https://www.pexels.com/photo/cooked-meat-on-white-ceramic-plate-13065186/; Tiya Nh, https://www.pexels.com/photo/delicious-grilled-teriyaki-chicken-skewers-37073896/"
 youtube:
   - "hrkw0XNQOoY"
-  - "kDO5_MlUvQ4"
-  - "47ngLnAwOxI"
 recipes:
   - "honey-garlic-chicken-skewers"
   - "classic-shrimp-cocktail"

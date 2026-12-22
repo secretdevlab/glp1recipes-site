@@ -13,8 +13,7 @@ hero: "/images/easy-high-protein-meal-prep-week.jpg"
 heroAlt: "YouTube thumbnail for Easy High-Protein Meal Prep for the Week."
 heroCredit: "Photos: Ana Palade, https://www.pexels.com/photo/food-in-a-pan-15735597/; Eddie O., https://www.pexels.com/photo/delicious-frittata-with-arugula-and-cheese-topping-38544360/"
 youtube:
-  - "47ngLnAwOxI"
-  - "zkYUjzjdu8M"
+  - "QSyCzFjbTV4"
 recipes:
   - "berry-overnight-oats"
   - "greek-yogurt-berry-bowl"

@@ -13,9 +13,7 @@ hero: "/images/7-high-protein-snacks-under-300-calories.jpg"
 heroAlt: "YouTube thumbnail for 7 High-Protein Snacks Under 300 Calories."
 heroCredit: "Photos: Matthew Osier, https://www.pexels.com/photo/9524171/; Helen Brudna, https://www.pexels.com/photo/32065590/"
 youtube:
-  - "kDO5_MlUvQ4"
   - "AYeXe8GyH_c"
-  - "A9B-AUGWAho"
 recipes:
   - "smoked-salmon-cottage-cheese-toasts"
   - "greek-yogurt-tuna-salad-bowl"

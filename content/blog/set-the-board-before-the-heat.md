@@ -14,8 +14,6 @@ heroAlt: "YouTube thumbnail for Paprika Garlic Chicken Breast (skillet)."
 heroCredit: "Photos: IslandHopper X, https://www.pexels.com/video/a-pan-with-chicken-and-spinach-on-it-27612135/; alleksana, https://www.pexels.com/photo/brown-meat-on-black-round-frying-pan-6107764/"
 youtube:
   - "vfqOO5mTQGM"
-  - "47ngLnAwOxI"
-  - "A9B-AUGWAho"
 recipes:
   - "paprika-garlic-chicken"
   - "spinach-and-red-pepper-frittata"

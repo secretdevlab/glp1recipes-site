@@ -13,9 +13,8 @@ hero: "/images/garlic-thyme-sirloin-steak.jpg"
 heroAlt: "YouTube thumbnail for Garlic Thyme Sirloin Steak."
 heroCredit: "Photos: Emre Vonal, https://www.pexels.com/photo/sliced-steak-on-a-wooden-chopping-board-7712535/; Deane Bayas, https://www.pexels.com/photo/steak-on-a-pan-13854062/"
 youtube:
-  - "ozfAQ5JTt98"
+  - "RUH3ymDZXBQ"
   - "s7W-mvzLLpI"
-  - "kDO5_MlUvQ4"
 recipes:
   - "garlic-thyme-sirloin-steak"
   - "turkey-burger-lettuce-wraps"

@@ -113,12 +113,13 @@
     ]
   },
   "video": {
-    "id": "O3eCqgMBWso",
-    "title": "27g Protein Cottage Cheese Scrambled Eggs",
-    "url": "https://www.youtube.com/watch?v=O3eCqgMBWso",
-    "uploadDate": "2026-12-02",
+    "id": "5HAMNs30zEk",
+    "title": "Cottage Cheese Scrambled Eggs (27g Protein, 8 Minutes)",
+    "url": "https://www.youtube.com/watch?v=5HAMNs30zEk",
+    "uploadDate": "2026-12-22",
     "type": "short",
-    "description": "Soft scrambled eggs whisked with low-fat cottage cheese and green onions, cooked in a little butter."
+    "description": "Soft scrambled eggs whisked with low-fat cottage cheese and green onions, cooked in a little butter.",
+    "duration": "PT52S"
   },
   "collection": null,
   "seriesOrder": null,

@@ -173,16 +173,16 @@ if (!css.includes("@media print") || !css.includes(".video-block") || !css.inclu
   fail("stylesheet is missing print or reduced-motion rules");
 }
 if (!existsSync(join(out, "js/home.js"))) fail("home script was not copied");
-for (const file of ["favicon.ico", "favicon-16x16.png", "favicon-32x32.png", "apple-touch-icon.png", "images/logo.jpg"]) {
+for (const file of ["favicon.ico", "favicon-16x16.png", "favicon-32x32.png", "apple-touch-icon.png", "images/logo.png", "images/channel-avatar.png"]) {
   if (!existsSync(join(out, file))) fail(`missing ${file}`);
 }
-if (!home.includes('src="/images/logo.jpg"') || !about.includes('src="/images/logo.jpg"')) {
+if (!home.includes('src="/images/logo.png"') || !about.includes('src="/images/logo.png"')) {
   fail("header, footer, or about is missing the channel logo");
 }
 if (!home.includes('href="/favicon.ico"') || !home.includes("apple-touch-icon") || !home.includes("favicon-32x32.png")) {
   fail("homepage is missing the favicon links");
 }
-if (!home.includes(`${site.url}/images/logo.jpg`)) fail("homepage JSON-LD is missing the channel logo");
+if (!home.includes(`${site.url}/images/channel-avatar.png`)) fail("homepage JSON-LD is missing the channel logo");
 for (const font of ["newsreader-600.woff2", "newsreader-700.woff2", "nunito-sans-400.woff2", "nunito-sans-600.woff2", "nunito-sans-700.woff2"]) {
   if (!existsSync(join(out, "fonts", font))) fail(`missing font ${font}`);
 }
@@ -520,7 +520,7 @@ const fixtureHtml = renderPost(site, {
     ingredients: template.data.recipe.ingredients,
     steps: template.data.recipe.steps,
   },
-  youtube: posts.find((post) => post.youtube.length)?.youtube.slice(0, 1) || ["zkYUjzjdu8M"],
+  youtube: posts.find((post) => post.youtube.length)?.youtube.slice(0, 1) || ["QSyCzFjbTV4"],
   healthSources: posts[0].healthSources,
 }, recipes, []);
 if (!fixtureHtml.includes('rel="sponsored nofollow noopener"')) fail("affiliate links are missing sponsored rel");
