@@ -1,0 +1,94 @@
+{
+  "slug": "spinach-feta-turkey-sausage-egg-muffins",
+  "title": "Spinach, Feta and Turkey Sausage Egg Muffins",
+  "description": "Spinach, feta, and turkey sausage egg muffins with about 30 g protein and about 296 calories per serving, ready in about 30 minutes.",
+  "datePublished": "2026-12-25",
+  "yield": "4 servings (8 egg muffins)",
+  "yieldLabel": "4 servings (8 egg muffins)",
+  "yieldCount": 4,
+  "serving": "2 egg muffins",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT30M",
+  "totalLabel": "about 30 minutes",
+  "timeSummary": "About 30 minutes, including 18 to 20 minutes of baking.",
+  "temperatures": [
+    "350°F (175°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "egg muffins",
+    "turkey sausage",
+    "spinach",
+    "feta"
+  ],
+  "ingredients": [
+    {
+      "amount": "8 oz",
+      "item": "lean turkey breakfast sausage"
+    },
+    {
+      "amount": "6",
+      "item": "large eggs"
+    },
+    {
+      "amount": "1 cup",
+      "item": "liquid egg whites"
+    },
+    {
+      "amount": "2 cups",
+      "item": "baby spinach, chopped"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "crumbled feta cheese"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "red bell pepper, diced"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "kosher salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (175°C) and lightly brush 8 muffin cups with olive oil.",
+    "Brown the turkey sausage in a skillet for 5 minutes, then wilt in the spinach and red bell pepper for 1 minute.",
+    "Whisk the eggs, liquid egg whites, garlic powder, kosher salt, and black pepper until smooth.",
+    "Divide the sausage and vegetables into 8 muffin cups, pour in the egg mixture, and top with crumbled feta.",
+    "Bake at 350°F (175°C) for 18 to 20 minutes until set, cool 2 minutes, and serve warm."
+  ],
+  "notes": [],
+  "nutrition": null,
+  "video": {
+    "id": "-SJnxI7MvEo",
+    "title": "Spinach, Feta & Turkey Sausage Egg Muffins | 30g Protein GLP-1 Breakfast",
+    "url": "https://www.youtube.com/watch?v=-SJnxI7MvEo",
+    "uploadDate": "2026-12-25",
+    "type": "short",
+    "description": "Spinach, feta, and turkey sausage egg muffins with about 30 g protein and about 296 calories per serving, ready in about 30 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/spinach-feta-turkey-sausage-egg-muffins.jpg",
+  "imageAlt": "YouTube thumbnail for Spinach, Feta and Turkey Sausage Egg Muffins.",
+  "photoCredit": null
+}

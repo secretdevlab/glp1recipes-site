@@ -1,0 +1,84 @@
+{
+  "slug": "cranberry-turkey-brie-wrap",
+  "title": "Cranberry Turkey and Brie Wrap",
+  "description": "A cranberry turkey and Brie wrap with about 37 g protein, about 380 calories, and about 5 g fiber, ready in about 10 minutes.",
+  "datePublished": "2026-12-24",
+  "yield": "1 wrap",
+  "yieldLabel": "1 wrap",
+  "yieldCount": 1,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "About 10 minutes, including 2 to 3 minutes of toasting per side.",
+  "temperatures": [],
+  "tags": [
+    "Lunch",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "turkey wrap",
+    "brie",
+    "cranberry",
+    "high-protein"
+  ],
+  "ingredients": [
+    {
+      "amount": "1",
+      "item": "high-protein tortilla"
+    },
+    {
+      "amount": "3 oz",
+      "item": "roasted turkey breast, sliced"
+    },
+    {
+      "amount": "1 oz",
+      "item": "Brie cheese, sliced"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "reduced-sugar cranberry sauce"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "Dijon mustard"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "baby spinach"
+    },
+    {
+      "amount": "",
+      "item": "cooking spray"
+    }
+  ],
+  "steps": [
+    "Mix the Greek yogurt and Dijon mustard in a small bowl.",
+    "Spread the yogurt mixture and cranberry sauce over the tortilla, then layer with baby spinach, roasted turkey, and sliced Brie.",
+    "Fold in the sides and tightly roll the tortilla into a snug wrap.",
+    "Lightly spray a skillet with cooking spray over medium heat, and toast the wrap 2 to 3 minutes per side until golden and the Brie melts.",
+    "Slice the wrap diagonally in half and serve warm."
+  ],
+  "notes": [],
+  "nutrition": null,
+  "video": {
+    "id": "z0UZxBl_eZQ",
+    "title": "High-Protein Cranberry Turkey & Brie Wrap | GLP-1 Friendly Christmas Recipe",
+    "url": "https://www.youtube.com/watch?v=z0UZxBl_eZQ",
+    "uploadDate": "2026-12-24",
+    "type": "short",
+    "description": "A cranberry turkey and Brie wrap with about 37 g protein, about 380 calories, and about 5 g fiber, ready in about 10 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/cranberry-turkey-brie-wrap.jpg",
+  "imageAlt": "YouTube thumbnail for Cranberry Turkey and Brie Wrap.",
+  "photoCredit": null
+}

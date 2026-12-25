@@ -12,7 +12,7 @@ tags:
 hero: "/images/chicken-noodle-soup.jpg"
 heroAlt: "YouTube thumbnail for Chicken Noodle Soup."
 youtube:
-  - "voa8IFZvZCE"
+  - "FTTy3a8tgq0"
   - "wJk9y-rdX2M"
   - "TmQgx-BCskE"
 recipes:

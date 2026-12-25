@@ -1,11 +1,19 @@
 {
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
-  "channelAvatarUrl": "https://yt3.ggpht.com/Mf7_Hph4k1SySbhykNUX26TH-Mk3qhR-n7n9Cvg0JXjYRv4p0gpPG1-zW6J1jJsbDskW4RJa0Q=s800-c-k-c0x00ffffff-no-rj",
-  "publicLongsCount": 1,
-  "publicShortsCount": 28,
-  "nonPublicCount": 20,
+  "publicLongsCount": 2,
+  "publicShortsCount": 35,
   "publicLongs": [
+    {
+      "id": "pI668jX3Mag",
+      "title": "7 High-Protein New Year Reset Dinners Under 30 Minutes (GLP-1 Friendly)",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "PT9M4S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/pI668jX3Mag/maxresdefault.jpg",
+      "description": "7 high-protein New Year reset dinners ready in 25 min or less, 33 to 44 g protein per serving."
+    },
     {
       "id": "f44CyW8OghA",
       "title": "7 High-Protein Christmas Recipes Without the Heavy Feeling",
@@ -18,6 +26,136 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "-SJnxI7MvEo",
+      "title": "Spinach, Feta & Turkey Sausage Egg Muffins | 30g Protein GLP-1 Breakfast",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/-SJnxI7MvEo/maxresdefault.jpg",
+      "description": "Spinach, Feta & Turkey Sausage Egg Muffins | 30g Protein GLP-1 Breakfast"
+    },
+    {
+      "id": "LiyM5uV3Ulk",
+      "title": "Garlic Herb Roasted Turkey Tenderloin & Brussels Sprouts | High-Protein GLP-1 Holiday Dinner",
+      "publishedAt": "2026-12-25T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/LiyM5uV3Ulk/maxresdefault.jpg",
+      "description": "Garlic Herb Roasted Turkey Tenderloin & Brussels Sprouts | High-Protein GLP-1 Holiday Dinner"
+    },
+    {
+      "id": "z0UZxBl_eZQ",
+      "title": "High-Protein Cranberry Turkey & Brie Wrap | GLP-1 Friendly Christmas Recipe",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/z0UZxBl_eZQ/maxresdefault.jpg",
+      "description": "High-Protein Cranberry Turkey & Brie Wrap | GLP-1 Friendly Christmas Recipe"
+    },
+    {
+      "id": "FaexSZA3_5g",
+      "title": "Garlic Herb Christmas Prime Rib | High-Protein GLP-1 Holiday Dinner",
+      "publishedAt": "2026-12-24T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/FaexSZA3_5g/maxresdefault.jpg",
+      "description": "Garlic Herb Christmas Prime Rib | High-Protein GLP-1 Holiday Dinner"
+    },
+    {
+      "id": "hJta70wBfco",
+      "title": "30g Protein Smoked Salmon & Cottage Cheese Avocado Toast in 10 Minutes",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/hJta70wBfco/maxresdefault.jpg",
+      "description": "30g Protein Smoked Salmon & Cottage Cheese Avocado Toast in 10 Minutes"
+    },
+    {
+      "id": "xzmwBmbfDKY",
+      "title": "29g Protein Pan-Seared Salmon in 15 Minutes",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/xzmwBmbfDKY/maxresdefault.jpg",
+      "description": "29g Protein Pan-Seared Salmon in 15 Minutes"
+    },
+    {
+      "id": "-7tkD7jl3N4",
+      "title": "26g Protein Paprika Garlic Chicken in 25 Minutes",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/-7tkD7jl3N4/maxresdefault.jpg",
+      "description": "26g Protein Paprika Garlic Chicken in 25 Minutes"
+    },
+    {
+      "id": "gAO_Z5PCgHE",
+      "title": "49g Protein Chicken Salad with Creamy Greek Yogurt Dressing",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/gAO_Z5PCgHE/maxresdefault.jpg",
+      "description": "49g Protein Chicken Salad with Creamy Greek Yogurt Dressing"
+    },
+    {
+      "id": "lUzO44Si_ig",
+      "title": "32g Protein Tuscan Garlic Chicken & White Bean Skillet in 25 Minutes",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/lUzO44Si_ig/maxresdefault.jpg",
+      "description": "32g Protein Tuscan Garlic Chicken & White Bean Skillet in 25 Minutes"
+    },
+    {
+      "id": "ikSSb_aQTbM",
+      "title": "27g Protein Beef and Pepper Stir-Fry in 20 Minutes",
+      "publishedAt": "2026-12-23T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/ikSSb_aQTbM/maxresdefault.jpg",
+      "description": "27g Protein Beef and Pepper Stir-Fry in 20 Minutes"
+    },
+    {
+      "id": "FTTy3a8tgq0",
+      "title": "33g Protein Chicken Noodle Soup in 30 Minutes",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/FTTy3a8tgq0/maxresdefault.jpg",
+      "description": "33g Protein Chicken Noodle Soup in 30 Minutes"
+    },
+    {
+      "id": "gsWFlAyCi6s",
+      "title": "33g Protein Cottage Cheese Pancakes in 20 Minutes",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/gsWFlAyCi6s/maxresdefault.jpg",
+      "description": "33g Protein Cottage Cheese Pancakes in 20 Minutes"
+    },
+    {
+      "id": "Q3PEaLKhrWY",
+      "title": "One-Skillet Honey-Mustard Pork & Broccoli (41g Protein, 20 Min)",
+      "publishedAt": "2026-12-22T12:00:00Z",
+      "durationSec": null,
+      "durationIso": "",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/Q3PEaLKhrWY/maxresdefault.jpg",
+      "description": "One-Skillet Honey-Mustard Pork & Broccoli (41g Protein, 20 Min)"
+    },
     {
       "id": "QSyCzFjbTV4",
       "title": "26g Protein Greek Yogurt Berry Bowl in 5 Minutes",
@@ -237,66 +375,6 @@
       "privacyStatus": "public",
       "thumbnail": "https://i.ytimg.com/vi/tglpdXUTh3s/maxresdefault.jpg",
       "description": "Seared chili-lime steak, warm corn tortillas, and a squeeze of lime: these Chili-Lime Steak Tacos pack about 43 g of protein per serving (3 tacos) and come together in about 20 minutes with 7 main ingredients.\nPrintable recipe and more GLP-1 friendly meals: https://glp1recipe.com\n\nINGREDIENTS (2 servings, 6 tacos)\n\u2022 12 oz top sirloin steak, about 1 inch thick\n\u2022 1 tsp chili powder\n\u2022 1 pinch salt\n\u2022 "
-    },
-    {
-      "id": "4H6_HuQfv8k",
-      "title": "49g Protein Chicken Salad with Creamy Greek Yogurt Dressing",
-      "publishedAt": "2026-12-06T23:56:45Z",
-      "durationSec": 56,
-      "durationIso": "PT56S",
-      "privacyStatus": "public",
-      "thumbnail": "https://i.ytimg.com/vi/4H6_HuQfv8k/maxresdefault.jpg",
-      "description": "About 49 grams of protein per serving in a crunchy chicken salad with a creamy Greek yogurt lemon dressing, ready in about 25 minutes. 6 main ingredients, 2 servings.\n\nINGREDIENTS (2 servings)\n\u2022 12 oz (340 g) boneless skinless chicken breast (2 small breasts)\n\u2022 4 cups chopped romaine lettuce\n\u2022 1 cup cherry tomatoes, halved\n\u2022 6 oz (170 g) plain nonfat Greek yogurt (1 container)\n\u2022 1 tbsp lemon juice"
-    },
-    {
-      "id": "lep25c2MEoU",
-      "title": "33g Protein Cottage Cheese Pancakes in 20 Minutes",
-      "publishedAt": "2026-12-06T00:18:22Z",
-      "durationSec": 51,
-      "durationIso": "PT51S",
-      "privacyStatus": "public",
-      "thumbnail": "https://i.ytimg.com/vi/lep25c2MEoU/maxresdefault.jpg",
-      "description": "About 33 grams of protein per serving in fluffy cottage cheese pancakes topped with Greek yogurt and blueberries, ready in about 20 minutes. 7 main ingredients, 2 servings (3 pancakes each).\n\nINGREDIENTS (2 servings, about 6 pancakes)\n\u2022 1 cup (226 g) low-fat (1%) cottage cheese\n\u2022 2 large eggs\n\u2022 1/2 cup whole-wheat flour\n\u2022 1 tsp baking powder\n\u2022 1 tsp canola oil\n\u2022 1 container (6 oz, 170 g) plain non"
-    },
-    {
-      "id": "YEdbikV9mRA",
-      "title": "27g Protein Beef and Pepper Stir-Fry in 20 Minutes",
-      "publishedAt": "2026-12-06T00:18:20Z",
-      "durationSec": 58,
-      "durationIso": "PT58S",
-      "privacyStatus": "public",
-      "thumbnail": "https://i.ytimg.com/vi/YEdbikV9mRA/maxresdefault.jpg",
-      "description": "About 27 grams of protein per serving in a sizzling beef and pepper stir-fry, ready in about 20 minutes. Thin strips of lean top sirloin, red bell peppers, and onion in a quick soy-ginger-garlic sauce. 7 main ingredients, one skillet, 4 servings.\n\nINGREDIENTS (4 servings, about 1 cup each)\n\u2022 1 lb (454 g) top sirloin steak, thinly sliced\n\u2022 2 medium red bell peppers, sliced\n\u2022 1 medium onion, sliced\n"
-    },
-    {
-      "id": "voa8IFZvZCE",
-      "title": "33g Protein Chicken Noodle Soup in 30 Minutes",
-      "publishedAt": "2026-12-04T05:21:00Z",
-      "durationSec": 58,
-      "durationIso": "PT58S",
-      "privacyStatus": "public",
-      "thumbnail": "https://i.ytimg.com/vi/voa8IFZvZCE/maxresdefault.jpg",
-      "description": "About 33 grams of protein per serving in a one-pot chicken noodle soup, ready in about 30 minutes. 8 main ingredients, 4 servings.\n\nINGREDIENTS (4 servings)\n\u2022 1 lb (454 g) boneless skinless chicken breast, cut into 3 or 4 pieces\n\u2022 6 cups low-sodium chicken broth\n\u2022 2 oz (57 g) dry egg noodles (about 1 1/2 cups)\n\u2022 2 medium carrots, sliced\n\u2022 2 celery ribs, sliced\n\u2022 1 small onion, diced\n\u2022 2 garlic clo"
-    },
-    {
-      "id": "vfqOO5mTQGM",
-      "title": "26g Protein Paprika Garlic Chicken in 25 Minutes",
-      "publishedAt": "2026-12-03T02:28:11Z",
-      "durationSec": 59,
-      "durationIso": "PT59S",
-      "privacyStatus": "public",
-      "thumbnail": "https://i.ytimg.com/vi/vfqOO5mTQGM/maxresdefault.jpg",
-      "description": "About 26 grams of protein per serving, and this paprika garlic chicken takes about 25 minutes. One skillet, 6 main ingredients, 4 servings.\n\nINGREDIENTS (4 servings)\n\u2022 1 lb (454 g) boneless skinless chicken breast\n\u2022 1 tbsp olive oil\n\u2022 1 tsp paprika\n\u2022 1/2 tsp garlic powder\n\u2022 4 garlic cloves, smashed\n\u2022 4 sprigs fresh thyme\n\u2022 1/2 tsp salt\n\u2022 1/4 tsp black pepper\n\nSTEPS\n1. Pat the chicken dry and rub i"
-    },
-    {
-      "id": "Nbew-1xG0y4",
-      "title": "29g Protein Pan-Seared Salmon in 15 Minutes",
-      "publishedAt": "2026-12-03T00:35:47Z",
-      "durationSec": 57,
-      "durationIso": "PT57S",
-      "privacyStatus": "public",
-      "thumbnail": "https://i.ytimg.com/vi/Nbew-1xG0y4/maxresdefault.jpg",
-      "description": "About 29 grams of protein in one salmon fillet, and dinner is ready in about 15 minutes. One pan, 5 main ingredients, 4 fillets.\n\nINGREDIENTS (4 fillets)\n\u2022 4 salmon fillets, about 5 oz each (1 1/4 lb, 567 g)\n\u2022 2 tsp olive oil\n\u2022 1 tsp paprika\n\u2022 1 tsp garlic powder\n\u2022 1/2 tsp salt\n\u2022 1/4 tsp black pepper\n\u2022 1 lemon, cut into wedges\n\nSTEPS\n1. Pat the salmon dry and season it with the paprika, garlic pow"
     }
   ]
 }

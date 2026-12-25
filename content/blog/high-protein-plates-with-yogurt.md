@@ -11,7 +11,7 @@ tags:
   - "dinner"
 youtube:
   - "8usKW0dXyrE"
-  - "4H6_HuQfv8k"
+  - "gAO_Z5PCgHE"
   - "s2aD3sFejK8"
 recipes:
   - "seared-salmon-salad"

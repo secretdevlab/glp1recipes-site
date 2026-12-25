@@ -1,0 +1,91 @@
+{
+  "slug": "honey-mustard-pork-broccoli",
+  "title": "Honey-Mustard Pork and Broccoli",
+  "description": "One-skillet honey-mustard pork and broccoli with about 41 g protein, about 320 calories, and about 4 g fiber per serving, ready in about 20 minutes.",
+  "datePublished": "2026-12-22",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes in one skillet, including a 3-minute rest.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "pork tenderloin",
+    "broccoli",
+    "honey mustard",
+    "skillet"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "lean pork tenderloin, trimmed and sliced into 1/2-inch medallions"
+    },
+    {
+      "amount": "8 oz",
+      "item": "fresh broccoli florets"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "Dijon mustard"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "honey"
+    },
+    {
+      "amount": "3 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1/3 cup",
+      "item": "low-sodium chicken broth"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "kosher salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Whisk the Dijon mustard, honey, garlic, and broth.",
+    "Season the pork with salt and pepper, sear in olive oil 2 to 3 minutes per side until golden and 145°F (63°C), then rest 3 minutes.",
+    "Steam the broccoli with a splash of water, covered, for 4 minutes until crisp-tender.",
+    "Return the pork and juices, pour in the honey-mustard sauce, and simmer 2 minutes until glossy."
+  ],
+  "notes": [
+    "Cook pork to 145°F (63°C) and rest (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "Q3PEaLKhrWY",
+    "title": "One-Skillet Honey-Mustard Pork & Broccoli (41g Protein, 20 Min)",
+    "url": "https://www.youtube.com/watch?v=Q3PEaLKhrWY",
+    "uploadDate": "2026-12-22",
+    "type": "short",
+    "description": "One-skillet honey-mustard pork and broccoli with about 41 g protein, about 320 calories, and about 4 g fiber per serving, ready in about 20 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/honey-mustard-pork-broccoli.jpg",
+  "imageAlt": "YouTube thumbnail for Honey-Mustard Pork and Broccoli.",
+  "photoCredit": null
+}

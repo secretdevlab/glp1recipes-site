@@ -11,8 +11,8 @@ tags:
   - "smoothie"
 youtube:
   - "BZSonn0jDSk"
-  - "v-71YB9Fp6k"
-  - "vgimfWeCtzM"
+  - "d_Aq4ISuiMA"
+  - "Q9jGBKuW9f0"
 recipes:
   - "strawberry-banana-smoothie"
   - "raspberry-greek-yogurt-cups"

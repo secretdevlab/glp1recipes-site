@@ -438,8 +438,20 @@ function card(site, recipe) {
 }
 
 const SHORT_IMAGE_FALLBACK = {
-  Gf1Q2FDtj8s: { image: "/images/sheet-pan-parmesan-crusted-tilapia.jpg", imageAlt: "YouTube thumbnail for Sheet-Pan Parmesan Crusted Tilapia and Asparagus." },
   "iztB4-hZWBo": { image: "/images/crispy-buffalo-chicken-lettuce-wraps.jpg", imageAlt: "YouTube thumbnail for Crispy Buffalo Chicken Lettuce Wraps." },
+};
+
+const LONG_SHOWCASE = {
+  pI668jX3Mag: {
+    image: "/images/7-high-protein-new-year-reset-dinners.jpg",
+    summary: "Seven high-protein reset dinners, each ready in 25 minutes or less, with 33 to 44 g protein per serving.",
+    recipes: "7",
+  },
+  f44CyW8OghA: {
+    image: "/images/7-high-protein-christmas-recipes.jpg",
+    summary: "Classic holiday flavors with lighter ingredients, simple grocery staples, and satisfying portions.",
+    recipes: "7",
+  },
 };
 
 function shortCard(site, video, recipe) {
@@ -497,28 +509,33 @@ export function renderHome(site, recipes, collections, latestHtml = "", videos =
     ],
   };
   const eyebrow = site.domain || site.handle;
-  const featured = videos.publicLongs[0] || null;
   const recipeByVideo = new Map(recipes.filter((recipe) => recipe.video?.id).map((recipe) => [recipe.video.id, recipe]));
-  const featuredHtml = featured
+  const featuredHtml = videos.publicLongs.length
     ? `<section class="featured-video" aria-labelledby="featured-video-heading">
-        ${sectionHead("Full-length video", `Featured <span>video</span>`)}
-        <article class="feature feature-solo">
-          <a class="feature-media" href="${escapeHtml(featured.url || `https://www.youtube.com/watch?v=${featured.id}`)}" target="_blank" rel="noopener noreferrer">
-            <img src="${sitePath(site, "/images/7-high-protein-christmas-recipes.jpg")}" width="1280" height="720" alt="${escapeHtml(`YouTube thumbnail for ${featured.title}`)}">
+        ${sectionHead("Full-length videos", `Featured <span>videos</span>`)}
+        ${videos.publicLongs.map((featured, index) => {
+          const showcase = LONG_SHOWCASE[featured.id] || {};
+          const image = showcase.image || "/images/channel-avatar.png";
+          const headingId = index === 0 ? ` id="featured-video-heading"` : "";
+          const watch = featured.url || `https://www.youtube.com/watch?v=${featured.id}`;
+          return `<article class="feature feature-solo">
+          <a class="feature-media" href="${escapeHtml(watch)}" target="_blank" rel="noopener noreferrer">
+            <img src="${sitePath(site, image)}" width="1280" height="720" alt="${escapeHtml(`YouTube thumbnail for ${featured.title}`)}">
             <span class="sr-only"> (opens in a new tab)</span>
           </a>
           <div class="feature-body">
             <p class="kicker">Long video · ${escapeHtml(formatDuration(featured.durationIso))} · ${escapeHtml(formatDate(featured.publishedAt.slice(0, 10)))}</p>
-            <h2 id="featured-video-heading">${escapeHtml(featured.title)}</h2>
-            <p>Classic holiday flavors with lighter ingredients, simple grocery staples, and satisfying portions.</p>
+            <h2${headingId}>${escapeHtml(featured.title)}</h2>
+            <p>${escapeHtml(showcase.summary || featured.title)}</p>
             <div class="stat-row" aria-label="Video details">
               <div class="stat-chip"><span class="stat-label">Length</span><span class="stat-value">${escapeHtml(formatDuration(featured.durationIso))}</span></div>
-              <div class="stat-chip"><span class="stat-label">Recipes</span><span class="stat-value">7</span></div>
+              <div class="stat-chip"><span class="stat-label">Recipes</span><span class="stat-value">${escapeHtml(showcase.recipes || "7")}</span></div>
               <div class="stat-chip"><span class="stat-label">Style</span><span class="stat-value">High-protein</span></div>
             </div>
-            <p><a class="text-link" href="${escapeHtml(featured.url || `https://www.youtube.com/watch?v=${featured.id}`)}" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="sr-only"> (opens in a new tab)</span></a></p>
+            <p><a class="text-link" href="${escapeHtml(watch)}" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="sr-only"> (opens in a new tab)</span></a></p>
           </div>
-        </article>
+        </article>`;
+        }).join("")}
       </section>`
     : "";
   const shortsHtml = videos.publicShorts.length

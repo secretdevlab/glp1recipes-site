@@ -1,0 +1,101 @@
+{
+  "slug": "tuscan-garlic-chicken-white-bean-skillet",
+  "title": "Tuscan Garlic Chicken and White Bean Skillet",
+  "description": "Tuscan garlic chicken and white bean skillet with about 32 g protein, about 260 calories, and about 4 g fiber per serving, ready in about 25 minutes.",
+  "datePublished": "2026-12-23",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT25M",
+  "totalLabel": "about 25 minutes",
+  "timeSummary": "About 25 minutes in one skillet.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "tuscan chicken",
+    "white beans",
+    "spinach",
+    "skillet"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 lb",
+      "item": "boneless skinless chicken breast, cut into 1-inch pieces"
+    },
+    {
+      "amount": "1 can (15 oz)",
+      "item": "cannellini beans, drained and rinsed"
+    },
+    {
+      "amount": "1 cup",
+      "item": "low-sodium chicken broth"
+    },
+    {
+      "amount": "1 cup",
+      "item": "cherry tomatoes, halved"
+    },
+    {
+      "amount": "2 cups",
+      "item": "fresh baby spinach"
+    },
+    {
+      "amount": "3",
+      "item": "garlic cloves, minced"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "dried basil"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Season the chicken pieces with dried basil, salt, and black pepper.",
+    "Warm the olive oil over medium-high heat and sear the chicken 5 minutes until lightly browned.",
+    "Lower the heat to medium, then stir in the garlic and cherry tomatoes for 2 minutes.",
+    "Pour in the chicken broth and cannellini beans, and simmer uncovered 6 minutes until the sauce thickens slightly and the chicken reaches 165°F (74°C).",
+    "Stir in the baby spinach for 1 minute until wilted.",
+    "Remove from the heat, stir in the lemon juice, and serve warm."
+  ],
+  "notes": [
+    "Cook chicken to 165°F (74°C) (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "lUzO44Si_ig",
+    "title": "32g Protein Tuscan Garlic Chicken & White Bean Skillet in 25 Minutes",
+    "url": "https://www.youtube.com/watch?v=lUzO44Si_ig",
+    "uploadDate": "2026-12-23",
+    "type": "short",
+    "description": "Tuscan garlic chicken and white bean skillet with about 32 g protein, about 260 calories, and about 4 g fiber per serving, ready in about 25 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/tuscan-garlic-chicken-white-bean-skillet.jpg",
+  "imageAlt": "YouTube thumbnail for Tuscan Garlic Chicken and White Bean Skillet.",
+  "photoCredit": null
+}
