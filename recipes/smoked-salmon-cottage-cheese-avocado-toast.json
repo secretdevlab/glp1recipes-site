@@ -1,0 +1,84 @@
+{
+  "slug": "smoked-salmon-cottage-cheese-avocado-toast",
+  "title": "Smoked Salmon and Cottage Cheese Avocado Toast",
+  "description": "Smoked salmon and cottage cheese avocado toast with about 30 g protein, about 6 g fiber, and about 315 calories per serving, ready in about 10 minutes.",
+  "datePublished": "2026-12-23",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": "1 slice",
+  "prepLabel": "10 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT10M",
+  "totalLabel": "about 10 minutes",
+  "timeSummary": "About 10 minutes, including 2 to 3 minutes of toasting.",
+  "temperatures": [],
+  "tags": [
+    "Breakfast",
+    "Lunch",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "avocado toast",
+    "smoked salmon",
+    "cottage cheese",
+    "high-protein"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 slices",
+      "item": "whole-wheat bread"
+    },
+    {
+      "amount": "1/2",
+      "item": "avocado"
+    },
+    {
+      "amount": "1 cup",
+      "item": "lowfat cottage cheese"
+    },
+    {
+      "amount": "4 oz",
+      "item": "smoked salmon"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "cucumber, thinly sliced"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh dill, chopped"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Toast the 2 slices of whole-wheat bread in a toaster on medium for 2 to 3 minutes, until golden.",
+    "Mash the avocado with lemon juice and black pepper until mostly smooth.",
+    "Spread mashed avocado over the toast, then spoon cottage cheese on top.",
+    "Top with smoked salmon, cucumber slices, and fresh dill. Serve right away."
+  ],
+  "notes": [],
+  "nutrition": null,
+  "video": {
+    "id": "hJta70wBfco",
+    "title": "30g Protein Smoked Salmon & Cottage Cheese Avocado Toast in 10 Minutes",
+    "url": "https://www.youtube.com/watch?v=hJta70wBfco",
+    "uploadDate": "2026-12-23",
+    "type": "short",
+    "description": "Smoked salmon and cottage cheese avocado toast with about 30 g protein, about 6 g fiber, and about 315 calories per serving, ready in about 10 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/smoked-salmon-cottage-cheese-avocado-toast.jpg",
+  "imageAlt": "YouTube thumbnail for Smoked Salmon and Cottage Cheese Avocado Toast.",
+  "photoCredit": null
+}

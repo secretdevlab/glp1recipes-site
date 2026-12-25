@@ -1,0 +1,96 @@
+{
+  "slug": "garlic-herb-christmas-prime-rib",
+  "title": "Garlic Herb Christmas Prime Rib",
+  "description": "Garlic herb prime rib with about 34 g protein and about 290 calories per serving. The roast serves 6.",
+  "datePublished": "2026-12-24",
+  "yield": "6 servings",
+  "yieldLabel": "6 servings",
+  "yieldCount": 6,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT70M",
+  "totalLabel": "about 70 minutes",
+  "timeSummary": "About 65 to 70 minutes: 15 minutes at 450°F (230°C), then 35 to 40 minutes at 325°F (165°C), plus a 15-minute rest.",
+  "temperatures": [
+    "450°F (230°C)",
+    "325°F (165°C)",
+    "130°F (54°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "prime rib",
+    "ribeye",
+    "horseradish",
+    "garlic herb"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 lb",
+      "item": "boneless beef ribeye roast, trimmed"
+    },
+    {
+      "amount": "4 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh rosemary, chopped"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh thyme, chopped"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "prepared horseradish"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "kosher salt"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Rub the trimmed roast with olive oil, minced garlic, rosemary, thyme, salt, and pepper.",
+    "Roast 15 minutes at 450°F (230°C), then lower to 325°F (165°C) for 35 to 40 minutes.",
+    "Check the center with a thermometer and pull at 130°F (54°C) for medium-rare, then rest 15 minutes.",
+    "Whisk the Greek yogurt, prepared horseradish, and fresh lemon juice in a small bowl.",
+    "Slice the prime rib thinly and serve with a spoonful of the creamy horseradish sauce."
+  ],
+  "notes": [],
+  "nutrition": null,
+  "video": {
+    "id": "FaexSZA3_5g",
+    "title": "Garlic Herb Christmas Prime Rib | High-Protein GLP-1 Holiday Dinner",
+    "url": "https://www.youtube.com/watch?v=FaexSZA3_5g",
+    "uploadDate": "2026-12-24",
+    "type": "short",
+    "description": "Garlic herb prime rib with about 34 g protein and about 290 calories per serving. The roast serves 6."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/garlic-herb-christmas-prime-rib.jpg",
+  "imageAlt": "YouTube thumbnail for Garlic Herb Christmas Prime Rib.",
+  "photoCredit": null
+}

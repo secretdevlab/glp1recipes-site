@@ -10,9 +10,28 @@ import {
   tagSlug,
 } from "./content.mjs";
 
-function logoImg(site, size, extraClass = "") {
+function logoImg(site, extraClass = "") {
   const cls = extraClass ? `logo ${extraClass}` : "logo";
-  return `<img class="${cls}" src="${sitePath(site, "/images/logo.jpg")}" width="${size}" height="${size}" alt="">`;
+  return `<img class="${cls}" src="${sitePath(site, "/images/logo.png")}" width="220" height="149" alt="${escapeHtml(site.name)}">`;
+}
+
+function formatDuration(iso) {
+  if (!iso) return "";
+  const match = String(iso).match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
+  if (!match) return "";
+  const hours = Number(match[1] || 0);
+  const minutes = Number(match[2] || 0);
+  const seconds = Number(match[3] || 0);
+  if (hours) return `${hours}:${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+  return `${minutes}:${String(seconds).padStart(2, "0")}`;
+}
+
+function sectionHead(kicker, titleHtml) {
+  return `<div class="section-head">
+      <span class="accent-bar" aria-hidden="true"></span>
+      ${kicker ? `<p class="pill">${escapeHtml(kicker)}</p>` : ""}
+      <h2>${titleHtml}</h2>
+    </div>`;
 }
 
 function externalLink(href, label) {
@@ -72,7 +91,7 @@ export function documentHtml({
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
-  <meta name="theme-color" content="#fbf7f2">
+  <meta name="theme-color" content="#0C0C0C">
   <meta property="og:site_name" content="${escapeHtml(site.name)}">
   <meta property="og:title" content="${escapeHtml(title)}">
   <meta property="og:description" content="${escapeHtml(description)}">
@@ -92,8 +111,8 @@ export function documentHtml({
   <link rel="icon" type="image/png" sizes="32x32" href="${sitePath(site, "/favicon-32x32.png")}">
   <link rel="icon" type="image/png" sizes="16x16" href="${sitePath(site, "/favicon-16x16.png")}">
   <link rel="apple-touch-icon" sizes="180x180" href="${sitePath(site, "/apple-touch-icon.png")}">
-  <link rel="preload" href="${sitePath(site, "/fonts/newsreader-700.woff2")}" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="${sitePath(site, "/fonts/nunito-sans-400.woff2")}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="${sitePath(site, "/fonts/barlow-condensed-900-italic.ttf")}" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="${sitePath(site, "/fonts/inter-400.ttf")}" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="${sitePath(site, "/css/site.css")}">
   ${jsonLdScript(jsonLd)}
 </head>
@@ -101,7 +120,7 @@ export function documentHtml({
   <a class="skip" href="#content">Skip to content</a>
   <header class="site-header no-print">
     <div class="wrap header-inner">
-      <a class="brand" href="${sitePath(site, "/")}">${logoImg(site, 48)}<span>${escapeHtml(site.name)}</span></a>
+      <a class="brand" href="${sitePath(site, "/")}">${logoImg(site)}</a>
       <nav aria-label="Primary">
         <a href="${sitePath(site, "/")}"${recipesCurrent}>Recipes</a>
         <a href="${sitePath(site, "/blog/")}"${blogCurrent}>Blog</a>
@@ -115,7 +134,7 @@ export function documentHtml({
   </main>
   <footer class="site-footer no-print">
     <div class="wrap footer-inner">
-      <p class="footer-brand">${logoImg(site, 40, "logo-sm")}<span><strong>${escapeHtml(site.name)}</strong> · ${escapeHtml(site.handle)}</span></p>
+      <p class="footer-brand">${logoImg(site, "logo-sm")}<span>${escapeHtml(site.handle)}</span></p>
       <p class="disclaimer">${escapeHtml(DISCLAIMER)}</p>
       <p><a href="${sitePath(site, "/disclosure/")}">As an Amazon Associate I earn from qualifying purchases.</a></p>
       <p>${externalLink(site.channelUrl, "YouTube channel")} · <a href="${sitePath(site, "/about/")}">About this site</a> · <a href="${sitePath(site, "/disclosure/")}">Affiliate disclosure</a></p>
@@ -418,7 +437,46 @@ function card(site, recipe) {
   </article>`;
 }
 
-export function renderHome(site, recipes, collections, latestHtml = "") {
+const SHORT_IMAGE_FALLBACK = {
+  "iztB4-hZWBo": { image: "/images/crispy-buffalo-chicken-lettuce-wraps.jpg", imageAlt: "YouTube thumbnail for Crispy Buffalo Chicken Lettuce Wraps." },
+};
+
+const LONG_SHOWCASE = {
+  pI668jX3Mag: {
+    image: "/images/7-high-protein-new-year-reset-dinners.jpg",
+    summary: "Seven high-protein reset dinners, each ready in 25 minutes or less, with 33 to 44 g protein per serving.",
+    recipes: "7",
+  },
+  f44CyW8OghA: {
+    image: "/images/7-high-protein-christmas-recipes.jpg",
+    summary: "Classic holiday flavors with lighter ingredients, simple grocery staples, and satisfying portions.",
+    recipes: "7",
+  },
+};
+
+function shortCard(site, video, recipe) {
+  const fallback = SHORT_IMAGE_FALLBACK[video.id] || {};
+  const image = recipe?.image || fallback.image || "/images/channel-avatar.png";
+  const imageAlt = recipe?.imageAlt || fallback.imageAlt || video.title;
+  const href = recipe ? sitePath(site, `/recipes/${recipe.slug}/`) : video.url || `https://www.youtube.com/watch?v=${video.id}`;
+  const external = recipe ? "" : ` target="_blank" rel="noopener noreferrer"`;
+  const extra = recipe ? "" : `<span class="sr-only"> (opens in a new tab)</span>`;
+  const duration = formatDuration(video.durationIso);
+  return `<article class="card short-card">
+    <a class="card-media" href="${escapeHtml(href)}"${external}>
+      <img src="${sitePath(site, image)}" width="1280" height="720" alt="${escapeHtml(imageAlt)}" loading="lazy">
+      <span class="badge">Short</span>
+      ${duration ? `<span class="duration">${escapeHtml(duration)}</span>` : ""}
+    </a>
+    <div class="card-body">
+      <p class="kicker">Short · ${escapeHtml(formatDate(video.publishedAt.slice(0, 10)))}</p>
+      <h3><a href="${escapeHtml(href)}"${external}>${escapeHtml(video.title)}${extra}</a></h3>
+      ${recipe ? `<p class="card-meta"><a href="${sitePath(site, `/recipes/${recipe.slug}/`)}">Open the recipe</a></p>` : `<p class="card-meta">Watch on YouTube</p>`}
+    </div>
+  </article>`;
+}
+
+export function renderHome(site, recipes, collections, latestHtml = "", videos = { publicLongs: [], publicShorts: [] }) {
   const lede = "High-protein recipes in smaller portions, with the ingredients, amounts, steps, and times from each video.";
   const jsonLd = {
     "@context": "https://schema.org",
@@ -451,26 +509,53 @@ export function renderHome(site, recipes, collections, latestHtml = "") {
     ],
   };
   const eyebrow = site.domain || site.handle;
+  const recipeByVideo = new Map(recipes.filter((recipe) => recipe.video?.id).map((recipe) => [recipe.video.id, recipe]));
+  const featuredHtml = videos.publicLongs.length
+    ? `<section class="featured-video" aria-labelledby="featured-video-heading">
+        ${sectionHead("Full-length videos", `Featured <span>videos</span>`)}
+        ${videos.publicLongs.map((featured, index) => {
+          const showcase = LONG_SHOWCASE[featured.id] || {};
+          const image = showcase.image || "/images/channel-avatar.png";
+          const headingId = index === 0 ? ` id="featured-video-heading"` : "";
+          const watch = featured.url || `https://www.youtube.com/watch?v=${featured.id}`;
+          return `<article class="feature feature-solo">
+          <a class="feature-media" href="${escapeHtml(watch)}" target="_blank" rel="noopener noreferrer">
+            <img src="${sitePath(site, image)}" width="1280" height="720" alt="${escapeHtml(`YouTube thumbnail for ${featured.title}`)}">
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+          <div class="feature-body">
+            <p class="kicker">Long video · ${escapeHtml(formatDuration(featured.durationIso))} · ${escapeHtml(formatDate(featured.publishedAt.slice(0, 10)))}</p>
+            <h2${headingId}>${escapeHtml(featured.title)}</h2>
+            <p>${escapeHtml(showcase.summary || featured.title)}</p>
+            <div class="stat-row" aria-label="Video details">
+              <div class="stat-chip"><span class="stat-label">Length</span><span class="stat-value">${escapeHtml(formatDuration(featured.durationIso))}</span></div>
+              <div class="stat-chip"><span class="stat-label">Recipes</span><span class="stat-value">${escapeHtml(showcase.recipes || "7")}</span></div>
+              <div class="stat-chip"><span class="stat-label">Style</span><span class="stat-value">High-protein</span></div>
+            </div>
+            <p><a class="text-link" href="${escapeHtml(watch)}" target="_blank" rel="noopener noreferrer">Watch on YouTube<span class="sr-only"> (opens in a new tab)</span></a></p>
+          </div>
+        </article>`;
+        }).join("")}
+      </section>`
+    : "";
+  const shortsHtml = videos.publicShorts.length
+    ? `<section class="shorts-section" aria-labelledby="shorts-heading">
+        ${sectionHead("Newest first", `Recipe <span>shorts</span>`)}
+        <p class="section-lede" id="shorts-heading">${videos.publicShorts.length} public Shorts from the channel.</p>
+        <div class="grid shorts-grid">
+          ${videos.publicShorts.map((video) => shortCard(site, video, recipeByVideo.get(video.id))).join("")}
+        </div>
+      </section>`
+    : "";
   const main = `<div class="wrap">
-    <header class="page-head">
-      ${logoImg(site, 56, "logo-lg")}
+    <header class="page-head hero">
+      <span class="accent-bar" aria-hidden="true"></span>
       <p class="eyebrow">${escapeHtml(eyebrow)}</p>
-      <h1>${escapeHtml(site.name)}</h1>
+      <h1>High-protein <span>recipes</span></h1>
       <p class="lede">${escapeHtml(lede)}</p>
     </header>
-    ${collections
-      .map((collection) => `<article class="feature">
-        <a class="feature-media" href="${sitePath(site, `/collections/${collection.slug}/`)}">
-          <img src="${sitePath(site, collection.image)}" width="${site.imageWidth}" height="${site.imageHeight}" alt="${escapeHtml(collection.imageAlt)}">
-        </a>
-        <div class="feature-body">
-          <p class="kicker">Long video · ${collection.recipes.length} recipes</p>
-          <h2><a href="${sitePath(site, `/collections/${collection.slug}/`)}">${escapeHtml(collection.title)}</a></h2>
-          <p>${escapeHtml(collection.description)}</p>
-          <p><a class="text-link" href="${sitePath(site, `/collections/${collection.slug}/`)}">Open the collection</a></p>
-        </div>
-      </article>`)
-      .join("")}
+    ${featuredHtml}
+    ${shortsHtml}
     ${latestHtml}
     <form class="search no-print" role="search" action="${sitePath(site, "/")}" method="get">
       <label for="q">Search recipes</label>
@@ -795,7 +880,7 @@ export function renderAbout(site) {
   const main = `<div class="wrap"><article class="prose">
     ${breadcrumbs(site, crumbItems)}
     <header class="page-head">
-      ${logoImg(site, 56, "logo-lg")}
+      <span class="accent-bar" aria-hidden="true"></span>
       <p class="eyebrow">${escapeHtml(eyebrow)}</p>
       <h1>About</h1>
     </header>

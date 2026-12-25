@@ -12,9 +12,6 @@ tags:
 hero: "/images/easy-high-protein-meal-prep-week.jpg"
 heroAlt: "YouTube thumbnail for Easy High-Protein Meal Prep for the Week."
 heroCredit: "Photos: Ana Palade, https://www.pexels.com/photo/food-in-a-pan-15735597/; Eddie O., https://www.pexels.com/photo/delicious-frittata-with-arugula-and-cheese-topping-38544360/"
-youtube:
-  - "kDO5_MlUvQ4"
-  - "47ngLnAwOxI"
 recipes:
   - "sea-salt-edamame"
   - "ground-turkey-corn-tomato-skillet"

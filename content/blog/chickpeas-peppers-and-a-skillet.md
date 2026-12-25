@@ -11,7 +11,7 @@ tags:
   - "dinner"
 youtube:
   - "VhFnpxmipfs"
-  - "YEdbikV9mRA"
+  - "ikSSb_aQTbM"
   - "5k_daB7wrjc"
 recipes:
   - "lemon-garlic-chicken-chickpea-skillet"

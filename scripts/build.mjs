@@ -1,7 +1,7 @@
 import { cpSync, existsSync, mkdirSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { loadAll, pageUrl, tagSlug } from "./content.mjs";
+import { loadAll, loadPublicVideos, pageUrl, tagSlug } from "./content.mjs";
 import { loadPosts, paginate, tagSlug as blogTag } from "./blog.mjs";
 import { latestArticlesHtml, renderBlogIndex, renderDisclosure, renderFeed, renderPost } from "./blog-render.mjs";
 import {
@@ -19,6 +19,7 @@ import {
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "_site");
 const { site, recipes, collections } = loadAll(root);
+const videos = loadPublicVideos(root);
 const posts = loadPosts(root, new Set(recipes.map((recipe) => recipe.slug)));
 
 rmSync(out, { recursive: true, force: true });
@@ -31,7 +32,7 @@ function write(relativePath, contents) {
   writeFileSync(file, contents);
 }
 
-write("index.html", renderHome(site, recipes, collections, latestArticlesHtml(site, posts)));
+write("index.html", renderHome(site, recipes, collections, latestArticlesHtml(site, posts), videos));
 write("about/index.html", renderAbout(site));
 write("404.html", renderNotFound(site));
 write("disclosure/index.html", renderDisclosure(site));

@@ -1,0 +1,97 @@
+{
+  "slug": "garlic-herb-roasted-turkey-tenderloin",
+  "title": "Garlic Herb Roasted Turkey Tenderloin and Brussels Sprouts",
+  "description": "Garlic herb roasted turkey tenderloin and Brussels sprouts with about 44 g protein, about 310 calories, and about 5 g fiber per serving, ready in about 30 minutes.",
+  "datePublished": "2026-12-25",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT30M",
+  "totalLabel": "about 30 minutes",
+  "timeSummary": "About 30 minutes, including 22 to 25 minutes of roasting and a 5-minute rest.",
+  "temperatures": [
+    "400°F (205°C)",
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "turkey tenderloin",
+    "brussels sprouts",
+    "garlic",
+    "herbs"
+  ],
+  "ingredients": [
+    {
+      "amount": "1.5 lb",
+      "item": "boneless skinless turkey tenderloin"
+    },
+    {
+      "amount": "1 lb",
+      "item": "Brussels sprouts, trimmed and halved"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "4 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "Dijon mustard"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh rosemary, chopped"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh thyme, chopped"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "kosher salt"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Whisk the olive oil, Dijon mustard, garlic, rosemary, thyme, lemon juice, salt, and pepper.",
+    "Place the turkey tenderloin and halved Brussels sprouts on a sheet pan and coat with the herb glaze.",
+    "Roast at 400°F (205°C) for 22 to 25 minutes until the turkey reaches 165°F (74°C).",
+    "Transfer the turkey to a cutting board and rest 5 minutes.",
+    "Slice the turkey and serve alongside the roasted Brussels sprouts."
+  ],
+  "notes": [
+    "Cook turkey to 165°F (74°C) (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "LiyM5uV3Ulk",
+    "title": "Garlic Herb Roasted Turkey Tenderloin & Brussels Sprouts | High-Protein GLP-1 Holiday Dinner",
+    "url": "https://www.youtube.com/watch?v=LiyM5uV3Ulk",
+    "uploadDate": "2026-12-25",
+    "type": "short",
+    "description": "Garlic herb roasted turkey tenderloin and Brussels sprouts with about 44 g protein, about 310 calories, and about 5 g fiber per serving, ready in about 30 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/garlic-herb-roasted-turkey-tenderloin.jpg",
+  "imageAlt": "YouTube thumbnail for Garlic Herb Roasted Turkey Tenderloin and Brussels Sprouts.",
+  "photoCredit": null
+}

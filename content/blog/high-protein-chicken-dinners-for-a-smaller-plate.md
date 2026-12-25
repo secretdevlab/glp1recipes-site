@@ -15,7 +15,7 @@ heroCredit: "Photo: César O'neill, https://www.pexels.com/photo/delicious-chick
 youtube:
   - "wRpbi-7xGAI"
   - "hrkw0XNQOoY"
-  - "vfqOO5mTQGM"
+  - "-7tkD7jl3N4"
 recipes:
   - "chicken-fajita-skillet"
   - "honey-garlic-chicken-skewers"

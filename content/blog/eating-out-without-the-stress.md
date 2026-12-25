@@ -15,7 +15,7 @@ heroCredit: "Photo: Horizon Content, https://www.pexels.com/photo/close-up-shot-
 youtube:
   - "s7W-mvzLLpI"
   - "AYeXe8GyH_c"
-  - "Nbew-1xG0y4"
+  - "xzmwBmbfDKY"
 recipes:
   - "turkey-burger-lettuce-wraps"
   - "greek-yogurt-tuna-salad-bowl"

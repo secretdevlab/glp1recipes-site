@@ -1,0 +1,96 @@
+{
+  "slug": "sheet-pan-parmesan-crusted-tilapia",
+  "title": "Sheet-Pan Parmesan Crusted Tilapia and Asparagus",
+  "description": "Sheet-pan Parmesan crusted tilapia and asparagus with about 44 g protein, about 335 calories, and about 3 g fiber per serving, ready in about 20 minutes.",
+  "datePublished": "2026-12-22",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": null,
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes, including 12 minutes of baking.",
+  "temperatures": [
+    "400°F (205°C)",
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "tilapia",
+    "asparagus",
+    "parmesan",
+    "sheet pan"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "tilapia fillets"
+    },
+    {
+      "amount": "8 oz",
+      "item": "fresh asparagus spears, trimmed"
+    },
+    {
+      "amount": "1/3 cup",
+      "item": "grated parmesan cheese"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "panko breadcrumbs"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "kosher salt"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "black pepper"
+    }
+  ],
+  "steps": [
+    "Toss the asparagus with olive oil, salt, and pepper on a parchment-lined sheet pan beside the patted-dry tilapia.",
+    "Spread Greek yogurt on the tilapia, then mix the parmesan, panko, garlic powder, and lemon juice.",
+    "Press the parmesan-panko mix onto the tilapia fillets.",
+    "Bake at 400°F (205°C) for 12 minutes until golden and 145°F (63°C)."
+  ],
+  "notes": [
+    "Cook fish to 145°F (63°C) (USDA FSIS Safe Minimum Internal Temperature Chart). https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  ],
+  "nutrition": null,
+  "video": {
+    "id": "Gf1Q2FDtj8s",
+    "title": "Sheet-Pan Parmesan Crusted Tilapia & Asparagus (44g Protein, 20 Min)",
+    "url": "https://www.youtube.com/watch?v=Gf1Q2FDtj8s",
+    "uploadDate": "2026-12-22",
+    "type": "short",
+    "description": "Sheet-pan Parmesan crusted tilapia and asparagus with about 44 g protein, about 335 calories, and about 3 g fiber per serving, ready in about 20 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/sheet-pan-parmesan-crusted-tilapia.jpg",
+  "imageAlt": "YouTube thumbnail for Sheet-Pan Parmesan Crusted Tilapia and Asparagus.",
+  "photoCredit": null
+}

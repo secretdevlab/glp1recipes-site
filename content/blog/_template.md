@@ -10,7 +10,7 @@ hero: /images/greek-yogurt-berry-bowl.jpg
 heroAlt: YouTube thumbnail for the dish.
 heroCredit: "Photo credit copied from the recipe page, including the photographer and Pexels URL."
 youtube:
-  - zkYUjzjdu8M
+  - QSyCzFjbTV4
 recipes:
   - greek-yogurt-berry-bowl
 tools:

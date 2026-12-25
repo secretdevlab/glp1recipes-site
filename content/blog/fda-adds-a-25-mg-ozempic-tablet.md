@@ -9,8 +9,8 @@ tags:
   - "news"
   - "health"
 youtube:
-  - "zkYUjzjdu8M"
-  - "O3eCqgMBWso"
+  - "QSyCzFjbTV4"
+  - "5HAMNs30zEk"
 recipes:
   - "greek-yogurt-berry-bowl"
   - "cottage-cheese-scrambled-eggs"

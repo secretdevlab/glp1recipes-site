@@ -54,9 +54,13 @@ function postCard(site, post) {
 export function latestArticlesHtml(site, posts) {
   if (!posts.length) return "";
   return `<section class="latest-articles" aria-labelledby="latest-articles-heading">
-    <div class="list-head">
-      <h2 id="latest-articles-heading">Latest articles</h2>
-      <p><a class="text-link" href="${sitePath(site, "/blog/")}">All articles</a></p>
+    <div class="section-head">
+      <span class="accent-bar" aria-hidden="true"></span>
+      <p class="pill">From the journal</p>
+      <div class="list-head">
+        <h2 id="latest-articles-heading">Latest articles</h2>
+        <p><a class="text-link" href="${sitePath(site, "/blog/")}">All articles</a></p>
+      </div>
     </div>
     <div class="grid">${posts.slice(0, 3).map((post) => postCard(site, post)).join("")}</div>
   </section>`;

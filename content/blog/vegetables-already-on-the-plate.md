@@ -14,8 +14,6 @@ heroAlt: "YouTube thumbnail for Chicken Fajita Skillet."
 heroCredit: "Photo: César O'neill, https://www.pexels.com/photo/delicious-chicken-fajitas-on-sizzling-skillet-38366547/"
 youtube:
   - "wRpbi-7xGAI"
-  - "A9B-AUGWAho"
-  - "kDO5_MlUvQ4"
 recipes:
   - "chicken-fajita-skillet"
   - "spinach-mushroom-omelet"
