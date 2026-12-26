@@ -474,9 +474,13 @@ if (!disclosure.includes("GLP1 Recipes participates")) fail("disclosure page is 
 const blogIndex = read("blog/index.html");
 const blogPageTwo = read("blog/page/2/index.html");
 const feed = read("blog/feed.xml");
-if (!blogIndex.includes("Easy High-Protein Meals") && !blogPageTwo.includes("Easy High-Protein Meals")) {
-  fail("blog index is missing the starter post");
-}
+const starterOnBlog = blogIndex.includes("Easy High-Protein Meals")
+  || readdirSync(join(out, "blog", "page"), { withFileTypes: true }).some((entry) => {
+    if (!entry.isDirectory()) return false;
+    const file = join(out, "blog", "page", entry.name, "index.html");
+    return existsSync(file) && readFileSync(file, "utf8").includes("Easy High-Protein Meals");
+  });
+if (!starterOnBlog) fail("blog index is missing the starter post");
 if (!blogPageTwo.includes("<article")) fail("blog page 2 is missing articles");
 if (!feed.includes("<rss") || !feed.includes(posts[0].slug)) fail("blog feed is missing posts");
 for (const post of posts) {
