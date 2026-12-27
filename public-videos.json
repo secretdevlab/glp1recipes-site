@@ -2,7 +2,7 @@
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
   "publicLongsCount": 2,
-  "publicShortsCount": 35,
+  "publicShortsCount": 37,
   "publicLongs": [
     {
       "id": "pI668jX3Mag",
@@ -26,6 +26,26 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "yfcQqJbAQsM",
+      "title": "Peanut Butter Chocolate Greek Yogurt Bark | 24g Protein GLP-1 Snack",
+      "publishedAt": "2026-12-26T17:32:10Z",
+      "durationSec": 56,
+      "durationIso": "PT56S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/yfcQqJbAQsM/maxresdefault.jpg",
+      "description": "Peanut Butter Chocolate Greek Yogurt Bark | 24g Protein GLP-1 Snack"
+    },
+    {
+      "id": "kOofLtjwuJs",
+      "title": "Whipped Chocolate Peanut Butter Mousse | 29g Protein GLP-1 Dessert",
+      "publishedAt": "2026-12-26T16:57:58Z",
+      "durationSec": 59,
+      "durationIso": "PT59S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/kOofLtjwuJs/maxresdefault.jpg",
+      "description": "Whipped Chocolate Peanut Butter Mousse | 29g Protein GLP-1 Dessert"
+    },
     {
       "id": "-SJnxI7MvEo",
       "title": "Spinach, Feta & Turkey Sausage Egg Muffins | 30g Protein GLP-1 Breakfast",
