@@ -1,0 +1,146 @@
+{
+  "slug": "whipped-chocolate-peanut-butter-mousse",
+  "title": "Whipped Chocolate Peanut Butter Mousse",
+  "description": "Whipped chocolate peanut butter mousse with 29 g protein, 6 g fiber, and about 346 calories per bowl, ready in 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-26",
+  "yield": "1 serving (1 bowl)",
+  "yieldLabel": "1 serving (1 bowl)",
+  "yieldCount": 1,
+  "serving": "1 bowl",
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "About 5 minutes. No cooking.",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Dessert",
+  "keywords": [
+    "chocolate mousse",
+    "peanut butter",
+    "cottage cheese",
+    "greek yogurt",
+    "high-protein dessert"
+  ],
+  "ingredients": [
+    {
+      "amount": "1/2 cup",
+      "item": "nonfat plain Greek yogurt"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "2% low-fat cottage cheese"
+    },
+    {
+      "amount": "1.5 tbsp",
+      "item": "unsweetened cocoa powder"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "creamy peanut butter, divided (save 1 tsp for swirl)"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "pure maple syrup"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "pure vanilla extract"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "fresh raspberries"
+    },
+    {
+      "amount": "Pinch of",
+      "item": "sea salt"
+    }
+  ],
+  "steps": [
+    "Scoop the nonfat plain Greek yogurt and 2% cottage cheese into a small blender or mini food processor.",
+    "Add the unsweetened cocoa powder, most of the creamy peanut butter (saving 1 tsp for the swirl), maple syrup, vanilla extract, and sea salt.",
+    "Blend 45 to 60 seconds until thick, glossy, and completely smooth, scraping down the sides once.",
+    "Spoon the cold mousse into a small ceramic bowl, swirl the reserved peanut butter on top, and garnish with fresh raspberries."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 29 g protein",
+    "proteinContent": "29 g",
+    "caloriesLabel": "about 346 calories",
+    "calorieContent": "346 calories",
+    "scope": "per bowl",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 29 g protein, 6 g fiber, and about 346 calories per serving (1 bowl). Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "1/2 cup (113 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "172182",
+        "name": "Cheese, cottage, lowfat, 2% milkfat",
+        "amount": "1/2 cup (113 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172182/nutrients"
+      },
+      {
+        "fdcId": "169593",
+        "name": "Cocoa, dry powder, unsweetened",
+        "amount": "1.5 tbsp (8.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169593/nutrients"
+      },
+      {
+        "fdcId": "174266",
+        "name": "Peanut butter, smooth style, with salt",
+        "amount": "1 tbsp (16 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174266/nutrients"
+      },
+      {
+        "fdcId": "169661",
+        "name": "Syrups, maple",
+        "amount": "1 tbsp (20 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169661/nutrients"
+      },
+      {
+        "fdcId": "173471",
+        "name": "Vanilla extract",
+        "amount": "1/2 tsp (2.1 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173471/nutrients"
+      },
+      {
+        "fdcId": "167755",
+        "name": "Raspberries, raw",
+        "amount": "1/4 cup (30.75 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167755/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "Pinch of sea salt (0.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "kOofLtjwuJs",
+    "title": "Whipped Chocolate Peanut Butter Mousse | 29g Protein GLP-1 Dessert",
+    "url": "https://www.youtube.com/watch?v=kOofLtjwuJs",
+    "uploadDate": "2026-12-26",
+    "duration": "PT59S",
+    "type": "short",
+    "description": "Whipped chocolate peanut butter mousse with 29 g protein, 6 g fiber, and about 346 calories per bowl, ready in 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/whipped-chocolate-peanut-butter-mousse.jpg",
+  "imageAlt": "YouTube thumbnail for Whipped Chocolate Peanut Butter Mousse.",
+  "photoCredit": null
+}

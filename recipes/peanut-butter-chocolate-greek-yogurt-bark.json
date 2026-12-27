@@ -1,0 +1,137 @@
+{
+  "slug": "peanut-butter-chocolate-greek-yogurt-bark",
+  "title": "Peanut Butter Chocolate Greek Yogurt Bark",
+  "description": "Peanut butter chocolate Greek yogurt bark with 24 g protein, 3 g fiber, and about 408 calories per serving, with 5 minutes of active prep and about 2 hours to freeze. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-26",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": "half the pan",
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT2H5M",
+  "totalLabel": "5 minutes + about 2 hours freeze",
+  "timeSummary": "5 minutes of active prep, then freeze about 2 hours until firm.",
+  "temperatures": [],
+  "tags": [
+    "Snacks",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "yogurt bark",
+    "peanut butter",
+    "greek yogurt",
+    "chocolate",
+    "high-protein snack"
+  ],
+  "ingredients": [
+    {
+      "amount": "1.5 cups",
+      "item": "nonfat plain Greek yogurt"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "creamy peanut butter, divided"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "pure maple syrup"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "pure vanilla extract"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "semisweet chocolate chips"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "chopped dry-roasted peanuts"
+    },
+    {
+      "amount": "Pinch of",
+      "item": "flaky sea salt"
+    }
+  ],
+  "steps": [
+    "Line a small baking sheet or quarter sheet pan with parchment paper.",
+    "In a medium bowl, stir the nonfat plain Greek yogurt, 1 tbsp of the creamy peanut butter, the pure maple syrup, and the vanilla extract until smooth and creamy.",
+    "Spread the yogurt mixture evenly over the parchment, about 1/4 inch thick.",
+    "Microwave the remaining 1 tbsp peanut butter and the semisweet chocolate chips in separate small bowls in 15 to 20 second bursts, stirring, until melted. Drizzle both over the yogurt layer, swirl lightly with a toothpick or knife, then scatter the chopped dry-roasted peanuts and a pinch of flaky sea salt on top.",
+    "Freeze about 2 hours, until firm. Lift the bark off the parchment and break it into crisp shards. Keep frozen; serve straight from the freezer."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 24 g protein",
+    "proteinContent": "24 g",
+    "caloriesLabel": "about 408 calories",
+    "calorieContent": "408 calories",
+    "scope": "per serving, half the pan",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 24 g protein, 3 g fiber, and about 408 calories per serving (half the pan). Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat",
+        "amount": "1.5 cups (339 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "174266",
+        "name": "Peanut butter, smooth style, with salt",
+        "amount": "2 tbsp (32 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174266/nutrients"
+      },
+      {
+        "fdcId": "169661",
+        "name": "Syrups, maple",
+        "amount": "2 tbsp (40 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169661/nutrients"
+      },
+      {
+        "fdcId": "173471",
+        "name": "Vanilla extract",
+        "amount": "1 tsp (4.2 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173471/nutrients"
+      },
+      {
+        "fdcId": "167976",
+        "name": "Candies, semisweet chocolate",
+        "amount": "1/4 cup (42 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167976/nutrients"
+      },
+      {
+        "fdcId": "173806",
+        "name": "Peanuts, all types, dry-roasted, without salt",
+        "amount": "2 tbsp (18.25 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173806/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "Pinch of flaky sea salt (0.4 g)",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "yfcQqJbAQsM",
+    "title": "Peanut Butter Chocolate Greek Yogurt Bark | 24g Protein GLP-1 Snack",
+    "url": "https://www.youtube.com/watch?v=yfcQqJbAQsM",
+    "uploadDate": "2026-12-26",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Peanut butter chocolate Greek yogurt bark with 24 g protein, 3 g fiber, and about 408 calories per serving, with 5 minutes of active prep and about 2 hours to freeze. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/peanut-butter-chocolate-greek-yogurt-bark.jpg",
+  "imageAlt": "YouTube thumbnail for Peanut Butter Chocolate Greek Yogurt Bark.",
+  "photoCredit": null
+}
