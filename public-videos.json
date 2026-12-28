@@ -2,7 +2,7 @@
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
   "publicLongsCount": 2,
-  "publicShortsCount": 37,
+  "publicShortsCount": 39,
   "publicLongs": [
     {
       "id": "pI668jX3Mag",
@@ -26,6 +26,26 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "tYaHUW2bj6I",
+      "title": "Cottage Cheese Cinnamon Roll Mug Cake | 22g Protein GLP-1 Breakfast",
+      "publishedAt": "2026-12-27T16:56:53Z",
+      "durationSec": 54,
+      "durationIso": "PT54S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/tYaHUW2bj6I/maxresdefault.jpg",
+      "description": "Cottage Cheese Cinnamon Roll Mug Cake | 22g Protein GLP-1 Breakfast"
+    },
+    {
+      "id": "11mhDq1ir0I",
+      "title": "Garlic Ginger Shrimp & Snap Pea Skillet | 39g Protein GLP-1 Dinner",
+      "publishedAt": "2026-12-27T02:45:17Z",
+      "durationSec": 59,
+      "durationIso": "PT59S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/11mhDq1ir0I/maxresdefault.jpg",
+      "description": "Garlic Ginger Shrimp & Snap Pea Skillet | 39g Protein GLP-1 Dinner"
+    },
     {
       "id": "yfcQqJbAQsM",
       "title": "Peanut Butter Chocolate Greek Yogurt Bark | 24g Protein GLP-1 Snack",

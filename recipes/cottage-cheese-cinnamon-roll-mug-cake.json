@@ -1,0 +1,147 @@
+{
+  "slug": "cottage-cheese-cinnamon-roll-mug-cake",
+  "title": "Cottage Cheese Cinnamon Roll Mug Cake",
+  "description": "Cottage cheese cinnamon roll mug cake with 22 g protein, 4 g fiber, and about 354 calories, ready in about 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-27",
+  "yield": "1 serving",
+  "yieldLabel": "1 serving",
+  "yieldCount": 1,
+  "serving": "1 mug cake",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "About 5 minutes. Microwave on high for 1 1/2 to 2 minutes, then rest 1 minute.",
+  "temperatures": [
+    "160°F (71°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "cottage cheese mug cake",
+    "cinnamon roll",
+    "high-protein breakfast",
+    "microwave mug cake"
+  ],
+  "ingredients": [
+    {
+      "amount": "1/2 cup",
+      "item": "2% low-fat cottage cheese"
+    },
+    {
+      "amount": "1 large",
+      "item": "egg"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "oat flour"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "pure maple syrup"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "pure vanilla extract"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "baking powder"
+    },
+    {
+      "amount": "1 1/2 tsp",
+      "item": "ground cinnamon, divided"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "packed brown sugar"
+    }
+  ],
+  "steps": [
+    "Blend the 2% low-fat cottage cheese in a blender until smooth (or mash it well with a fork).",
+    "Add the large egg, oat flour, pure maple syrup, vanilla extract, baking powder, and 1 tsp of the ground cinnamon, and blend until the batter is smooth.",
+    "Pour the batter into a large microwave-safe mug.",
+    "In a small bowl, stir together the packed brown sugar and the remaining 1/2 tsp ground cinnamon. Sprinkle it over the batter and swirl it in with a butter knife or skewer.",
+    "Microwave on high for 1 1/2 to 2 minutes, until the cake is puffed and set in the center. Let it rest 1 minute, until about 160°F (71°C), and enjoy warm."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 354 calories",
+    "calorieContent": "354 calories",
+    "scope": "per serving, 1 mug cake",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 22 g protein, 4 g fiber, and about 354 calories per serving (1 mug cake). Calculated from USDA FoodData Central (SR Legacy): 2% low-fat cottage cheese (FDC 172182); whole egg, raw (FDC 171287); oat flour (FDC 169741); maple syrup (FDC 169661); vanilla extract (FDC 173471); baking powder (FDC 172803); ground cinnamon (FDC 171320); brown sugar (FDC 168833). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "172182",
+        "name": "2% low-fat cottage cheese",
+        "amount": "1/2 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172182/nutrients"
+      },
+      {
+        "fdcId": "171287",
+        "name": "whole egg, raw",
+        "amount": "1 large",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "169741",
+        "name": "oat flour",
+        "amount": "1/4 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169741/nutrients"
+      },
+      {
+        "fdcId": "169661",
+        "name": "maple syrup",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169661/nutrients"
+      },
+      {
+        "fdcId": "173471",
+        "name": "vanilla extract",
+        "amount": "1/2 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173471/nutrients"
+      },
+      {
+        "fdcId": "172803",
+        "name": "baking powder",
+        "amount": "1/2 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172803/nutrients"
+      },
+      {
+        "fdcId": "171320",
+        "name": "ground cinnamon",
+        "amount": "1 1/2 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171320/nutrients"
+      },
+      {
+        "fdcId": "168833",
+        "name": "brown sugar",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168833/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "tYaHUW2bj6I",
+    "title": "Cottage Cheese Cinnamon Roll Mug Cake | 22g Protein GLP-1 Breakfast",
+    "url": "https://www.youtube.com/watch?v=tYaHUW2bj6I",
+    "uploadDate": "2026-12-27",
+    "duration": "PT54S",
+    "type": "short",
+    "description": "Cottage cheese cinnamon roll mug cake with 22 g protein, 4 g fiber, and about 354 calories, ready in about 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/cottage-cheese-cinnamon-roll-mug-cake.jpg",
+  "imageAlt": "YouTube thumbnail for Cottage Cheese Cinnamon Roll Mug Cake.",
+  "photoCredit": null
+}
