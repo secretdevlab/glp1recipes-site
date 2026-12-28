@@ -1,0 +1,148 @@
+{
+  "slug": "garlic-ginger-shrimp-snap-pea-skillet",
+  "title": "Garlic Ginger Shrimp & Snap Pea Skillet",
+  "description": "Garlic ginger shrimp and snap pea skillet with 39 g protein, 3 g fiber, and about 285 calories per serving, ready in about 15 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-27",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": "half the skillet",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT15M",
+  "totalLabel": "about 15 minutes",
+  "timeSummary": "About 15 minutes. Cook the shrimp 1 to 2 minutes per side, stir-fry the snap peas about 2 minutes, cook the garlic and ginger about 30 seconds, then toss about 1 minute.",
+  "temperatures": [
+    "375°F (190°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "garlic ginger shrimp",
+    "snap peas",
+    "shrimp skillet",
+    "high-protein dinner"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "raw large shrimp, peeled and deveined"
+    },
+    {
+      "amount": "3 cups",
+      "item": "fresh snap peas, trimmed"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "4 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh ginger, grated"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "low-sodium soy sauce"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "toasted sesame oil"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "sliced scallions"
+    }
+  ],
+  "steps": [
+    "Pat the shrimp dry with paper towels. In a small bowl, whisk the low-sodium soy sauce and toasted sesame oil together.",
+    "Heat the olive oil in a large skillet over medium-high heat, about 375°F (190°C).",
+    "Add the shrimp in a single layer and cook 1 to 2 minutes per side, until pink and opaque, then move them to a plate.",
+    "Add the snap peas to the same skillet and stir-fry about 2 minutes, until bright green and crisp-tender.",
+    "Stir in the garlic and ginger and cook about 30 seconds, until fragrant.",
+    "Return the shrimp to the skillet, pour in the soy-sesame sauce, and toss about 1 minute until everything is glossy and coated. Sprinkle with the sliced scallions and serve."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 39 g protein",
+    "proteinContent": "39 g",
+    "caloriesLabel": "about 285 calories",
+    "calorieContent": "285 calories",
+    "scope": "per serving, half the skillet",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 39 g protein, 3 g fiber, and about 285 calories per serving (half the skillet). Calculated from USDA FoodData Central (SR Legacy): shrimp, raw (FDC 175179); snap peas, raw (FDC 170010); olive oil (FDC 171413); garlic, raw (FDC 169230); ginger root, raw (FDC 169231); low-sodium soy sauce (FDC 172473); sesame oil (FDC 171016); scallions, raw (FDC 170005). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "175179",
+        "name": "shrimp, raw",
+        "amount": "12 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175179/nutrients"
+      },
+      {
+        "fdcId": "170010",
+        "name": "snap peas, raw",
+        "amount": "3 cups",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170010/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "olive oil",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "garlic, raw",
+        "amount": "4 cloves",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "169231",
+        "name": "ginger root, raw",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169231/nutrients"
+      },
+      {
+        "fdcId": "172473",
+        "name": "low-sodium soy sauce",
+        "amount": "2 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172473/nutrients"
+      },
+      {
+        "fdcId": "171016",
+        "name": "sesame oil",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171016/nutrients"
+      },
+      {
+        "fdcId": "170005",
+        "name": "scallions, raw",
+        "amount": "2 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170005/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "11mhDq1ir0I",
+    "title": "Garlic Ginger Shrimp & Snap Pea Skillet | 39g Protein GLP-1 Dinner",
+    "url": "https://www.youtube.com/watch?v=11mhDq1ir0I",
+    "uploadDate": "2026-12-27",
+    "duration": "PT59S",
+    "type": "short",
+    "description": "Garlic ginger shrimp and snap pea skillet with 39 g protein, 3 g fiber, and about 285 calories per serving, ready in about 15 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/garlic-ginger-shrimp-snap-pea-skillet.jpg",
+  "imageAlt": "YouTube thumbnail for Garlic Ginger Shrimp & Snap Pea Skillet.",
+  "photoCredit": null
+}
