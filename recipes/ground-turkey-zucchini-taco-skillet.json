@@ -1,0 +1,151 @@
+{
+  "slug": "ground-turkey-zucchini-taco-skillet",
+  "title": "15-Minute Ground Turkey & Zucchini Taco Skillet",
+  "description": "Ground turkey and zucchini taco skillet with about 27 g protein, 7 g fiber, and about 294 calories per serving, ready in 15 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-29",
+  "yield": "4 servings",
+  "yieldLabel": "4 servings",
+  "yieldCount": 4,
+  "serving": "1/4 of the skillet",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT15M",
+  "totalLabel": "15 minutes",
+  "timeSummary": "15 minutes. Cook the turkey 6 minutes, cook the zucchini and chili powder 2 minutes, then cook the beans and salsa 2 minutes.",
+  "temperatures": [
+    "165°F (74°C)",
+    "40°F (4°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "Meal prep",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "ground turkey taco skillet",
+    "zucchini",
+    "black beans",
+    "high-protein dinner"
+  ],
+  "ingredients": [
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 lb",
+      "item": "93% lean ground turkey"
+    },
+    {
+      "amount": "3 cups",
+      "item": "diced zucchini"
+    },
+    {
+      "amount": "2 tsp",
+      "item": "chili powder"
+    },
+    {
+      "amount": "1 cup",
+      "item": "canned black beans, drained"
+    },
+    {
+      "amount": "1 cup",
+      "item": "red salsa"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh lime juice"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "chopped fresh cilantro"
+    }
+  ],
+  "steps": [
+    "Dice the zucchini into 1/2-inch pieces. Drain and rinse the black beans, and chop the cilantro.",
+    "Heat the 1 tbsp olive oil in a large skillet over medium-high heat. Add the ground turkey and cook for 6 minutes, breaking it into crumbles, until browned with no pink remaining and the turkey reaches 165°F (74°C).",
+    "Add the diced zucchini and 2 tsp chili powder. Stir and cook over medium-high heat for 2 minutes.",
+    "Add the black beans and 1 cup red salsa. Reduce to medium heat and cook for 2 minutes, stirring, until the zucchini is tender and most of the excess liquid has evaporated.",
+    "Remove from the heat and stir in the 1 tbsp fresh lime juice. Sprinkle with the 1/4 cup chopped fresh cilantro and divide into 4 equal servings."
+  ],
+  "notes": [
+    "Transfer extra servings to covered containers and refrigerate within 2 hours at 40°F (4°C) or below. Eat within 3 to 4 days and reheat to 165°F (74°C)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 27 g protein",
+    "proteinContent": "27 g",
+    "caloriesLabel": "about 294 calories",
+    "calorieContent": "294 calories",
+    "scope": "per serving, 1/4 of the skillet",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 27 g protein, 7 g fiber, and about 294 calories per serving (1/4 of the skillet). Calculated from USDA FoodData Central (SR Legacy): Oil, olive, salad or cooking (FDC 171413); Turkey, ground, 93% lean, 7% fat, raw (FDC 172850); Squash, summer, zucchini, includes skin, raw (FDC 169291); Spices, chili powder (FDC 171319); Beans, black turtle, mature seeds, canned (FDC 175188); Sauce, salsa, ready-to-serve (FDC 174524); Lime juice, raw (FDC 168156); Coriander (cilantro) leaves, raw (FDC 169997). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 4,
+    "sources": [
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "172850",
+        "name": "Turkey, ground, 93% lean, 7% fat, raw",
+        "amount": "1 lb",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172850/nutrients"
+      },
+      {
+        "fdcId": "169291",
+        "name": "Squash, summer, zucchini, includes skin, raw",
+        "amount": "3 cups",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169291/nutrients"
+      },
+      {
+        "fdcId": "171319",
+        "name": "Spices, chili powder",
+        "amount": "2 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171319/nutrients"
+      },
+      {
+        "fdcId": "175188",
+        "name": "Beans, black turtle, mature seeds, canned",
+        "amount": "1 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175188/nutrients"
+      },
+      {
+        "fdcId": "174524",
+        "name": "Sauce, salsa, ready-to-serve",
+        "amount": "1 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174524/nutrients"
+      },
+      {
+        "fdcId": "168156",
+        "name": "Lime juice, raw",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168156/nutrients"
+      },
+      {
+        "fdcId": "169997",
+        "name": "Coriander (cilantro) leaves, raw",
+        "amount": "1/4 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169997/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "2ncMa42qi1E",
+    "title": "15-Minute Ground Turkey & Zucchini Taco Skillet | 27g Protein GLP-1 Dinner",
+    "url": "https://www.youtube.com/watch?v=2ncMa42qi1E",
+    "uploadDate": "2026-12-29",
+    "duration": "PT52S",
+    "type": "short",
+    "description": "Ground turkey and zucchini taco skillet with about 27 g protein, 7 g fiber, and about 294 calories per serving, ready in 15 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/ground-turkey-zucchini-taco-skillet.jpg",
+  "imageAlt": "YouTube thumbnail for 15-Minute Ground Turkey & Zucchini Taco Skillet.",
+  "photoCredit": null
+}
