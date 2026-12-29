@@ -1,0 +1,142 @@
+{
+  "slug": "one-pan-lemon-dill-baked-cod-green-beans",
+  "title": "One-Pan Lemon Dill Baked Cod & Green Beans",
+  "description": "One-pan lemon dill baked cod and green beans with 34 g protein, 6 g fiber, and about 335 calories, ready in about 20 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-28",
+  "yield": "1 serving",
+  "yieldLabel": "1 serving",
+  "yieldCount": 1,
+  "serving": "1 serving",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT20M",
+  "totalLabel": "about 20 minutes",
+  "timeSummary": "About 20 minutes. Roast the green beans 6 minutes, then bake the cod 8 to 10 minutes.",
+  "temperatures": [
+    "400°F (204°C)",
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "lemon dill baked cod",
+    "green beans",
+    "baked cod",
+    "high-protein dinner"
+  ],
+  "ingredients": [
+    {
+      "amount": "6 oz",
+      "item": "Atlantic cod fillet"
+    },
+    {
+      "amount": "2 cups",
+      "item": "green beans, trimmed"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil, divided"
+    },
+    {
+      "amount": "2 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "lemon zest"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "fresh dill, chopped"
+    },
+    {
+      "amount": "",
+      "item": "Salt and black pepper, to taste"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 400°F (204°C) and line a sheet pan with parchment paper. Pat the cod fillet dry with paper towels.",
+    "In a large bowl, toss the trimmed green beans with 1/2 tbsp of the olive oil, the minced garlic, and a pinch of salt and pepper. Spread them on the sheet pan and roast 6 minutes.",
+    "In a small bowl, stir together the remaining 1/2 tbsp olive oil, the lemon zest, and the fresh lemon juice.",
+    "Push the green beans to the sides, set the cod in the center, and brush the cod with the lemon-oil mixture. Sprinkle with the chopped fresh dill and season with salt and pepper.",
+    "Bake 8 to 10 minutes, until the cod flakes easily with a fork and reaches 145°F (63°C). Finish with a little extra fresh dill and serve."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 34 g protein",
+    "proteinContent": "34 g",
+    "caloriesLabel": "about 335 calories",
+    "calorieContent": "335 calories",
+    "scope": "per serving",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 34 g protein, 6 g fiber, and about 335 calories per serving. Calculated from USDA FoodData Central (SR Legacy): Atlantic cod, raw (FDC 171955); green snap beans, raw (FDC 169961); olive oil (FDC 171413); garlic, raw (FDC 169230); lemon peel, raw (FDC 167749); lemon juice, raw (FDC 167747); fresh dill weed (FDC 172233). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "171955",
+        "name": "Atlantic cod, raw",
+        "amount": "6 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171955/nutrients"
+      },
+      {
+        "fdcId": "169961",
+        "name": "green snap beans, raw",
+        "amount": "2 cups",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169961/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "olive oil",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "garlic, raw",
+        "amount": "2 cloves",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "167749",
+        "name": "lemon peel, raw",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167749/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "lemon juice, raw",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      },
+      {
+        "fdcId": "172233",
+        "name": "fresh dill weed",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172233/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "AYcwYyBY-1I",
+    "title": "One-Pan Lemon Dill Baked Cod & Green Beans | 34g Protein GLP-1 Dinner",
+    "url": "https://www.youtube.com/watch?v=AYcwYyBY-1I",
+    "uploadDate": "2026-12-28",
+    "duration": "PT57S",
+    "type": "short",
+    "description": "One-pan lemon dill baked cod and green beans with 34 g protein, 6 g fiber, and about 335 calories, ready in about 20 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/one-pan-lemon-dill-baked-cod-green-beans.jpg",
+  "imageAlt": "YouTube thumbnail for One-Pan Lemon Dill Baked Cod & Green Beans.",
+  "photoCredit": null
+}

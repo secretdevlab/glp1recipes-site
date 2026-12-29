@@ -1,0 +1,132 @@
+{
+  "slug": "smoked-turkey-avocado-cottage-cheese-roll-ups",
+  "title": "Smoked Turkey & Avocado Cottage Cheese Roll-Ups",
+  "description": "Smoked turkey and avocado cottage cheese roll-ups with 37 g protein, 5 g fiber, and about 321 calories per serving of 4 roll-ups, ready in about 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-28",
+  "yield": "1 serving (4 roll-ups)",
+  "yieldLabel": "1 serving (4 roll-ups)",
+  "yieldCount": 1,
+  "serving": "4 roll-ups",
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT5M",
+  "totalLabel": "about 5 minutes",
+  "timeSummary": "About 5 minutes. No cooking.",
+  "temperatures": [
+    "40°F (4°C)"
+  ],
+  "tags": [
+    "Lunch",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "turkey roll-ups",
+    "cottage cheese",
+    "avocado",
+    "high-protein lunch"
+  ],
+  "ingredients": [
+    {
+      "amount": "4 slices",
+      "item": "smoked turkey breast"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "2% low-fat cottage cheese"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "sliced avocado"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "thinly sliced cucumber"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "chopped fresh chives"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "fresh lemon juice"
+    },
+    {
+      "amount": "",
+      "item": "Black pepper, to taste"
+    }
+  ],
+  "steps": [
+    "Lay the 4 slices of smoked turkey breast flat on a cutting board.",
+    "In a small bowl, stir the 2% low-fat cottage cheese with the chopped fresh chives, the fresh lemon juice, and a little black pepper.",
+    "Spread about 2 tbsp of the cottage cheese mixture over each turkey slice, leaving a small border at one end.",
+    "Lay the sliced avocado and the thinly sliced cucumber over the cottage cheese on each slice.",
+    "Roll each turkey slice up snugly from the filled end, place the roll-ups seam side down on a plate, and serve cold, about 40°F (4°C)."
+  ],
+  "notes": [],
+  "nutrition": {
+    "proteinLabel": "about 37 g protein",
+    "proteinContent": "37 g",
+    "caloriesLabel": "about 321 calories",
+    "calorieContent": "321 calories",
+    "scope": "per serving, 4 roll-ups",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 37 g protein, 5 g fiber, and about 321 calories per serving (4 roll-ups). Calculated from USDA FoodData Central (SR Legacy): smoked turkey breast (FDC 174612); 2% low-fat cottage cheese (FDC 172182); avocado, raw (FDC 171705); cucumber, with peel, raw (FDC 168409); chives, raw (FDC 169994); lemon juice, raw (FDC 167747). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "174612",
+        "name": "smoked turkey breast",
+        "amount": "4 slices",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174612/nutrients"
+      },
+      {
+        "fdcId": "172182",
+        "name": "2% low-fat cottage cheese",
+        "amount": "1/2 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172182/nutrients"
+      },
+      {
+        "fdcId": "171705",
+        "name": "avocado, raw",
+        "amount": "1/2 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171705/nutrients"
+      },
+      {
+        "fdcId": "168409",
+        "name": "cucumber, with peel, raw",
+        "amount": "1/4 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/168409/nutrients"
+      },
+      {
+        "fdcId": "169994",
+        "name": "chives, raw",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169994/nutrients"
+      },
+      {
+        "fdcId": "167747",
+        "name": "lemon juice, raw",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167747/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "F-aQbY1truE",
+    "title": "Smoked Turkey & Avocado Cottage Cheese Roll-Ups | 37g Protein GLP-1 Lunch",
+    "url": "https://www.youtube.com/watch?v=F-aQbY1truE",
+    "uploadDate": "2026-12-28",
+    "duration": "PT52S",
+    "type": "short",
+    "description": "Smoked turkey and avocado cottage cheese roll-ups with 37 g protein, 5 g fiber, and about 321 calories per serving of 4 roll-ups, ready in about 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/smoked-turkey-avocado-cottage-cheese-roll-ups.jpg",
+  "imageAlt": "YouTube thumbnail for Smoked Turkey & Avocado Cottage Cheese Roll-Ups.",
+  "photoCredit": null
+}

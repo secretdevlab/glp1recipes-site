@@ -2,7 +2,7 @@
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
   "publicLongsCount": 2,
-  "publicShortsCount": 39,
+  "publicShortsCount": 42,
   "publicLongs": [
     {
       "id": "pI668jX3Mag",
@@ -26,6 +26,36 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "2ncMa42qi1E",
+      "title": "15-Minute Ground Turkey & Zucchini Taco Skillet | 27g Protein GLP-1 Dinner",
+      "publishedAt": "2026-12-29T01:57:18Z",
+      "durationSec": 52,
+      "durationIso": "PT52S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/2ncMa42qi1E/maxresdefault.jpg",
+      "description": "15-Minute Ground Turkey & Zucchini Taco Skillet | 27g Protein GLP-1 Dinner"
+    },
+    {
+      "id": "F-aQbY1truE",
+      "title": "Smoked Turkey & Avocado Cottage Cheese Roll-Ups | 37g Protein GLP-1 Lunch",
+      "publishedAt": "2026-12-28T20:30:12Z",
+      "durationSec": 52,
+      "durationIso": "PT52S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/F-aQbY1truE/maxresdefault.jpg",
+      "description": "Smoked Turkey & Avocado Cottage Cheese Roll-Ups | 37g Protein GLP-1 Lunch"
+    },
+    {
+      "id": "AYcwYyBY-1I",
+      "title": "One-Pan Lemon Dill Baked Cod & Green Beans | 34g Protein GLP-1 Dinner",
+      "publishedAt": "2026-12-28T15:10:49Z",
+      "durationSec": 57,
+      "durationIso": "PT57S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/AYcwYyBY-1I/maxresdefault.jpg",
+      "description": "One-Pan Lemon Dill Baked Cod & Green Beans | 34g Protein GLP-1 Dinner"
+    },
     {
       "id": "tYaHUW2bj6I",
       "title": "Cottage Cheese Cinnamon Roll Mug Cake | 22g Protein GLP-1 Breakfast",
