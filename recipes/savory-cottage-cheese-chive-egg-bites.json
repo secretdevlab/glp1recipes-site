@@ -1,0 +1,144 @@
+{
+  "slug": "savory-cottage-cheese-chive-egg-bites",
+  "title": "Savory Cottage Cheese & Chive Egg Bites",
+  "description": "Savory cottage cheese and chive egg bites with about 33 g protein, less than 1 g fiber, and about 376 calories per serving of 4 egg bites, ready in 30 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-29",
+  "yield": "3 servings (12 egg bites)",
+  "yieldLabel": "3 servings (12 egg bites)",
+  "yieldCount": 3,
+  "serving": "4 egg bites",
+  "prepLabel": "10 min",
+  "cookLabel": "18 min",
+  "totalTime": "PT30M",
+  "totalLabel": "30 minutes",
+  "timeSummary": "30 minutes. Prep 10 minutes, bake at 350°F (177°C) for 18 minutes, then rest 2 minutes.",
+  "temperatures": [
+    "350°F (177°C)",
+    "160°F (71°C)",
+    "40°F (4°C)",
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "Meal prep",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "cottage cheese egg bites",
+    "chives",
+    "high-protein breakfast",
+    "meal prep egg bites"
+  ],
+  "ingredients": [
+    {
+      "amount": "8 large",
+      "item": "eggs"
+    },
+    {
+      "amount": "1 1/2 cups",
+      "item": "2% low-fat cottage cheese"
+    },
+    {
+      "amount": "1/2 cup",
+      "item": "shredded cheddar cheese"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "finely diced red bell pepper"
+    },
+    {
+      "amount": "3 tbsp",
+      "item": "chopped fresh chives, divided"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "garlic powder"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    }
+  ],
+  "steps": [
+    "Preheat the oven to 350°F (177°C). Finely dice the red bell pepper and chop the fresh chives. Brush all 12 cups of a standard muffin tin with the 1 tsp olive oil.",
+    "Crack the 8 large eggs into a large bowl. Add the 1 1/2 cups cottage cheese and the 1/4 tsp garlic powder, and whisk vigorously until the eggs are combined and the cottage cheese curds are mostly broken up.",
+    "Stir in the 1/2 cup shredded cheddar cheese, the 1/4 cup diced red bell pepper, and 2 tbsp of the chopped fresh chives. Reserve the remaining 1 tbsp chives for garnish.",
+    "Divide the mixture evenly among the 12 greased muffin cups, filling each about three-quarters full.",
+    "Place the muffin tin on the middle oven rack and bake at 350°F (177°C) for 18 minutes, until the centers are set and reach 160°F (71°C).",
+    "Rest in the tin for 2 minutes, then loosen with a small silicone spatula and transfer 4 egg bites per serving to a plate. Sprinkle each serving with some of the remaining 1 tbsp chives."
+  ],
+  "notes": [
+    "Transfer extra egg bites to covered containers and refrigerate within 2 hours at 40°F (4°C) or below. Eat within 3 to 4 days and reheat to 165°F (74°C)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 33 g protein",
+    "proteinContent": "33 g",
+    "caloriesLabel": "about 376 calories",
+    "calorieContent": "376 calories",
+    "scope": "per serving, 4 egg bites",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 33 g protein, less than 1 g fiber, and about 376 calories per serving (4 egg bites). Calculated from USDA FoodData Central (SR Legacy): Egg, whole, raw, fresh (FDC 171287); Cheese, cottage, lowfat, 2% milkfat (FDC 172182); Cheese, cheddar (FDC 173414); Peppers, sweet, red, raw (FDC 170108); Chives, raw (FDC 169994); Spices, garlic powder (FDC 171325); Oil, olive, salad or cooking (FDC 171413). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 3,
+    "sources": [
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "8 large",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "172182",
+        "name": "Cheese, cottage, lowfat, 2% milkfat",
+        "amount": "1 1/2 cups",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172182/nutrients"
+      },
+      {
+        "fdcId": "173414",
+        "name": "Cheese, cheddar",
+        "amount": "1/2 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173414/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "amount": "1/4 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "169994",
+        "name": "Chives, raw",
+        "amount": "3 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169994/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "amount": "1/4 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "zv8sRlVIxmY",
+    "title": "Savory Cottage Cheese & Chive Egg Bites | 33g Protein GLP-1 Breakfast",
+    "url": "https://www.youtube.com/watch?v=zv8sRlVIxmY",
+    "uploadDate": "2026-12-29",
+    "duration": "PT51S",
+    "type": "short",
+    "description": "Savory cottage cheese and chive egg bites with about 33 g protein, less than 1 g fiber, and about 376 calories per serving of 4 egg bites, ready in 30 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/savory-cottage-cheese-chive-egg-bites.jpg",
+  "imageAlt": "YouTube thumbnail for Savory Cottage Cheese & Chive Egg Bites.",
+  "photoCredit": null
+}
