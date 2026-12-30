@@ -2,7 +2,7 @@
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
   "publicLongsCount": 2,
-  "publicShortsCount": 42,
+  "publicShortsCount": 43,
   "publicLongs": [
     {
       "id": "pI668jX3Mag",
@@ -26,6 +26,16 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "zv8sRlVIxmY",
+      "title": "Savory Cottage Cheese & Chive Egg Bites | 33g Protein GLP-1 Breakfast",
+      "publishedAt": "2026-12-29T15:46:03Z",
+      "durationSec": 51,
+      "durationIso": "PT51S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/zv8sRlVIxmY/maxresdefault.jpg",
+      "description": "Savory Cottage Cheese & Chive Egg Bites | 33g Protein GLP-1 Breakfast"
+    },
     {
       "id": "2ncMa42qi1E",
       "title": "15-Minute Ground Turkey & Zucchini Taco Skillet | 27g Protein GLP-1 Dinner",
