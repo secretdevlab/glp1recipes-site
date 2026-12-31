@@ -1,0 +1,102 @@
+{
+  "slug": "strawberry-cheesecake-greek-yogurt-dip",
+  "title": "3-Ingredient Strawberry Cheesecake Greek Yogurt Dip",
+  "description": "No-bake strawberry cheesecake Greek yogurt dip with about 22 g protein, about 3 g fiber, and about 307 calories in one small serving, ready in 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-30",
+  "yield": "1 serving",
+  "yieldLabel": "1 serving",
+  "yieldCount": 1,
+  "serving": "1 serving, including dipping strawberries",
+  "prepLabel": "5 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT5M",
+  "totalLabel": "5 minutes",
+  "timeSummary": "5 minutes. No cooking. Mash the hulled strawberries for about 30 seconds.",
+  "temperatures": [
+    "40°F (4°C)"
+  ],
+  "tags": [
+    "Snacks",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "strawberry cheesecake dip",
+    "greek yogurt",
+    "no-bake",
+    "high-protein snack"
+  ],
+  "ingredients": [
+    {
+      "amount": "8 oz",
+      "item": "nonfat vanilla Greek yogurt"
+    },
+    {
+      "amount": "1 oz",
+      "item": "cream cheese, softened"
+    },
+    {
+      "amount": "8 medium",
+      "item": "fresh strawberries, divided"
+    }
+  ],
+  "steps": [
+    "Rinse the 8 strawberries under cool running water and pat dry. Hull 4 of them and put the hulled berries in a medium mixing bowl. Leave the other 4 whole, with their green caps, for dipping.",
+    "Mash the 4 hulled strawberries in the bowl with a fork for about 30 seconds, until soft and juicy. Save a small spoonful of the mashed strawberries for the top.",
+    "Cut the 1 oz softened cream cheese into small pieces, add it to the bowl, and mash and stir with the fork until mostly smooth.",
+    "Add the 8 oz nonfat vanilla Greek yogurt and stir until the dip is creamy, thick, and pale pink, with small red strawberry flecks.",
+    "Spoon the dip into a small round serving bowl and swirl the reserved mashed strawberries over the top.",
+    "Set the serving bowl on a round plate and arrange the 4 remaining whole strawberries around it. Serve cold, dipping the strawberries into the dip or eating it with a spoon."
+  ],
+  "notes": [
+    "The yogurt and cream cheese are measured in ounces by weight.",
+    "Cover and refrigerate leftovers at 40°F (4°C) or below for up to 2 days."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 22 g protein",
+    "proteinContent": "22 g",
+    "caloriesLabel": "about 307 calories",
+    "calorieContent": "307 calories",
+    "scope": "per serving, including dipping strawberries",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 22 g protein, 3 g fiber, and about 307 calories per serving, including dipping strawberries. Calculated from USDA FoodData Central (SR Legacy): Yogurt, Greek, vanilla, nonfat (FDC 170902); Cheese, cream (FDC 173418); Strawberries, raw (FDC 167762). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "170902",
+        "name": "Yogurt, Greek, vanilla, nonfat",
+        "amount": "8 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170902/nutrients"
+      },
+      {
+        "fdcId": "173418",
+        "name": "Cheese, cream",
+        "amount": "1 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173418/nutrients"
+      },
+      {
+        "fdcId": "167762",
+        "name": "Strawberries, raw",
+        "amount": "8 medium",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/167762/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "r8IV6g15BwI",
+    "title": "3-Ingredient Strawberry Cheesecake Greek Yogurt Dip | 22g Protein GLP-1 Snack",
+    "url": "https://www.youtube.com/watch?v=r8IV6g15BwI",
+    "uploadDate": "2026-12-30",
+    "duration": "PT50S",
+    "type": "short",
+    "description": "No-bake strawberry cheesecake Greek yogurt dip with about 22 g protein, about 3 g fiber, and about 307 calories in one small serving, ready in 5 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/strawberry-cheesecake-greek-yogurt-dip.jpg",
+  "imageAlt": "YouTube thumbnail for 3-Ingredient Strawberry Cheesecake Greek Yogurt Dip.",
+  "photoCredit": null
+}

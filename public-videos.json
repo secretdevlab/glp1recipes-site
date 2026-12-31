@@ -2,7 +2,7 @@
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
   "publicLongsCount": 2,
-  "publicShortsCount": 43,
+  "publicShortsCount": 45,
   "publicLongs": [
     {
       "id": "pI668jX3Mag",
@@ -26,6 +26,26 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "6E9hTi2hf80",
+      "title": "New Year Chicken & Black-Eyed Pea Soup | 26g Protein GLP-1 Dinner",
+      "publishedAt": "2026-12-30T17:43:55Z",
+      "durationSec": 50,
+      "durationIso": "PT50S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/6E9hTi2hf80/maxresdefault.jpg",
+      "description": "New Year Chicken & Black-Eyed Pea Soup | 26g Protein GLP-1 Dinner"
+    },
+    {
+      "id": "r8IV6g15BwI",
+      "title": "3-Ingredient Strawberry Cheesecake Greek Yogurt Dip | 22g Protein GLP-1 Snack",
+      "publishedAt": "2026-12-30T17:11:34Z",
+      "durationSec": 50,
+      "durationIso": "PT50S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/r8IV6g15BwI/maxresdefault.jpg",
+      "description": "3-Ingredient Strawberry Cheesecake Greek Yogurt Dip | 22g Protein GLP-1 Snack"
+    },
     {
       "id": "zv8sRlVIxmY",
       "title": "Savory Cottage Cheese & Chive Egg Bites | 33g Protein GLP-1 Breakfast",
