@@ -1,0 +1,132 @@
+{
+  "slug": "classic-deviled-eggs",
+  "title": "Classic Deviled Eggs",
+  "description": "Classic deviled eggs, made a little lighter with Greek yogurt, with about 20 g protein, less than 1 g fiber, and about 290 calories per serving of 6 halves, ready in 10 minutes using pre-cooked hard-boiled eggs. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-31",
+  "yield": "2 servings (12 halves)",
+  "yieldLabel": "2 servings (12 halves)",
+  "yieldCount": 2,
+  "serving": "6 halves",
+  "prepLabel": "10 min",
+  "cookLabel": "No cook",
+  "totalTime": "PT10M",
+  "totalLabel": "10 minutes",
+  "timeSummary": "10 minutes. No cooking. Stir and mash the filling for about 1 minute.",
+  "temperatures": [
+    "40°F (4°C)",
+    "90°F (32°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "Snacks",
+    "No-cook",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "classic deviled eggs",
+    "greek yogurt",
+    "high-protein snack",
+    "hard-boiled eggs"
+  ],
+  "ingredients": [
+    {
+      "amount": "6 large",
+      "item": "hard-boiled eggs, peeled"
+    },
+    {
+      "amount": "1 oz",
+      "item": "plain nonfat Greek yogurt (about 2 tbsp)"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "mayonnaise"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "yellow mustard"
+    },
+    {
+      "amount": "1/8 tsp",
+      "item": "salt"
+    },
+    {
+      "amount": "1/8 tsp",
+      "item": "paprika"
+    }
+  ],
+  "steps": [
+    "Slice the 6 large peeled hard-boiled eggs in half lengthwise. Use a spoon to lift all 12 yolk halves into a small bowl, and set the egg white halves on a serving plate.",
+    "Mash the cooked yolks with a fork until crumbly. Add the 1 oz plain nonfat Greek yogurt, 1 tbsp mayonnaise, 1 tsp yellow mustard, and 1/8 tsp salt.",
+    "Stir and mash the filling for about 1 minute, until smooth and creamy.",
+    "Divide all of the filling evenly among the 12 egg white halves with a spoon.",
+    "Sprinkle the 1/8 tsp paprika evenly over the filled eggs. Serve right away, or cover and refrigerate at 40°F (4°C) or below until serving."
+  ],
+  "notes": [
+    "Transfer leftovers to a covered container and refrigerate within 2 hours at 40°F (4°C) or below, or within 1 hour if above 90°F (32°C). Eat within 3 to 4 days."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 20 g protein",
+    "proteinContent": "20 g",
+    "caloriesLabel": "about 290 calories",
+    "calorieContent": "290 calories",
+    "scope": "per serving, 6 halves",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 20 g protein, less than 1 g fiber, and about 290 calories per serving (6 halves). Calculated from USDA FoodData Central (SR Legacy): Egg, whole, cooked, hard-boiled (FDC 173424); Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program) (FDC 170894); Salad dressing, mayonnaise, regular (FDC 171009); Mustard, prepared, yellow (FDC 172234); Salt, table (FDC 173468); Spices, paprika (FDC 171329). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "173424",
+        "name": "Egg, whole, cooked, hard-boiled",
+        "amount": "6 large",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173424/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+        "amount": "1 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "171009",
+        "name": "Salad dressing, mayonnaise, regular",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171009/nutrients"
+      },
+      {
+        "fdcId": "172234",
+        "name": "Mustard, prepared, yellow",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172234/nutrients"
+      },
+      {
+        "fdcId": "173468",
+        "name": "Salt, table",
+        "amount": "1/8 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173468/nutrients"
+      },
+      {
+        "fdcId": "171329",
+        "name": "Spices, paprika",
+        "amount": "1/8 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171329/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "WT99ANwznCY",
+    "title": "Classic Deviled Eggs Recipe for GLP-1",
+    "url": "https://www.youtube.com/watch?v=WT99ANwznCY",
+    "uploadDate": "2026-12-31",
+    "duration": "PT52S",
+    "type": "short",
+    "description": "Classic deviled eggs, made a little lighter with Greek yogurt, with about 20 g protein, less than 1 g fiber, and about 290 calories per serving of 6 halves, ready in 10 minutes using pre-cooked hard-boiled eggs. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/classic-deviled-eggs.jpg",
+  "imageAlt": "YouTube thumbnail for Classic Deviled Eggs.",
+  "photoCredit": null
+}
