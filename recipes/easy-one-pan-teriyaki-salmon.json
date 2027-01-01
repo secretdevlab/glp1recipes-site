@@ -1,0 +1,141 @@
+{
+  "slug": "easy-one-pan-teriyaki-salmon",
+  "title": "Easy One-Pan Teriyaki Salmon",
+  "description": "Easy one-pan teriyaki salmon with about 31 g protein, less than 1 g fiber, and about 369 calories per serving, ready in 16 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2026-12-31",
+  "yield": "2 servings",
+  "yieldLabel": "2 servings",
+  "yieldCount": 2,
+  "serving": "1 glazed fillet",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT16M",
+  "totalLabel": "16 minutes",
+  "timeSummary": "16 minutes. Heat the oil 1 minute, cook the salmon 4 minutes, turn and cook 3 minutes, then simmer 3 minutes.",
+  "temperatures": [
+    "145°F (63°C)",
+    "40°F (4°C)",
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "teriyaki salmon",
+    "one-pan dinner",
+    "weeknight dinner",
+    "high-protein dinner"
+  ],
+  "ingredients": [
+    {
+      "amount": "10 oz",
+      "item": "skinless salmon fillets (two 5 oz fillets)"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "low-sodium soy sauce"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "honey"
+    },
+    {
+      "amount": "2 cloves",
+      "item": "minced garlic"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "grated fresh ginger"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "sesame seeds"
+    }
+  ],
+  "steps": [
+    "Mince the 2 garlic cloves and grate enough fresh ginger to measure 1 tsp. In a small bowl, stir together the 2 tbsp low-sodium soy sauce, 1 tbsp honey, garlic, and ginger. Pat the 10 oz salmon fillets dry with paper towels.",
+    "Heat the 1 tsp olive oil in a 10-inch nonstick skillet over medium heat for 1 minute. Add both salmon fillets and cook undisturbed for 4 minutes, until the undersides are golden.",
+    "Turn both fillets over with a spatula and cook for 3 minutes.",
+    "Reduce the heat to medium-low and pour the sauce into the skillet. Simmer for 3 minutes, spooning the bubbling sauce over the salmon, until the glaze thickens and the center of the salmon reaches 145°F (63°C).",
+    "Remove the skillet from the heat and transfer each fillet to a plate. Spoon the remaining glaze over both fillets, sprinkle with the 1 tsp sesame seeds, and serve hot."
+  ],
+  "notes": [
+    "Transfer leftovers to a covered container and refrigerate within 2 hours at 40°F (4°C) or below. Eat within 3 to 4 days and reheat to 165°F (74°C)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 31 g protein",
+    "proteinContent": "31 g",
+    "caloriesLabel": "about 369 calories",
+    "calorieContent": "369 calories",
+    "scope": "per serving, 1 glazed fillet",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 31 g protein, less than 1 g fiber, and about 369 calories per serving (1 glazed fillet). Calculated from USDA FoodData Central (SR Legacy): Fish, salmon, Atlantic, farmed, raw (FDC 175167); Soy sauce made from soy and wheat (shoyu), low sodium (FDC 172473); Honey (FDC 169640); Garlic, raw (FDC 169230); Ginger root, raw (FDC 169231); Oil, olive, salad or cooking (FDC 171413); Seeds, sesame seeds, whole, dried (FDC 170150). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 2,
+    "sources": [
+      {
+        "fdcId": "175167",
+        "name": "Fish, salmon, Atlantic, farmed, raw",
+        "amount": "10 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/175167/nutrients"
+      },
+      {
+        "fdcId": "172473",
+        "name": "Soy sauce made from soy and wheat (shoyu), low sodium",
+        "amount": "2 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172473/nutrients"
+      },
+      {
+        "fdcId": "169640",
+        "name": "Honey",
+        "amount": "1 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169640/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "amount": "2 cloves",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "169231",
+        "name": "Ginger root, raw",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169231/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "170150",
+        "name": "Seeds, sesame seeds, whole, dried",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170150/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "KAu3LzdU_SI",
+    "title": "Easy One-Pan Teriyaki Salmon Recipe",
+    "url": "https://www.youtube.com/watch?v=KAu3LzdU_SI",
+    "uploadDate": "2026-12-31",
+    "duration": "PT58S",
+    "type": "short",
+    "description": "Easy one-pan teriyaki salmon with about 31 g protein, less than 1 g fiber, and about 369 calories per serving, ready in 16 minutes. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/easy-one-pan-teriyaki-salmon.jpg",
+  "imageAlt": "YouTube thumbnail for Easy One-Pan Teriyaki Salmon.",
+  "photoCredit": null
+}

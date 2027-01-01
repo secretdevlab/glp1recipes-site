@@ -2,7 +2,7 @@
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
   "publicLongsCount": 2,
-  "publicShortsCount": 45,
+  "publicShortsCount": 47,
   "publicLongs": [
     {
       "id": "pI668jX3Mag",
@@ -26,6 +26,26 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "WT99ANwznCY",
+      "title": "Classic Deviled Eggs Recipe for GLP-1",
+      "publishedAt": "2026-12-31T15:21:16Z",
+      "durationSec": 52,
+      "durationIso": "PT52S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/WT99ANwznCY/maxresdefault.jpg",
+      "description": "Classic Deviled Eggs Recipe for GLP-1"
+    },
+    {
+      "id": "KAu3LzdU_SI",
+      "title": "Easy One-Pan Teriyaki Salmon Recipe",
+      "publishedAt": "2026-12-31T03:37:38Z",
+      "durationSec": 58,
+      "durationIso": "PT58S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/KAu3LzdU_SI/maxresdefault.jpg",
+      "description": "Easy One-Pan Teriyaki Salmon Recipe"
+    },
     {
       "id": "6E9hTi2hf80",
       "title": "New Year Chicken & Black-Eyed Pea Soup | 26g Protein GLP-1 Dinner",
