@@ -2,7 +2,7 @@
   "channelId": "UCWwqRkb5yZ_9yL4Z6LzKeTA",
   "channelTitle": "GLP1 Recipes",
   "publicLongsCount": 2,
-  "publicShortsCount": 47,
+  "publicShortsCount": 49,
   "publicLongs": [
     {
       "id": "pI668jX3Mag",
@@ -26,6 +26,26 @@
     }
   ],
   "publicShorts": [
+    {
+      "id": "gdfSqZ47kz8",
+      "title": "High-Protein French Toast Recipe for GLP-1",
+      "publishedAt": "2027-01-01T15:41:37Z",
+      "durationSec": 50,
+      "durationIso": "PT50S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/gdfSqZ47kz8/maxresdefault.jpg",
+      "description": "High-Protein French Toast Recipe for GLP-1"
+    },
+    {
+      "id": "5Z-tugK5VWQ",
+      "title": "Easy Buffalo Chicken Dip Recipe",
+      "publishedAt": "2027-01-01T04:06:21Z",
+      "durationSec": 56,
+      "durationIso": "PT56S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/5Z-tugK5VWQ/maxresdefault.jpg",
+      "description": "Easy Buffalo Chicken Dip Recipe"
+    },
     {
       "id": "WT99ANwznCY",
       "title": "Classic Deviled Eggs Recipe for GLP-1",
