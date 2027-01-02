@@ -1,0 +1,142 @@
+{
+  "slug": "easy-buffalo-chicken-dip",
+  "title": "Easy Buffalo Chicken Dip",
+  "description": "Easy buffalo chicken dip, a warm, cheesy, one-skillet New Year's Eve party snack, ready in 16 minutes with cooked chicken and Greek yogurt. Each of the 6 servings, including celery, has about 23 g protein, less than 1 g fiber, and about 169 calories. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2027-01-01",
+  "yield": "6 small servings",
+  "yieldLabel": "6 small servings",
+  "yieldCount": 6,
+  "serving": "1/6 of the batch with celery",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT16M",
+  "totalLabel": "16 minutes",
+  "timeSummary": "16 minutes. Melt the cream cheese for about 2 minutes, stir with cheddar and ranch for 3 to 4 minutes, then let the dip stand for 1 minute.",
+  "temperatures": [
+    "165°F (74°C)",
+    "40°F (4°C)",
+    "90°F (32°C)"
+  ],
+  "tags": [
+    "Snacks",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Snack",
+  "keywords": [
+    "buffalo chicken dip",
+    "greek yogurt",
+    "celery sticks",
+    "high-protein snack"
+  ],
+  "ingredients": [
+    {
+      "amount": "12 oz",
+      "item": "cooked chicken breast, shredded"
+    },
+    {
+      "amount": "4 tbsp",
+      "item": "low-fat cream cheese, softened"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "hot sauce"
+    },
+    {
+      "amount": "2 oz",
+      "item": "reduced-fat cheddar, shredded"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "reduced-fat ranch dressing"
+    },
+    {
+      "amount": "4 oz",
+      "item": "plain nonfat Greek yogurt"
+    },
+    {
+      "amount": "4 medium",
+      "item": "celery stalks, cut into sticks"
+    }
+  ],
+  "steps": [
+    "Shred 12 oz cooked chicken breast with two forks.",
+    "Melt 4 tbsp softened low-fat cream cheese in a nonstick skillet over low heat, stirring for about 2 minutes until smooth.",
+    "Stir in the shredded chicken and 2 tbsp hot sauce until the chicken is evenly coated.",
+    "Add 2 oz shredded reduced-fat cheddar and 1 1/2 tbsp of the reduced-fat ranch dressing. Stir over low heat for 3 to 4 minutes, until the cheese melts and the center reaches 165°F (74°C).",
+    "Remove the skillet from the heat and let the dip stand for 1 minute. Fold in 4 oz plain nonfat Greek yogurt until creamy.",
+    "Cut 4 medium celery stalks into sticks. Transfer the dip to a serving bowl and drizzle with the remaining 1/2 tbsp reduced-fat ranch dressing. Divide into 6 equal servings and serve warm with the celery sticks."
+  ],
+  "notes": [
+    "Transfer leftovers to a covered container and refrigerate within 2 hours at 40°F (4°C) or below, or within 1 hour if above 90°F (32°C). Eat within 3 to 4 days. Reheat gently to 165°F (74°C)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 23 g protein",
+    "proteinContent": "23 g",
+    "caloriesLabel": "about 169 calories",
+    "calorieContent": "169 calories",
+    "scope": "per serving, 1/6 of the batch with celery",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 23 g protein, less than 1 g fiber, and about 169 calories per serving (1/6 of the batch with celery). Calculated from USDA FoodData Central (SR Legacy): Chicken, broilers or fryers, breast, meat only, cooked, roasted (FDC 171477); Cheese, cream, low fat (FDC 169079); Sauce, ready-to-serve, pepper or hot (FDC 174527); Cheese, cheddar, reduced fat (Includes foods for USDA's Food Distribution Program) (FDC 171292); Salad dressing, ranch dressing, reduced fat (FDC 173593); Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program) (FDC 170894); Celery, raw (FDC 169988). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 6,
+    "sources": [
+      {
+        "fdcId": "171477",
+        "name": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+        "amount": "12 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171477/nutrients"
+      },
+      {
+        "fdcId": "169079",
+        "name": "Cheese, cream, low fat",
+        "amount": "4 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169079/nutrients"
+      },
+      {
+        "fdcId": "174527",
+        "name": "Sauce, ready-to-serve, pepper or hot",
+        "amount": "2 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/174527/nutrients"
+      },
+      {
+        "fdcId": "171292",
+        "name": "Cheese, cheddar, reduced fat (Includes foods for USDA's Food Distribution Program)",
+        "amount": "2 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171292/nutrients"
+      },
+      {
+        "fdcId": "173593",
+        "name": "Salad dressing, ranch dressing, reduced fat",
+        "amount": "2 tbsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173593/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+        "amount": "4 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      },
+      {
+        "fdcId": "169988",
+        "name": "Celery, raw",
+        "amount": "4 medium celery stalks",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/169988/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "5Z-tugK5VWQ",
+    "title": "Easy Buffalo Chicken Dip Recipe",
+    "url": "https://www.youtube.com/watch?v=5Z-tugK5VWQ",
+    "uploadDate": "2027-01-01",
+    "duration": "PT56S",
+    "type": "short",
+    "description": "Easy buffalo chicken dip, a warm, cheesy, one-skillet New Year's Eve party snack, ready in 16 minutes with cooked chicken and Greek yogurt. Each of the 6 servings, including celery, has about 23 g protein, less than 1 g fiber, and about 169 calories. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/easy-buffalo-chicken-dip.jpg",
+  "imageAlt": "YouTube thumbnail for Easy Buffalo Chicken Dip.",
+  "photoCredit": null
+}

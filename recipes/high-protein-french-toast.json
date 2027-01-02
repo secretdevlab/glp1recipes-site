@@ -1,0 +1,142 @@
+{
+  "slug": "high-protein-french-toast",
+  "title": "High-Protein French Toast",
+  "description": "High-protein French toast with warm cinnamon, ready in about 15 minutes for a cozy New Year's breakfast. This single-serving GLP-1 breakfast is served with plain Greek yogurt and has about 27 g protein, about 4 g fiber, and about 345 calories. Calculated from USDA FoodData Central (SR Legacy); brands vary.",
+  "datePublished": "2027-01-01",
+  "yield": "1 serving (2 slices)",
+  "yieldLabel": "1 serving (2 slices)",
+  "yieldCount": 1,
+  "serving": "2 slices with Greek yogurt",
+  "prepLabel": null,
+  "cookLabel": null,
+  "totalTime": "PT15M",
+  "totalLabel": "about 15 minutes",
+  "timeSummary": "About 15 minutes. Heat the oil for about 1 minute, cook 3 minutes, flip, and cook 3 more minutes. If the center has not reached 160°F (71°C), continue cooking over medium-low heat for 1 to 3 more minutes.",
+  "temperatures": [
+    "160°F (71°C)",
+    "165°F (74°C)",
+    "40°F (4°C)",
+    "90°F (32°C)"
+  ],
+  "tags": [
+    "Breakfast",
+    "High-protein"
+  ],
+  "cuisine": null,
+  "category": "Breakfast",
+  "keywords": [
+    "high-protein french toast",
+    "greek yogurt",
+    "cinnamon",
+    "whole-wheat bread"
+  ],
+  "ingredients": [
+    {
+      "amount": "2 slices",
+      "item": "whole-wheat bread"
+    },
+    {
+      "amount": "1 large",
+      "item": "egg"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "liquid egg whites"
+    },
+    {
+      "amount": "1/4 tsp",
+      "item": "ground cinnamon"
+    },
+    {
+      "amount": "1/2 tsp",
+      "item": "vanilla extract"
+    },
+    {
+      "amount": "1 tsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "2 oz",
+      "item": "plain nonfat Greek yogurt (about 1/4 cup)"
+    }
+  ],
+  "steps": [
+    "In a shallow dish, whisk the 1 large egg, 1/4 cup liquid egg whites, 1/4 tsp ground cinnamon, and 1/2 tsp vanilla extract until evenly blended.",
+    "Dip both sides of each of the 2 slices of whole-wheat bread into the egg mixture for a few seconds per side, until all of the mixture is absorbed.",
+    "Heat the 1 tsp olive oil in a nonstick skillet over medium heat for about 1 minute, spreading the oil across the pan, then add both slices.",
+    "Cook for 3 minutes, flip with a spatula, and cook for 3 more minutes, until golden brown. The center should reach 160°F (71°C); if not, continue cooking over medium-low heat for 1 to 3 more minutes, checking again.",
+    "Move both slices to a plate and add the 2 oz plain nonfat Greek yogurt on the side. Serve warm."
+  ],
+  "notes": [
+    "Transfer leftovers to a covered container and refrigerate within 2 hours at 40°F (4°C) or below, or within 1 hour if above 90°F (32°C). Eat within 3 to 4 days. Reheat to 165°F (74°C)."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 27 g protein",
+    "proteinContent": "27 g",
+    "caloriesLabel": "about 345 calories",
+    "calorieContent": "345 calories",
+    "scope": "per serving, 2 slices with Greek yogurt",
+    "caveat": "Nutrition estimate from USDA FoodData Central. 27 g protein, about 4 g fiber, and about 345 calories per serving (2 slices with Greek yogurt). Calculated from USDA FoodData Central (SR Legacy): Bread, whole-wheat, commercially prepared (FDC 172688); Egg, whole, raw, fresh (FDC 171287); Egg, white, raw, fresh (FDC 172183); Spices, cinnamon, ground (FDC 171320); Vanilla extract (FDC 173471); Oil, olive, salad or cooking (FDC 171413); Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program) (FDC 170894). Brands vary.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "servings": 1,
+    "sources": [
+      {
+        "fdcId": "172688",
+        "name": "Bread, whole-wheat, commercially prepared",
+        "amount": "2 slices",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172688/nutrients"
+      },
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "amount": "1 large",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "172183",
+        "name": "Egg, white, raw, fresh",
+        "amount": "1/4 cup",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/172183/nutrients"
+      },
+      {
+        "fdcId": "171320",
+        "name": "Spices, cinnamon, ground",
+        "amount": "1/4 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171320/nutrients"
+      },
+      {
+        "fdcId": "173471",
+        "name": "Vanilla extract",
+        "amount": "1/2 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/173471/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "amount": "1 tsp",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "170894",
+        "name": "Yogurt, Greek, plain, nonfat (Includes foods for USDA's Food Distribution Program)",
+        "amount": "2 oz",
+        "url": "https://fdc.nal.usda.gov/fdc-app.html#/food-details/170894/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "gdfSqZ47kz8",
+    "title": "High-Protein French Toast Recipe for GLP-1",
+    "url": "https://www.youtube.com/watch?v=gdfSqZ47kz8",
+    "uploadDate": "2027-01-01",
+    "duration": "PT50S",
+    "type": "short",
+    "description": "High-protein French toast with warm cinnamon, ready in about 15 minutes for a cozy New Year's breakfast. This single-serving GLP-1 breakfast is served with plain Greek yogurt and has about 27 g protein, about 4 g fiber, and about 345 calories. Calculated from USDA FoodData Central (SR Legacy); brands vary."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/high-protein-french-toast.jpg",
+  "imageAlt": "YouTube thumbnail for High-Protein French Toast.",
+  "photoCredit": null
+}
